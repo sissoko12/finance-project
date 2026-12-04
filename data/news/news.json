@@ -1,285 +1,281 @@
 {
-  "last_updated": "2026-12-04T08:30:25.859841+00:00",
+  "last_updated": "2026-12-04T17:50:33.337052+00:00",
   "headlines": [
     {
-      "title": "T-Mobile plans to share the wealth",
-      "url": "https://www.phonearena.com/news/t-mobile-hikes-dividend_id185345",
-      "source": "phonearena.com",
-      "published": "2026-12-04T07:37:04+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Your Social Security Number Could Be Going to Reddit and X When You Apply for a US Bank Account",
-      "url": "https://www.ibtimes.sg/your-social-security-number-could-be-going-reddit-x-when-you-apply-us-bank-account-97031",
-      "source": "ibtimes.sg",
-      "published": "2026-12-04T06:50:50+00:00",
-      "tickers": [
-        "USB"
-      ]
-    },
-    {
-      "title": "Cognition raises over $3bn at $78bn valuation for Devin AI",
-      "url": "https://www.verdict.co.uk/cognition-78bn-valuation-devin-ai/",
-      "source": "verdict.co.uk",
-      "published": "2026-12-04T06:36:55+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Citi says risks tilt to upside for European stocks, sets 2027 target",
-      "url": "https://www.investing.com/news/economy-news/citi-says-risks-tilt-to-upside-for-european-stocks-sets-2027-target-5066244",
-      "source": "investing.com",
-      "published": "2026-12-04T06:33:42+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)",
-      "url": "https://www.techmeme.com/261204/p4#a261204p4",
-      "source": "techmeme.com",
-      "published": "2026-12-04T06:30:03+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Citi Names Top Picks as European Utilities Enter a Year of Relative Winners",
-      "url": "https://www.investing.com/news/stock-market-news/citi-names-top-picks-as-european-utilities-enter-a-year-of-relative-winners-5066212",
-      "source": "investing.com",
-      "published": "2026-12-04T06:04:05+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Citigroup sees further gains for European equities despite uncertain outlook",
-      "url": "https://www.investing.com/news/stock-market-news/citigroup-sees-further-gains-for-european-equities-despite-uncertain-outlook-5066205",
-      "source": "investing.com",
-      "published": "2026-12-04T06:00:25+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
-      "source": "indiatimes.com",
-      "published": "2026-12-04T05:45:31+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Alternatives Closes Oversubscribed $6.2 Billion Growth Equity Fund",
-      "url": "https://pulse2.com/goldman-sachs-alternatives-closes-oversubscribed-6-2-billion-growth-equity-fund/",
-      "source": "pulse2.com",
-      "published": "2026-12-04T03:32:32+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Anupam Mittal, Goldman Sachs-backed Travelstack Tech IPO opens for subscription today: Should you apply?",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/anupam-mittal-goldman-sachs-backed-travelstack-tech-ipo-opens-for-subscription-today-should-you-apply/articleshow/136437854.cms",
-      "source": "indiatimes.com",
-      "published": "2026-12-04T02:23:58+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "10 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027",
-      "url": "https://www.insidermonkey.com/news/10-most-popular-recession-proof-stocks-among-hedge-funds-heading-into-2027-1873562/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-04T00:29:11+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "GSK plc (GSK) Presents at Citi Annual Global Healthcare Conference 2026 Transcript | $GSK $GLAXF",
-      "url": "https://seekingalpha.com/article/4974522-gsk-plc-gsk-presents-at-citi-annual-global-healthcare-conference-2026-transcript",
-      "source": "seekingalpha.com",
-      "published": "2026-12-03T23:31:52+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
-      "url": "https://www.insidermonkey.com/news/micron-mu-is-wall-street-underestimating-the-ai-memory-supercycle-1873690/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-03T23:08:22+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Corcept Therapeutics (CORT): Can Its Cancer Drug Unlock More Than 100% Upside?",
-      "url": "https://www.insidermonkey.com/news/corcept-therapeutics-cort-can-its-cancer-drug-unlock-more-than-100-upside-1873693/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-03T23:07:58+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Silvercorp Metals (SVM): Can a Mining Comeback Double This Stock?",
-      "url": "https://www.insidermonkey.com/news/silvercorp-metals-svm-can-a-mining-comeback-double-this-stock-1873728/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-03T23:06:47+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "SK hynix (SKHY): Is This AI Memory Giant Still Trading at a Bargain?",
-      "url": "https://www.insidermonkey.com/news/sk-hynix-skhy-is-this-ai-memory-giant-still-trading-at-a-bargain-1873717/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-03T23:05:50+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "IES Holdings (IESC): Is the Data Center Boom Creating a Hidden Infrastructure Winner?",
-      "url": "https://www.insidermonkey.com/news/ies-holdings-iesc-is-the-data-center-boom-creating-a-hidden-infrastructure-winner-1873704/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-03T23:03:46+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Capital One is offering 25% back on an Electrify America charge",
-      "url": "https://electrek.co/2026/12/03/capital-one-is-offering-25-back-on-an-electrify-america-charge/",
-      "source": "electrek.co",
-      "published": "2026-12-03T22:22:04+00:00",
-      "tickers": [
-        "C",
-        "COF"
-      ]
-    },
-    {
-      "title": "Citigroup sees S&P 500 index hitting 8,300 by end of 2027",
-      "url": "https://cryptobriefing.com/citigroup-sp-500-target-8300-2027/",
-      "source": "cryptobriefing.com",
-      "published": "2026-12-03T22:14:08+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Jio Platforms shares get fresh Buy calls from Jefferies, Morgan Stanley. Here’s why analysts are bullish",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/jio-platforms-shares-get-fresh-buy-calls-from-jefferies-morgan-stanley-heres-why-analysts-are-bullish/articleshow/136439227.cms",
-      "source": "indiatimes.com",
-      "published": "2026-12-03T22:12:14+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "SpyGlass Pharma, Inc. (SGP) Presents at Citi Annual Global Healthcare Conference 2026 Transcript | $SGP",
-      "url": "https://seekingalpha.com/article/4974627-spyglass-pharma-inc-sgp-presents-at-citi-annual-global-healthcare-conference-2026-transcript",
-      "source": "seekingalpha.com",
-      "published": "2026-12-03T22:11:55+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Ecolab (ECL) Raises Quarterly Dividend 14% to $0.83 as Wells Fargo Upgrades Stock",
-      "url": "https://www.gurufocus.com/news/9238699/ecolab-ecl-raises-quarterly-dividend-14-to-083-as-wells-fargo-upgrades-stock",
-      "source": "gurufocus.com",
-      "published": "2026-12-03T22:04:34+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Trinity Industries, Inc. (TRN) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript | $TRN",
-      "url": "https://seekingalpha.com/article/4974624-trinity-industries-inc-trn-presents-at-goldman-sachs-industrials-and-materials-conference",
-      "source": "seekingalpha.com",
-      "published": "2026-12-03T22:01:59+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Syndax Pharmaceuticals, Inc. (SNDX) Presents at Citi Annual Global Healthcare Conference 2026 Transcript | $SNDX",
-      "url": "https://seekingalpha.com/article/4974549-syndax-pharmaceuticals-inc-sndx-presents-at-citi-annual-global-healthcare-conference-2026",
-      "source": "seekingalpha.com",
-      "published": "2026-12-03T21:41:49+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Stock Traders Buy Large Volume of Bank of America Call Options (NYSE:BAC)",
-      "url": "https://www.marketbeat.com/instant-alerts/options-stock-traders-buy-large-volume-of-bank-of-america-call-options-nyse-bac-2026-12-03/",
+      "title": "WBI (NYSE:WBI) Given New $36.00 Price Target at JPMorgan Chase & Co.",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-wbi-nyse-wbi-given-new-3600-price-target-at-jpmorgan-chase-co-2026-12-04/",
       "source": "marketbeat.com",
-      "published": "2026-12-03T21:40:30+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
-      "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-03T21:36:33+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Parsons Corporation (PSN) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript | $PSN",
-      "url": "https://seekingalpha.com/article/4974608-parsons-corporation-psn-presents-at-goldman-sachs-industrials-and-materials-conference-2026",
-      "source": "seekingalpha.com",
-      "published": "2026-12-03T21:31:58+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "JPMorgan (JPM) Has Been Hard to Ignore as Hedge Funds Remained Keen on Dow Jones Stocks",
-      "url": "https://www.insidermonkey.com/news/jpmorgan-jpm-has-been-hard-to-ignore-as-hedge-funds-remained-keen-on-dow-jones-stocks-1873700/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-03T21:30:29+00:00",
+      "published": "2026-12-04T16:24:36+00:00",
       "tickers": [
         "JPM"
       ]
     },
     {
-      "title": "Excelerate Energy to Participate in an Investor Conference",
-      "url": "http://www.businesswire.com/news/home/20261203815996/en/Excelerate-Energy-to-Participate-in-an-Investor-Conference/?feedref=JjAwJuNHiystnCoBq_hl-VtKGrx9nVz0xaZgIoTJ4s_5dx8T16yUG6n2KrIsoON4WJT50v2g3Ei-19qH0fyPszGrim8IhAkVNXbaI1AGppOzkqEXpa07kut2m9xviGvGTYPavmvZfs1oMuV_AizOSg==",
-      "source": "businesswire.com",
-      "published": "2026-12-03T21:15:00+00:00",
+      "title": "Select Water Solutions (NYSE:WTTR) Given New $26.00 Price Target at JPMorgan Chase & Co.",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-select-water-solutions-nyse-wttr-given-new-2600-price-target-at-jpmorgan-chase-co-2026-12-04/",
+      "source": "marketbeat.com",
+      "published": "2026-12-04T16:24:36+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Hormel Foods (NYSE:HRL) Stock Price Target Cut by JPMorgan Chase & Co.",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-hormel-foods-nyse-hrl-stock-price-target-cut-by-jpmorgan-chase-co-2026-12-04/",
+      "source": "marketbeat.com",
+      "published": "2026-12-04T16:24:35+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "We've followed Wake Forest football all season. Here's more than 30 stories in 1 spot",
+      "url": "https://greensboro.com/sports/college/wfu/football/article_eacc13c9-a249-5271-ab98-7408c47d01f0.html",
+      "source": "greensboro.com",
+      "published": "2026-12-04T16:15:00+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "T-Mobile Stock Faces a New Starlink Threat. Wells Fargo Is Getting Cautious",
+      "url": "https://www.gurufocus.com/news/9239924/tmobile-stock-faces-a-new-starlink-threat-wells-fargo-is-getting-cautious",
+      "source": "gurufocus.com",
+      "published": "2026-12-04T16:08:53+00:00",
       "tickers": [
         "WFC",
         "C"
       ]
     },
     {
-      "title": "U.S. Bank names new Chief Information and Technology Officer",
-      "url": "http://www.businesswire.com/news/home/20261203046035/en/U.S.-Bank-names-new-Chief-Information-and-Technology-Officer/?feedref=JjAwJuNHiystnCoBq_hl-XEemlDQ6NgDkiei3bSxnzGlJCVVeQL8sr5Wvng8AXxRSfe41V1BKA-b6v2ZVrSSNs-dUYKiDvY7XniNSqv88QcY1Ge_vf9QIMZ4alzIf_0HE01s4RTGeX_C4TDnN9C9Cg==",
-      "source": "businesswire.com",
-      "published": "2026-12-03T21:15:00+00:00",
+      "title": "DOCU Maintained Neutral by JP Morgan -- Price Target Raised to $84",
+      "url": "https://www.gurufocus.com/news/9240387/docu-maintained-neutral-by-jp-morgan-price-target-raised-to-84",
+      "source": "gurufocus.com",
+      "published": "2026-12-04T16:03:48+00:00",
       "tickers": [
-        "USB"
+        "JPM"
+      ]
+    },
+    {
+      "title": "AGX Price Target Raised to $720 by JP Morgan, Overweight Rating Kept",
+      "url": "https://www.gurufocus.com/news/9240384/agx-price-target-raised-to-720-by-jp-morgan-overweight-rating-kept",
+      "source": "gurufocus.com",
+      "published": "2026-12-04T16:03:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "After Elizabeth Warren pressed Jensen Huang on chip smuggling, a look at her past CEO hearings",
+      "url": "https://qz.com/elizabeth-warren-senate-banking-clashes-with-ceos",
+      "source": "qz.com",
+      "published": "2026-12-04T16:00:40+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "BXP (NYSE:BXP) Given New $80.00 Price Target at JPMorgan Chase & Co.",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-bxp-nyse-bxp-given-new-8000-price-target-at-jpmorgan-chase-co-2026-12-04/",
+      "source": "marketbeat.com",
+      "published": "2026-12-04T16:00:33+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "PATH Maintained by Morgan Stanley, Price Target Lowered to $13",
+      "url": "https://www.gurufocus.com/news/9240363/path-maintained-by-morgan-stanley-price-target-lowered-to-13",
+      "source": "gurufocus.com",
+      "published": "2026-12-04T16:00:30+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Seagate (STX) Shares Fall 8% After Goldman Sachs Downgrades to Neutral",
+      "url": "https://www.gurufocus.com/news/9240345/seagate-stx-shares-fall-8-after-goldman-sachs-downgrades-to-neutral",
+      "source": "gurufocus.com",
+      "published": "2026-12-04T15:59:38+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Victoria's Secret a bargain given outlook for earnings growth, increased market share—Morgan Stanley",
+      "url": "https://seekingalpha.com/news/4679599-victorias-secret-a-bargain-given-outlook-for-earnings-growth-increased-market-share---morgan-stanley",
+      "source": "seekingalpha.com",
+      "published": "2026-12-04T15:58:19+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Goldman Sachs makes a bold $1,100 call on Micron stock",
+      "url": "https://www.gurufocus.com/news/9239946/goldman-sachs-makes-a-bold-1100-call-on-micron-stock",
+      "source": "gurufocus.com",
+      "published": "2026-12-04T15:56:15+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Bank of America halves Oklo price target to $40 but keeps its buy rating",
+      "url": "https://cryptobriefing.com/bank-of-america-cuts-oklo-price-target/",
+      "source": "cryptobriefing.com",
+      "published": "2026-12-04T15:46:37+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "GE Vernova Eyes Over $250 Billion Backlog in 2027. Could the Stock Rally?",
+      "url": "https://www.fool.com/investing/2026/12/04/ge-vernova-eyes-over-usd250-billion-backlog-in-2027-could-the-stock-rally/?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2026-12-04T15:45:02+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Bank of America Just Cut Its Oklo Price Target by 50%. Here's Why It Still Rates the Nuclear Stock a Buy.",
+      "url": "https://www.fool.com/investing/2026/12/04/bank-of-america-just-cut-its-oklo-price-target-by-50-here-s-why-it-still-rates-the-nuclear-stock-a-buy/?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2026-12-04T15:40:17+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "S Price Target Raised to $29 by Morgan Stanley",
+      "url": "https://www.gurufocus.com/news/9240302/s-price-target-raised-to-29-by-morgan-stanley",
+      "source": "gurufocus.com",
+      "published": "2026-12-04T15:39:52+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "PD Price Target Raised to $11 by Morgan Stanley",
+      "url": "https://www.gurufocus.com/news/9240300/pd-price-target-raised-to-11-by-morgan-stanley",
+      "source": "gurufocus.com",
+      "published": "2026-12-04T15:39:28+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "ULTA Price Target Raised to $700 by Morgan Stanley",
+      "url": "https://www.gurufocus.com/news/9240297/ulta-price-target-raised-to-700-by-morgan-stanley",
+      "source": "gurufocus.com",
+      "published": "2026-12-04T15:38:15+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "KR Maintained by Morgan Stanley at Equal-Weight, Price Target Raised to $68",
+      "url": "https://www.gurufocus.com/news/9240293/kr-maintained-by-morgan-stanley-at-equalweight-price-target-raised-to-68",
+      "source": "gurufocus.com",
+      "published": "2026-12-04T15:36:37+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "VSXY Overweight Maintained by Morgan Stanley, Target Cut to $108",
+      "url": "https://www.gurufocus.com/news/9240287/vsxy-overweight-maintained-by-morgan-stanley-target-cut-to-108",
+      "source": "gurufocus.com",
+      "published": "2026-12-04T15:34:07+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "DOCU Price Target Raised to $84 by Morgan Stanley",
+      "url": "https://www.gurufocus.com/news/9240282/docu-price-target-raised-to-84-by-morgan-stanley",
+      "source": "gurufocus.com",
+      "published": "2026-12-04T15:32:09+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "UiPath (NYSE:PATH) Stock Price Target Lowered at Morgan Stanley",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-uipath-nyse-path-stock-price-target-lowered-at-morgan-stanley-2026-12-04/",
+      "source": "marketbeat.com",
+      "published": "2026-12-04T15:30:32+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Victoria's Secret & Co. (NYSE:VSXY) Given New $108.00 Price Target at Morgan Stanley",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-victorias-secret-co-nyse-vsxy-given-new-10800-price-target-at-morgan-stanley-2026-12-04/",
+      "source": "marketbeat.com",
+      "published": "2026-12-04T15:12:33+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Morgan Stanley cuts Bank of America, Truist as it turns In-Line on banks",
+      "url": "https://www.investing.com/news/stock-market-news/morgan-stanley-cuts-bank-of-america-truist-as-it-turns-inline-on-banks-5067598",
+      "source": "investing.com",
+      "published": "2026-12-04T14:51:11+00:00",
+      "tickers": [
+        "BAC",
+        "C",
+        "MS"
+      ]
+    },
+    {
+      "title": "Morgan Stanley Forecasts Strong Price Appreciation for Avis Budget Group (NASDAQ:CAR) Stock",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-morgan-stanley-forecasts-strong-price-appreciation-for-avis-budget-group-nasdaq-car-stock-2026-12-04/",
+      "source": "marketbeat.com",
+      "published": "2026-12-04T14:48:42+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Docusign (NASDAQ:DOCU) Stock Price Target Raised at Morgan Stanley",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-docusign-nasdaq-docu-stock-price-target-raised-at-morgan-stanley-2026-12-04/",
+      "source": "marketbeat.com",
+      "published": "2026-12-04T14:48:41+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Lucid Group (NASDAQ:LCID) Stock Gets Price Target Cut from Morgan Stanley",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-lucid-group-nasdaq-lcid-stock-gets-price-target-cut-from-morgan-stanley-2026-12-04/",
+      "source": "marketbeat.com",
+      "published": "2026-12-04T14:48:40+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Morgan Stanley Issues Pessimistic Forecast for Mobileye Global (NASDAQ:MBLY) Stock Price",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-morgan-stanley-issues-pessimistic-forecast-for-mobileye-global-nasdaq-mbly-stock-price-2026-12-04/",
+      "source": "marketbeat.com",
+      "published": "2026-12-04T14:48:39+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Group 1 Automotive (NYSE:GPI) Stock Price Target Lowered at Morgan Stanley",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-group-1-automotive-nyse-gpi-stock-price-target-lowered-at-morgan-stanley-2026-12-04/",
+      "source": "marketbeat.com",
+      "published": "2026-12-04T14:48:36+00:00",
+      "tickers": [
+        "MS"
       ]
     }
   ]
