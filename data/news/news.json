@@ -1,288 +1,289 @@
 {
-  "last_updated": "2026-12-05T08:54:41.199436+00:00",
+  "last_updated": "2026-12-05T17:52:17.722920+00:00",
   "headlines": [
     {
-      "title": "Worried About an AI Bubble? This Is How Long It Took for Dot-Com Stocks to Recover.",
-      "url": "https://www.fool.com/investing/2026/12/05/worried-about-an-ai-bubble-this-is-how-long-it-took-for-dot-com-stocks-to-recover/?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-05T07:05:02+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Agios Pharmaceuticals, Inc. (AGIO) Presents at Citi Annual Global Healthcare Conference 2026 Transcript | $AGIO",
-      "url": "https://seekingalpha.com/article/4975072-agios-pharmaceuticals-inc-agio-presents-at-citi-annual-global-healthcare-conference-2026",
+      "title": "JPMorgan: Adding Preferred Shares To My Christmas Stocking | $JPM",
+      "url": "https://seekingalpha.com/article/4974639-jpmorgan-adding-preferred-shares-to-my-christmas-stocking",
       "source": "seekingalpha.com",
-      "published": "2026-12-05T07:01:50+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Bank of America investors question Moynihan’s future as CEO - WSJ",
-      "url": "https://www.investing.com/news/company-news/bank-of-america-investors-question-moynihans-future-as-ceo--wsj-5068569",
-      "source": "investing.com",
-      "published": "2026-12-05T04:37:39+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
-      "source": "bloomberg.com",
-      "published": "2026-12-05T03:15:20+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Nebius Group Outlines Funding Plan for $45 Billion AI Build-Out Amid Capacity Delays",
-      "url": "https://www.marketbeat.com/instant-alerts/event-nebius-group-outlines-funding-plan-for-45-billion-ai-build-out-amid-capacity-delays-2026-12-04/",
-      "source": "marketbeat.com",
-      "published": "2026-12-05T03:12:09+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Exelixis Eyes Growth Beyond CABOMETYX With Potential Zanzalintinib Launch",
-      "url": "https://www.marketbeat.com/instant-alerts/event-exelixis-eyes-growth-beyond-cabometyx-with-potential-zanzalintinib-launch-2026-12-04/",
-      "source": "marketbeat.com",
-      "published": "2026-12-05T02:12:15+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027",
-      "url": "https://www.insidermonkey.com/news/5-most-popular-recession-proof-stocks-among-hedge-funds-heading-into-2027-1874144/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-05T02:01:35+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Short Sellers Have Been Eyeing Goldman Sachs (GS): Here is Why",
-      "url": "https://www.insidermonkey.com/news/short-sellers-have-been-eyeing-goldman-sachs-gs-here-is-why-1874461/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-05T01:47:22+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "goeasy Ltd. (GSY:CA) Presents at The BofA Securities Leveraged Finance Conference Transcript | $EHMEF",
-      "url": "https://seekingalpha.com/article/4975036-goeasy-ltd-gsy-ca-presents-at-the-bofa-securities-leveraged-finance-conference-transcript",
-      "source": "seekingalpha.com",
-      "published": "2026-12-05T01:41:48+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video",
-      "source": "bloomberg.com",
-      "published": "2026-12-05T00:03:34+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Sources: Skydance weighs selling Australia's Network Ten, among options including partnerships, closure, or acquiring rival assets; Ten lost $80M in 2025 (Australian Financial Review)",
-      "url": "https://mediagazer.com/261204/p18#a261204p18",
-      "source": "mediagazer.com",
-      "published": "2026-12-04T23:20:01+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "JPMorgan Nabs Stay Of $20M Javice, Amar Fee Order",
-      "url": "https://www.law360.com/fintech/articles/2562995?utm_source=rss&utm_medium=rss&utm_campaign=section",
-      "source": "law360.com",
-      "published": "2026-12-04T22:50:41+00:00",
+      "published": "2026-12-05T16:35:00+00:00",
       "tickers": [
         "JPM"
       ]
     },
     {
-      "title": "Skydance weighs sale or closure of Network 10",
-      "url": "https://www.mediaweek.com.au/media-1/skydance-weighs-sale-or-closure-of-network-10",
-      "source": "mediaweek.com.au",
-      "published": "2026-12-04T22:06:43+00:00",
+      "title": "Watch tailgating at the ACC Championship Game in Charlotte",
+      "url": "https://greensboro.com/sports/college/wfu/football/article_36001d57-d5b3-5ed8-a7aa-2b2e5ab9850d.html",
+      "source": "greensboro.com",
+      "published": "2026-12-05T15:47:00+00:00",
       "tickers": [
         "BAC",
         "C"
       ]
     },
     {
-      "title": "Stock Market Today, Dec. 4: Sandisk Rises Despite Goldman Sachs Target Cut and Competition Headlines",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-sandisk-rises-despite-goldman-sachs-target-cut-and-competition-headlines/?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-04T22:06:23+00:00",
+      "title": "Bank of America (BAC) Faces Investor Pressure Over CEO Succession and Board Renewal",
+      "url": "https://www.gurufocus.com/news/9241432/bank-of-america-bac-faces-investor-pressure-over-ceo-succession-and-board-renewal",
+      "source": "gurufocus.com",
+      "published": "2026-12-05T15:25:26+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "BofA, Coinbase in losers; Goldman Sachs, Hut 8 among gainers: week's financials wrap",
+      "url": "https://seekingalpha.com/news/4679676-bofa-coinbase-in-losers-goldman-sachs-hut-8-among-gainers-weeks-financials-wrap",
+      "source": "seekingalpha.com",
+      "published": "2026-12-05T15:00:28+00:00",
+      "tickers": [
+        "BAC",
+        "C",
+        "GS"
+      ]
+    },
+    {
+      "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
+      "source": "bloomberg.com",
+      "published": "2026-12-05T14:57:41+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Bank of America (BAC) Faces CEO Succession Pressure and Board Overhaul Calls",
+      "url": "https://www.gurufocus.com/news/9241424/bank-of-america-bac-faces-ceo-succession-pressure-and-board-overhaul-calls",
+      "source": "gurufocus.com",
+      "published": "2026-12-05T14:55:32+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
+      "url": "https://247wallst.com/investing/2026/12/05/micron-is-down-11-in-a-month-goldman-sachs-just-upgraded-it-to-buy-with-a-1100-target-can-mu-get-back-to-800/",
+      "source": "247wallst.com",
+      "published": "2026-12-05T14:42:12+00:00",
       "tickers": [
         "GS"
       ]
     },
     {
-      "title": "Stock Traders Purchase Large Volume of Bank of America Put Options (NYSE:BAC)",
-      "url": "https://www.marketbeat.com/instant-alerts/options-stock-traders-purchase-large-volume-of-bank-of-america-put-options-nyse-bac-2026-12-04/",
-      "source": "marketbeat.com",
-      "published": "2026-12-04T22:00:33+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Bank of America opens doors to new downtown financial center",
-      "url": "https://www.bizjournals.com/portland/news/2026/12/04/bank-of-america-downtown-financial-center-opening.html?ana=brss_1543",
-      "source": "bizjournals.com",
-      "published": "2026-12-04T21:45:41+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Goldman crunches the layoff math: 208,000 cuts blamed on AI versus 319,000 new construction jobs building data centers",
-      "url": "https://fortune.com/2026/12/04/goldman-sachs-ai-layoffs-data-center-construction-jobs-adoption-tracker/",
+      "title": "Warren Buffett used to hand every family member $10,000 each in cash at Christmas—he stopped when he saw how quickly they were spending it",
+      "url": "https://fortune.com/article/warren-buffett-christmas-cash-stocks-philanthropy/",
       "source": "fortune.com",
-      "published": "2026-12-04T21:08:20+00:00",
+      "published": "2026-12-05T14:29:05+00:00",
       "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Bank of America spots big shift hitting used-car buyers in 2027",
-      "url": "https://www.thestreet.com/automotive/bank-of-america-spots-big-shift-hitting-used-car-buyers-in-2027?.tsrc=rss",
-      "source": "thestreet.com",
-      "published": "2026-12-04T21:07:00+00:00",
-      "tickers": [
-        "BAC",
+        "WFC",
         "C"
       ]
     },
     {
-      "title": "MYR Group Inc. to Attend Goldman Sachs Energy, CleanTech & Utilities Conference in January",
-      "url": "https://finance.yahoo.com/energy/articles/myr-group-inc-attend-goldman-210500449.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-04T21:05:00+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Buffett Created a Succession Blueprint. Huang Created a Mess.",
-      "url": "https://finance.yahoo.com/m/f4beae88-0186-31f1-9056-4e724fcd27e3/buffett-created-a-succession.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-04T21:02:00+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Mitek Strengthens Leadership with Appointment of Jordan Riek as CISO",
-      "url": "https://ffnews.com/news/mitek-appoints-jordan-riek-as-chief-information-and-security-officer-644f444c",
-      "source": "ffnews.com",
-      "published": "2026-12-04T21:01:21+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Just Called Micron Stock a Buy. Here's Why I'm Not Buying Yet.",
-      "url": "https://www.fool.com/investing/2026/12/04/goldman-sachs-just-called-micron-stock-a-buy-here-s-why-i-m-not-buying-yet/?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-04T20:57:02+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Stocks with strong January 2027 catalysts: earnings, FDA dates and more",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-strong-january-2027-catalysts-205232187.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-04T20:52:32+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Why Broadcom Is Morgan Stanley’s New Top AI Chip Stock",
-      "url": "https://www.barchart.com/story/news/9147173/why-broadcom-is-morgan-stanleys-new-top-ai-chip-stock",
-      "source": "barchart.com",
-      "published": "2026-12-04T20:47:07+00:00",
+      "title": "Kimberly-Clark Targets $1.9 Billion in Savings as Kenvue Integration Takes Shape",
+      "url": "https://www.marketbeat.com/instant-alerts/event-kimberly-clark-targets-19-billion-in-savings-as-kenvue-integration-takes-shape-2026-12-05/",
+      "source": "marketbeat.com",
+      "published": "2026-12-05T14:12:06+00:00",
       "tickers": [
         "MS"
       ]
     },
     {
-      "title": "Bank of America and Truist Dominate Corporate Insight’s 2026 Bank Monitor Awards",
-      "url": "https://ffnews.com/news/corporate-insight-releases-22nd-annual-bank-monitor-awards-recognizing-innovativ-a5f8f06c",
-      "source": "ffnews.com",
-      "published": "2026-12-04T20:43:37+00:00",
+      "title": "Bank of America investors privately question if it’s time for CEO Moynihan to resign: WSJ",
+      "url": "https://seekingalpha.com/news/4679767-bank-of-america-investors-query-if-ceo-should-resign",
+      "source": "seekingalpha.com",
+      "published": "2026-12-05T14:11:58+00:00",
       "tickers": [
         "BAC",
         "C"
       ]
     },
     {
-      "title": "Galderma Group AG (GALDY) Presents at J.P. Morgan European Healthcare CEO Call Series Transcript | $GALDY $GDERF",
-      "url": "https://seekingalpha.com/article/4974926-galderma-group-ag-galdy-presents-at-j-p-morgan-european-healthcare-ceo-call-series-transcript",
+      "title": "Morgan Stanley’s bull signal: Why European stocks could be set for a rebound",
+      "url": "https://www.investing.com/news/stock-market-news/morgan-stanleys-bull-signal-why-european-stocks-could-be-set-for-a-rebound-5068969",
+      "source": "investing.com",
+      "published": "2026-12-05T14:07:45+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Goldman Sachs Sees Global Equity Selling by Trend-Following Funds Nearing an End",
+      "url": "https://investorshub.advfn.com/market-news/article/41239/goldman-sachs-sees-global-equity-selling-by-trend-following-funds-nearing-an-end?.tsrc=rss",
+      "source": "advfn.com",
+      "published": "2026-12-05T13:50:00+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Capital One: A Rate Cap At 10% Would Be Devastating (Hold) | $COF",
+      "url": "https://seekingalpha.com/article/4975124-capital-one-a-rate-cap-at-10-percent-would-be-devastating-hold",
       "source": "seekingalpha.com",
-      "published": "2026-12-04T20:41:56+00:00",
+      "published": "2026-12-05T13:24:00+00:00",
+      "tickers": [
+        "C",
+        "COF"
+      ]
+    },
+    {
+      "title": "Wayfair Sees Growth Without a Market Rebound, Betting on Tech, Loyalty and Stores",
+      "url": "https://www.marketbeat.com/instant-alerts/event-wayfair-sees-growth-without-a-market-rebound-betting-on-tech-loyalty-and-stores-2026-12-05/",
+      "source": "marketbeat.com",
+      "published": "2026-12-05T13:12:10+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Goldman Sachs Tracks 208,000 Announced AI Layoffs Against 319,000 Data Centre Construction Jobs Since 2022",
+      "url": "https://www.ibtimes.co.uk/goldman-sachs-tracks-208000-announced-ai-layoffs-against-319000-data-centre-construction-jobs-1836832",
+      "source": "ibtimes.co.uk",
+      "published": "2026-12-05T13:10:24+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Morgan Stanley Cut Its Citigroup Target to $154 From $164. Can the Stock Still Climb 32%?",
+      "url": "https://www.tikr.com/blog/morgan-stanley-cut-its-citigroup-target-to-154-from-164-can-the-stock-still-climb-32?ref=yahoofinance&tlnk=yf-261205-6pqxf96w&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-05T13:07:05+00:00",
+      "tickers": [
+        "WFC",
+        "C",
+        "MS"
+      ]
+    },
+    {
+      "title": "Macro Matters: BNY’s Granet on Treasuries, Repo and Fed Policy",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-05/macro-matters-bny-s-granet-on-treasuries-repo-and-fed-policy",
+      "source": "bloomberg.com",
+      "published": "2026-12-05T13:00:00+00:00",
+      "tickers": [
+        "BK"
+      ]
+    },
+    {
+      "title": "Morgan Stanley senior economist: are millennials wealthier than you think?",
+      "url": "https://fortune.com/2026/12/05/millennials-wealth-gen-x-k-shaped-economy-morgan-stanley-sarah-wolfe/",
+      "source": "fortune.com",
+      "published": "2026-12-05T12:30:26+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Jan 4, 2026; Minneapolis, Minnesota, USA; Minnesota Vikings defensive coordinator Brian Flores looks on against the Green Bay Packers during the fourth quarter at U.S. Bank Stadium. Mandatory Credit: Matt Blewett-Imagn Images",
+      "url": "https://morganton.com/news/state-regional/north-carolina/image_10adfac5-6e9c-5df8-968c-c19efc50e445.html",
+      "source": "morganton.com",
+      "published": "2026-12-05T12:20:23+00:00",
+      "tickers": [
+        "USB"
+      ]
+    },
+    {
+      "title": "U.S. Bancorp $USB Stock Bought by Raymond James Financial Inc.",
+      "url": "https://www.tickerreport.com/banking-finance/13686162/u-s-bancorp-usb-stock-bought-by-raymond-james-financial-inc.html",
+      "source": "tickerreport.com",
+      "published": "2026-12-05T12:16:42+00:00",
+      "tickers": [
+        "USB"
+      ]
+    },
+    {
+      "title": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
+      "url": "https://www.fool.com/investing/2026/12/05/got-usd10000-unstoppable-growth-stocks-building-artificial-intelligence-ai-memory-supercycle/?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2026-12-05T12:15:02+00:00",
       "tickers": [
         "JPM"
       ]
     },
     {
-      "title": "Truist hires Catherine Fuchs as head of government affairs",
-      "url": "https://www.americanbanker.com/news/truist-hires-catherine-fuchs-as-head-of-government-affairs",
-      "source": "americanbanker.com",
-      "published": "2026-12-04T20:30:00+00:00",
+      "title": "Wells Fargo sounds alarm on T-Mobile over Elon Musk threat",
+      "url": "https://www.thestreet.com/investing/wells-fargo-sounds-alarm-on-t-mobile-over-elon-musk-threat?.tsrc=rss",
+      "source": "thestreet.com",
+      "published": "2026-12-05T12:03:00+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "College football viewing picks for December 5, 2026: How to watch Championship Saturday",
+      "url": "https://awfulannouncing.com/viewing-picks/december-5-2026-watch-championship-saturday.html",
+      "source": "awfulannouncing.com",
+      "published": "2026-12-05T12:00:35+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "State Street (NYSE:STT) versus AllianceBernstein (NYSE:AB) Head-To-Head Review",
+      "url": "https://www.tickerreport.com/banking-finance/13686115/state-street-nysestt-versus-alliancebernstein-nyseab-head-to-head-review.html",
+      "source": "tickerreport.com",
+      "published": "2026-12-05T11:58:42+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "Could Coinbase Really Climb %71? Goldman Sachs Just Cut Its Target for the Third Time Since October",
+      "url": "https://www.tikr.com/blog/could-coinbase-really-climb-%71-goldman-sachs-just-cut-its-target-for-the-third-time-since-october?ref=yahoofinance&tlnk=yf-261205-jrpgfmj2&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-05T11:54:14+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Shell PLC Unsponsored ADR $SHEL Stock Sold by Morgan Stanley",
+      "url": "https://www.tickerreport.com/banking-finance/13686100/shell-plc-unsponsored-adr-shel-stock-sold-by-morgan-stanley.html",
+      "source": "tickerreport.com",
+      "published": "2026-12-05T11:40:42+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Wake Forest will be missing a key defensive player for ACC Championship Game",
+      "url": "https://greensboro.com/sports/college/wfu/football/article_72355f06-f2c0-5ad9-bb30-3f45ba4ec670.html",
+      "source": "greensboro.com",
+      "published": "2026-12-05T11:39:00+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Robinhood Markets, Inc. $HOOD Holdings Boosted by Morgan Stanley",
+      "url": "https://www.tickerreport.com/banking-finance/13686088/robinhood-markets-inc-hood-holdings-boosted-by-morgan-stanley.html",
+      "source": "tickerreport.com",
+      "published": "2026-12-05T11:32:43+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Campari Group (OTCMKTS:DVDCF) Stock Gets Downgrade from Citigroup",
+      "url": "https://www.tickerreport.com/banking-finance/13686077/campari-group-otcmktsdvdcf-stock-gets-downgrade-from-citigroup.html",
+      "source": "tickerreport.com",
+      "published": "2026-12-05T11:30:45+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Truist Financial Initiates Coverage on Central Garden & Pet (NASDAQ:CENTA)",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-truist-financial-initiates-coverage-on-central-garden-pet-nasdaq-centa-2026-12-05/",
+      "source": "marketbeat.com",
+      "published": "2026-12-05T11:30:39+00:00",
       "tickers": [
         "C",
         "TFC"
-      ]
-    },
-    {
-      "title": "Morgan Stanley’s Andrew Percoco Just Upgraded Rivian on R2 Demand. Here’s What It Means for a 62-Year-Old With $100,000 in Rivian Stock",
-      "url": "https://247wallst.com/investing/2026/12/04/morgan-stanleys-andrew-percoco-just-upgraded-rivian-on-r2-demand-heres-what-it-means-for-a-62-year-old-with-100000-in-rivian-stock/",
-      "source": "247wallst.com",
-      "published": "2026-12-04T20:09:19+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Morgan Stanley Upgrades TELUS (TSE:T) to Equal Weight",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-morgan-stanley-upgrades-telus-tse-t-to-equal-weight-2026-12-04/",
-      "source": "marketbeat.com",
-      "published": "2026-12-04T20:06:37+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Morgan Stanley adds Alphabet to Fresh Money Buy List, stock jumps about 6%",
-      "url": "https://cryptobriefing.com/morgan-stanley-alphabet-fresh-money-buy-list/",
-      "source": "cryptobriefing.com",
-      "published": "2026-12-04T20:02:24+00:00",
-      "tickers": [
-        "MS"
       ]
     }
   ]
