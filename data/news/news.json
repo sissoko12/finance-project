@@ -1,6 +1,153 @@
 {
-  "last_updated": "2026-12-05T23:56:26.500395+00:00",
+  "last_updated": "2026-12-06T07:12:07.210859+00:00",
   "headlines": [
+    {
+      "title": "Morgan Stanley (NYSE:MS) Rating Lowered to \"Sell\" at Wall Street Zen",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-morgan-stanley-nyse-ms-rating-lowered-to-sell-at-wall-street-zen-2026-12-06/",
+      "source": "marketbeat.com",
+      "published": "2026-12-06T06:06:49+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Arrowhead Pharmaceuticals Maps REDEMPLO Expansion, Targets 2027 Approval",
+      "url": "https://www.marketbeat.com/instant-alerts/event-arrowhead-pharmaceuticals-maps-redemplo-expansion-targets-2027-approval-2026-12-05/",
+      "source": "marketbeat.com",
+      "published": "2026-12-06T04:12:09+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "L3Harris Technologies Plans $3 Billion Expansion as Missile Demand Outstrips Capacity",
+      "url": "https://www.marketbeat.com/instant-alerts/event-l3harris-technologies-plans-3-billion-expansion-as-missile-demand-outstrips-capacity-2026-12-05/",
+      "source": "marketbeat.com",
+      "published": "2026-12-06T01:12:09+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Bank of America sells $40,003 in Nuveen Municipal Credit shares",
+      "url": "https://www.investing.com/news/insider-trading-news/bank-of-america-sells-40003-in-nuveen-municipal-credit-shares-93CH-5069346",
+      "source": "investing.com",
+      "published": "2026-12-06T00:15:59+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "ACC Championship - Kenya Parrish, a \"Double Deac\" from Charlotte celebrates a Wake ...",
+      "url": "https://greensboro.com/image_8dad44ce-4cab-5c67-b609-5bfee32d5eb8.html",
+      "source": "greensboro.com",
+      "published": "2026-12-05T23:35:24+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "ACC Championship - Wake Forest fans celebrate in the closing seconds of the Deacons' ...",
+      "url": "https://greensboro.com/image_3d3e58d3-8ea1-5ea6-befd-fc03ccf7d37a.html",
+      "source": "greensboro.com",
+      "published": "2026-12-05T23:35:23+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "ACC Championship - Wake Forest head coach Jake Dickert talks with an official during ...",
+      "url": "https://greensboro.com/image_65b9d896-ecb7-574a-8d33-020d67fc5b14.html",
+      "source": "greensboro.com",
+      "published": "2026-12-05T23:25:25+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "ACC Championship - Wake Forest dance team members make confetti angels after the ...",
+      "url": "https://greensboro.com/image_973a25e5-13fe-59b5-84e9-a812b73e6c73.html",
+      "source": "greensboro.com",
+      "published": "2026-12-05T23:25:24+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "ACC Championship - Wake Forest's Carlos Hernandez (8) gives an upside down U to ...",
+      "url": "https://greensboro.com/image_900b4507-6da7-5b18-ace3-2432dafa3ae1.html",
+      "source": "greensboro.com",
+      "published": "2026-12-05T23:25:24+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "ACC Championship - A fan cheers on Wake Forest after a touchdown in the first half ...",
+      "url": "https://greensboro.com/image_09c586d6-e35a-51f6-86e7-5314edf986f5.html",
+      "source": "greensboro.com",
+      "published": "2026-12-05T23:10:30+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "ACC Championship - Wake Forest graduate and donor Bob McCreary acknowledges cheers ...",
+      "url": "https://greensboro.com/image_4b04290d-5d82-5227-9345-ffe95d364a69.html",
+      "source": "greensboro.com",
+      "published": "2026-12-05T23:10:30+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "ACC Championship - Wake Forest's Gio Lopez (3) dives for additional yardage in ...",
+      "url": "https://greensboro.com/image_8e025b4e-5862-5ebe-812a-ce6a3bbfa459.html",
+      "source": "greensboro.com",
+      "published": "2026-12-05T23:10:29+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "ACC Championship - Family of Davaughn and Joshua Peterson cheer on Wake Forest ...",
+      "url": "https://greensboro.com/image_3ece6b1f-4b5e-59ee-800c-076726fa4c03.html",
+      "source": "greensboro.com",
+      "published": "2026-12-05T23:10:29+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "ACC Championship - Wake Forest head coach Jake Dickert slaps hands with Gio Lopez ...",
+      "url": "https://greensboro.com/image_b467edf6-8fac-5f05-8726-16650ae0a6bc.html",
+      "source": "greensboro.com",
+      "published": "2026-12-05T23:10:29+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "ACC Championship - Wake Forest's Davaughn Patterson (5) gets protection from Wondame ...",
+      "url": "https://greensboro.com/image_baf01dde-a187-505c-8d9a-e54c28ae5bf0.html",
+      "source": "greensboro.com",
+      "published": "2026-12-05T23:10:28+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
     {
       "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
       "url": "https://www.techmeme.com/261205/p15#a261205p15",
@@ -143,152 +290,6 @@
       "url": "https://greensboro.com/image_80bb0d82-89b3-5140-9060-d8dbb863a4e5.html",
       "source": "greensboro.com",
       "published": "2026-12-05T18:55:00+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Jobs report shakes up 2027 Fed rate bets",
-      "url": "https://www.thestreet.com/fed/december-fed-rate-hike-2027-forecast-november-jobs?.tsrc=rss",
-      "source": "thestreet.com",
-      "published": "2026-12-05T18:47:00+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Bank of America secures US patent that names the XRP Ledger in its claims",
-      "url": "https://cryptobriefing.com/bank-of-america-patent-xrp-ledger/",
-      "source": "cryptobriefing.com",
-      "published": "2026-12-05T18:28:57+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "AI reshapes IIT placements, cuts traditional software jobs",
-      "url": "https://economictimes.indiatimes.com/jobs/hr-policies-trends/ai-reshapes-iit-placements-cuts-traditional-software-jobs/articleshow/136487686.cms",
-      "source": "indiatimes.com",
-      "published": "2026-12-05T18:23:18+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Goldman Sachs breaks from Micron’s CEO with a blunt 2028 verdict",
-      "url": "https://www.thestreet.com/investing/stocks/goldman-sachs-micron-2028-supply-outlook?.tsrc=rss",
-      "source": "thestreet.com",
-      "published": "2026-12-05T18:07:00+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "IWM Charges 0.19% for Small Caps. BNY Sells a 600-Stock Small-Cap ETF for 0.04%, and It Holds Under $100 Million",
-      "url": "https://247wallst.com/investing/etf/2026/12/05/iwm-charges-0-19-for-small-caps-bny-sells-a-600-stock-small-cap-etf-for-0-04-and-it-holds-under-100-million/",
-      "source": "247wallst.com",
-      "published": "2026-12-05T17:33:52+00:00",
-      "tickers": [
-        "BK"
-      ]
-    },
-    {
-      "title": "Bank Stocks To Follow Today - December 5th",
-      "url": "https://www.marketbeat.com/instant-alerts/list-bank-stocks-to-follow-today-december-5th-2026-12-05/",
-      "source": "marketbeat.com",
-      "published": "2026-12-05T17:12:09+00:00",
-      "tickers": [
-        "JPM",
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "JPMorgan: Adding Preferred Shares To My Christmas Stocking | $JPM",
-      "url": "https://seekingalpha.com/article/4974639-jpmorgan-adding-preferred-shares-to-my-christmas-stocking",
-      "source": "seekingalpha.com",
-      "published": "2026-12-05T16:35:00+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Why Nuvation Bio Stock Is In Focus After Ibtrozi Approval And Conference Updates",
-      "url": "https://finance.yahoo.com/healthcare/articles/why-nuvation-bio-stock-focus-160821726.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-05T16:08:21+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Morgan Stanley Dropped 12% in a Month. Its Strategist Says “The Next Leg of the Bull Market Is Beginning”",
-      "url": "https://www.tikr.com/blog/morgan-stanley-dropped-12-in-a-month-its-strategist-says-the-next-leg-of-the-bull-market-is-beginning?ref=yahoofinance&tlnk=yf-261205-fgpwvqp7&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-05T15:51:18+00:00",
-      "tickers": [
-        "GS",
-        "MS"
-      ]
-    },
-    {
-      "title": "Watch tailgating at the ACC Championship Game in Charlotte",
-      "url": "https://greensboro.com/sports/college/wfu/football/article_36001d57-d5b3-5ed8-a7aa-2b2e5ab9850d.html",
-      "source": "greensboro.com",
-      "published": "2026-12-05T15:47:00+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Bank of America (BAC) Faces Investor Pressure Over CEO Succession and Board Renewal",
-      "url": "https://www.gurufocus.com/news/9241432/bank-of-america-bac-faces-investor-pressure-over-ceo-succession-and-board-renewal",
-      "source": "gurufocus.com",
-      "published": "2026-12-05T15:25:26+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "BofA, Coinbase in losers; Goldman Sachs, Hut 8 among gainers: week's financials wrap",
-      "url": "https://seekingalpha.com/news/4679676-bofa-coinbase-in-losers-goldman-sachs-hut-8-among-gainers-weeks-financials-wrap",
-      "source": "seekingalpha.com",
-      "published": "2026-12-05T15:00:28+00:00",
-      "tickers": [
-        "BAC",
-        "C",
-        "GS"
-      ]
-    },
-    {
-      "title": "'Devastating': Senior Florida couple says crooks drained $65K in 520 withdrawals — and Truist Bank only covered $4,100",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/devastating-senior-florida-couple-says-150000300.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-05T15:00:00+00:00",
-      "tickers": [
-        "C",
-        "TFC"
-      ]
-    },
-    {
-      "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
-      "source": "bloomberg.com",
-      "published": "2026-12-05T14:57:41+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Bank of America (BAC) Faces CEO Succession Pressure and Board Overhaul Calls",
-      "url": "https://www.gurufocus.com/news/9241424/bank-of-america-bac-faces-ceo-succession-pressure-and-board-overhaul-calls",
-      "source": "gurufocus.com",
-      "published": "2026-12-05T14:55:32+00:00",
       "tickers": [
         "BAC",
         "C"
