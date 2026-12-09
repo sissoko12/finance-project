@@ -1,283 +1,278 @@
 {
-  "last_updated": "2026-12-09T02:52:12.373600+00:00",
+  "last_updated": "2026-12-09T16:17:57.148214+00:00",
   "headlines": [
     {
-      "title": "Wealthfront Corporation (WLTH) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript | $WLTH",
-      "url": "https://seekingalpha.com/article/4976022-wealthfront-corporation-wlth-presents-at-goldman-sachs-2026-u-s-financial-services-conference",
+      "title": "DigitalOcean’s selloff creates 'attractive entry point,' Morgan Stanley says",
+      "url": "https://seekingalpha.com/news/4680746-digitaloceans-selloff-creates-attractive-entry-point-morgan-stanley-says",
       "source": "seekingalpha.com",
-      "published": "2026-12-09T01:45:15+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "US Regulators Keep Citi Under Consent Orders Due to Data Reporting Issues",
-      "url": "https://www.pymnts.com/legal/bank-regulation/2026/us-regulators-keep-citi-under-consent-orders-due-to-data-reporting-issues/",
-      "source": "pymnts.com",
-      "published": "2026-12-09T01:39:56+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty",
-      "source": "bloomberg.com",
-      "published": "2026-12-09T01:23:06+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "The Williams Companies, Inc. (WMB) Presents at 25th Annual Wells Fargo Energy and Power Symposium 2026 Transcript | $WMB",
-      "url": "https://seekingalpha.com/article/4976031-the-williams-companies-inc-wmb-presents-at-25th-annual-wells-fargo-energy-and-power-symposium",
-      "source": "seekingalpha.com",
-      "published": "2026-12-09T01:15:27+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Franklin Templeton Inc. (BEN) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript | $BEN",
-      "url": "https://seekingalpha.com/article/4976021-franklin-templeton-inc-ben-presents-at-goldman-sachs-2026-u-s-financial-services-conference",
-      "source": "seekingalpha.com",
-      "published": "2026-12-09T01:15:19+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "J.P. Morgan REIT Sets Up $3B DST Program With UPREIT Option",
-      "url": "https://altswire.com/jpmreit-3-billion-dst-program/",
-      "source": "altswire.com",
-      "published": "2026-12-09T01:02:27+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "S&P Global Inc. (SPGI) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript | $SPGI",
-      "url": "https://seekingalpha.com/article/4976050-s-and-p-global-inc-spgi-presents-at-goldman-sachs-2026-u-s-financial-services-conference",
-      "source": "seekingalpha.com",
-      "published": "2026-12-09T00:15:11+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Zions Bancorporation, National Association (ZION) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript",
-      "url": "https://seekingalpha.com/article/4975994-zions-bancorporation-national-association-zion-presents-at-goldman-sachs-2026-u-s-financial",
-      "source": "seekingalpha.com",
-      "published": "2026-12-09T00:15:08+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Dimon, Solomon Among CEOs Invited to Meet Trump’s AI Task Force",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/dimon-solomon-among-ceos-invited-to-meet-trump-s-ai-task-force",
-      "source": "bloomberg.com",
-      "published": "2026-12-09T00:13:43+00:00",
-      "tickers": [
-        "JPM",
-        "GS"
-      ]
-    },
-    {
-      "title": "Cisco Systems Sees $9 Billion in AI Revenue as Network Refresh Opportunity Grows",
-      "url": "https://www.marketbeat.com/instant-alerts/event-cisco-systems-sees-9-billion-in-ai-revenue-as-network-refresh-opportunity-grows-2026-12-08/",
-      "source": "marketbeat.com",
-      "published": "2026-12-09T00:12:45+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Invesco Ltd. (IVZ) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript | $IVZ",
-      "url": "https://seekingalpha.com/article/4976011-invesco-ltd-ivz-presents-at-goldman-sachs-2026-u-s-financial-services-conference-transcript",
-      "source": "seekingalpha.com",
-      "published": "2026-12-08T23:45:08+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Elanco upgraded, Zoetis downgraded at Morgan Stanley | $ZTS $ELAN",
-      "url": "https://seekingalpha.com/news/4680569-elanco-upgraded-zoetis-downgraded-morgan-stanley",
-      "source": "seekingalpha.com",
-      "published": "2026-12-08T23:17:22+00:00",
+      "published": "2026-12-09T14:36:17+00:00",
       "tickers": [
         "MS"
       ]
     },
     {
-      "title": "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
-      "url": "https://www.marketbeat.com/instant-alerts/event-visa-ceo-us-payment-volume-up-10-as-consumer-spending-holds-firm-2026-12-08/",
-      "source": "marketbeat.com",
-      "published": "2026-12-08T23:12:10+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Citi (C) Shares Fall as Regulators Keep Consent Orders in Place",
-      "url": "https://www.gurufocus.com/news/9246081/citi-c-shares-fall-as-regulators-keep-consent-orders-in-place",
-      "source": "gurufocus.com",
-      "published": "2026-12-08T23:11:15+00:00",
+      "title": "Fed Hikes Are All About Credibility, Says Citi’s Clark",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-hikes-are-all-about-credibility-says-citi-s-clark-video",
+      "source": "bloomberg.com",
+      "published": "2026-12-09T14:17:10+00:00",
       "tickers": [
         "C"
       ]
     },
     {
-      "title": "S&P Global Inc Goldman Sachs U.S. Financial Services Conference Transcript",
-      "url": "https://www.gurufocus.com/news/9246068/sp-global-inc-goldman-sachs-us-financial-services-conference-transcript",
-      "source": "gurufocus.com",
-      "published": "2026-12-08T23:05:24+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Lincoln International Inc Goldman Sachs U.S. Financial Services Conference Transcript",
-      "url": "https://www.gurufocus.com/news/9246066/lincoln-international-inc-goldman-sachs-us-financial-services-conference-transcript",
-      "source": "gurufocus.com",
-      "published": "2026-12-08T23:05:24+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Cinemark Holdings Inc Wells Fargo TMT Summit Transcript",
-      "url": "https://www.gurufocus.com/news/9246062/cinemark-holdings-inc-wells-fargo-tmt-summit-transcript",
-      "source": "gurufocus.com",
-      "published": "2026-12-08T23:05:22+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Affiliated Managers Group Inc Goldman Sachs U.S. Financial Services Conference Transcript",
-      "url": "https://www.gurufocus.com/news/9246058/affiliated-managers-group-inc-goldman-sachs-us-financial-services-conference-transcript",
-      "source": "gurufocus.com",
-      "published": "2026-12-08T23:05:21+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Brookfield Corporation (BN:CA) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript | $BAMGF $BAMKF $BKFAF $BKAMF $BROXF",
-      "url": "https://seekingalpha.com/article/4976036-brookfield-corporation-bn-ca-presents-at-goldman-sachs-2026-u-s-financial-services-conference",
-      "source": "seekingalpha.com",
-      "published": "2026-12-08T23:05:07+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "JPMorgan Chase Denies Dark Web Data Leak Claim as Shares Briefly Fall 3%",
-      "url": "https://dailyhodl.com/2026/12/08/jpmorgan-chase-denies-dark-web-data-leak-claim-as-shares-briefly-fall-3/",
-      "source": "dailyhodl.com",
-      "published": "2026-12-08T23:03:18+00:00",
+      "title": "JPMorgan Builds AI Lab to Train ‘Foundation Models’ for Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-builds-ai-lab-to-train-foundation-models-for-markets",
+      "source": "bloomberg.com",
+      "published": "2026-12-09T14:09:39+00:00",
       "tickers": [
         "JPM"
       ]
     },
     {
-      "title": "Stocks Rebound Ahead of Fed Decision as AI Concerns Persist",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-08/the-close-12-8-2026-video",
-      "source": "bloomberg.com",
-      "published": "2026-12-08T22:58:38+00:00",
+      "title": "JPMorgan Chase & Co. Upgrades Antero Resources (NYSE:AR) to \"Overweight\"",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-jpmorgan-chase-co-upgrades-antero-resources-nyse-ar-to-overweight-2026-12-09/",
+      "source": "marketbeat.com",
+      "published": "2026-12-09T14:06:34+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "J.B. Hunt Transport Services (NASDAQ:JBHT) Upgraded at Morgan Stanley",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-jb-hunt-transport-services-nasdaq-jbht-upgraded-at-morgan-stanley-2026-12-09/",
+      "source": "marketbeat.com",
+      "published": "2026-12-09T14:06:33+00:00",
       "tickers": [
         "MS"
       ]
     },
     {
-      "title": "Wells Fargo Initiates Charles River (CRL) at Overweight With $420 Target",
-      "url": "https://www.gurufocus.com/news/9245885/wells-fargo-initiates-charles-river-crl-at-overweight-with-420-target",
+      "title": "Landstar System (NASDAQ:LSTR) Stock Bumped Up to Equal Weight by Morgan Stanley",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-landstar-system-nasdaq-lstr-stock-bumped-up-to-equal-weight-by-morgan-stanley-2026-12-09/",
+      "source": "marketbeat.com",
+      "published": "2026-12-09T14:06:33+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Morgan Stanley Upgrades Old Dominion Freight Line (NASDAQ:ODFL) to Overweight",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-morgan-stanley-upgrades-old-dominion-freight-line-nasdaq-odfl-to-overweight-2026-12-09/",
+      "source": "marketbeat.com",
+      "published": "2026-12-09T14:06:33+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Saia (NASDAQ:SAIA) Stock Rating Upgraded by Morgan Stanley",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-saia-nasdaq-saia-stock-rating-upgraded-by-morgan-stanley-2026-12-09/",
+      "source": "marketbeat.com",
+      "published": "2026-12-09T14:06:33+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "TFI International (NYSE:TFII) Stock Rating Lowered by Morgan Stanley",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-tfi-international-nyse-tfii-stock-rating-lowered-by-morgan-stanley-2026-12-09/",
+      "source": "marketbeat.com",
+      "published": "2026-12-09T14:06:32+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Oracle in spotlight as Morgan Stanley cuts price target, leans 'constructive' into Q2 results",
+      "url": "https://seekingalpha.com/news/4680737-oracle-in-spotlight-as-morgan-stanley-cuts-price-target-leans-constructive-into-q2-results",
+      "source": "seekingalpha.com",
+      "published": "2026-12-09T14:05:34+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Morgan Stanley Cut Its Seagate Target to $1,073. It Still Sees 109% Upside",
+      "url": "https://www.tikr.com/blog/seagate-stock-morgan-stanley-price-target-upside?ref=yahoofinance&tlnk=yf-261209-vqm9hrw2&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-09T13:57:48+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Fidelity National Information downgraded at J.P. Morgan, Automatic Data Processing raised",
+      "url": "https://seekingalpha.com/news/4680734-fidelity-national-information-downgraded-at-jp-morgan-automatic-data-processing-raised",
+      "source": "seekingalpha.com",
+      "published": "2026-12-09T13:53:20+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "INVH Downgraded by Wells Fargo -- Price Target Lowered to $29",
+      "url": "https://www.gurufocus.com/news/9247643/invh-downgraded-by-wells-fargo-price-target-lowered-to-29",
       "source": "gurufocus.com",
-      "published": "2026-12-08T22:26:18+00:00",
+      "published": "2026-12-09T13:43:20+00:00",
       "tickers": [
         "WFC",
         "C"
       ]
     },
     {
-      "title": "Citigroup (C) Faces Longer Wait for Consent Order Relief Through 2026",
-      "url": "https://www.gurufocus.com/news/9245883/citigroup-c-faces-longer-wait-for-consent-order-relief-through-2026",
+      "title": "GEHC Downgraded to Sell by Citigroup, Price Target Held at $79",
+      "url": "https://www.gurufocus.com/news/9247642/gehc-downgraded-to-sell-by-citigroup-price-target-held-at-79",
       "source": "gurufocus.com",
-      "published": "2026-12-08T22:25:29+00:00",
+      "published": "2026-12-09T13:42:52+00:00",
       "tickers": [
         "C"
       ]
     },
     {
-      "title": "Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $57 Million Stake Is Now Worth More Than $800 Million, and at 67 He Began to Sell",
-      "url": "https://247wallst.com/investing/2026/12/08/jamie-dimon-bet-half-his-money-on-one-bank-stock-in-2000-after-he-was-fired-at-42-the-57-million-stake-is-now-worth-more-than-800-million-and-at-67-he-began-to-sell/",
-      "source": "247wallst.com",
-      "published": "2026-12-08T22:23:00+00:00",
+      "title": "FIS Downgraded by JP Morgan to Underweight, Price Target Cut to $30",
+      "url": "https://www.gurufocus.com/news/9247635/fis-downgraded-by-jp-morgan-to-underweight-price-target-cut-to-30",
+      "source": "gurufocus.com",
+      "published": "2026-12-09T13:40:00+00:00",
       "tickers": [
-        "JPM",
+        "JPM"
+      ]
+    },
+    {
+      "title": "PHM Upgraded by Citigroup to Buy, Price Target Raised to $161",
+      "url": "https://www.gurufocus.com/news/9247627/phm-upgraded-by-citigroup-to-buy-price-target-raised-to-161",
+      "source": "gurufocus.com",
+      "published": "2026-12-09T13:36:42+00:00",
+      "tickers": [
         "C"
       ]
     },
     {
-      "title": "Simon Property Group at Goldman Sachs conference: growth stays firm",
-      "url": "https://www.investing.com/news/transcripts/simon-property-group-at-goldman-sachs-conference-growth-stays-firm-93CH-5074883",
-      "source": "investing.com",
-      "published": "2026-12-08T22:12:37+00:00",
+      "title": "ZBH Upgraded by Citigroup to Buy, Price Target Raised to $126",
+      "url": "https://www.gurufocus.com/news/9247625/zbh-upgraded-by-citigroup-to-buy-price-target-raised-to-126",
+      "source": "gurufocus.com",
+      "published": "2026-12-09T13:35:53+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "COO Upgraded to Buy by Citigroup, Price Target Raised to $72",
+      "url": "https://www.gurufocus.com/news/9247624/coo-upgraded-to-buy-by-citigroup-price-target-raised-to-72",
+      "source": "gurufocus.com",
+      "published": "2026-12-09T13:35:27+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Goldman Sachs says faster AI progress could slow capital spending",
+      "url": "https://cryptobriefing.com/goldman-sachs-faster-ai-slower-capex/",
+      "source": "cryptobriefing.com",
+      "published": "2026-12-09T13:34:28+00:00",
       "tickers": [
         "GS"
       ]
     },
     {
-      "title": "AMG at Goldman Sachs conference: alternatives drive growth",
-      "url": "https://www.investing.com/news/transcripts/amg-at-goldman-sachs-conference-alternatives-drive-growth-93CH-5074881",
-      "source": "investing.com",
-      "published": "2026-12-08T22:11:38+00:00",
+      "title": "ADP Upgraded by JP Morgan to Neutral -- Price Target Raised to $335",
+      "url": "https://www.gurufocus.com/news/9247619/adp-upgraded-by-jp-morgan-to-neutral-price-target-raised-to-335",
+      "source": "gurufocus.com",
+      "published": "2026-12-09T13:33:44+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "ABG Upgraded by JP Morgan to Neutral, Price Target Raised to $215",
+      "url": "https://www.gurufocus.com/news/9247615/abg-upgraded-by-jp-morgan-to-neutral-price-target-raised-to-215",
+      "source": "gurufocus.com",
+      "published": "2026-12-09T13:32:30+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "JPMorgan, Goldman CEOs among leaders invited to attend Trump's AI taskforce roundtable - report",
+      "url": "https://seekingalpha.com/news/4680722-jpmorgan-goldman-ceos-among-leaders-invited-to-attend-trumps-ai-taskforce-roundtable---report",
+      "source": "seekingalpha.com",
+      "published": "2026-12-09T13:31:07+00:00",
       "tickers": [
         "GS"
       ]
     },
     {
-      "title": "Jan 2, 2026; Charlotte, NC, USA; Dukes Mayo Bowl mascot Tubby during the first quarter between the Wake Forest Demon Deacons and the Mississippi State Bulldogs at Bank of America Stadium. Mandatory Credit: Jim Dedmon-Imagn Images",
-      "url": "https://greensboro.com/news/state-regional/north-carolina/image_4cec42fc-33f9-5490-b52f-f480b40352d6.html",
-      "source": "greensboro.com",
-      "published": "2026-12-08T22:07:52+00:00",
+      "title": "AutoZone (NYSE:AZO) Stock Gets Price Target Reduction from Truist Financial",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-autozone-nyse-azo-stock-gets-price-target-reduction-from-truist-financial-2026-12-09/",
+      "source": "marketbeat.com",
+      "published": "2026-12-09T13:30:43+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "lululemon athletica (NASDAQ:LULU) Price Target Cut to $100.00 by Analysts at Bank of America",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-lululemon-athletica-nasdaq-lulu-price-target-cut-to-10000-by-analysts-at-bank-of-america-2026-12-09/",
+      "source": "marketbeat.com",
+      "published": "2026-12-09T13:30:37+00:00",
       "tickers": [
         "BAC",
         "C"
       ]
     },
     {
-      "title": "U.S. Bancorp Announces Quarterly Dividends",
-      "url": "http://www.businesswire.com/news/home/20261208362032/en/U.S.-Bancorp-Announces-Quarterly-Dividends/?feedref=JjAwJuNHiystnCoBq_hl-aH2gtkQQ1l6W3ZaPesXFm57cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX8eF_GK2rQqAnK3e1SETIZU",
-      "source": "businesswire.com",
-      "published": "2026-12-08T22:06:00+00:00",
-      "tickers": [
-        "USB"
-      ]
-    },
-    {
-      "title": "Morgan Stanley Emerging Mrkt Domestic Debt Fd Inc decreases dividend by 33.3% to $0.14",
-      "url": "https://seekingalpha.com/news/4680561-morgan-stanley-emerging-mrkt-domestic-debt-fd-inc-decreases-dividend-by-333-to-014",
-      "source": "seekingalpha.com",
-      "published": "2026-12-08T22:05:29+00:00",
+      "title": "Morgan Stanley Has Lowered Expectations for lululemon athletica (NASDAQ:LULU) Stock Price",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-morgan-stanley-has-lowered-expectations-for-lululemon-athletica-nasdaq-lulu-stock-price-2026-12-09/",
+      "source": "marketbeat.com",
+      "published": "2026-12-09T13:30:35+00:00",
       "tickers": [
         "MS"
       ]
     },
     {
-      "title": "Cisco Systems Inc Wells Fargo TMT Summit Transcript",
-      "url": "https://www.gurufocus.com/news/9245857/cisco-systems-inc-wells-fargo-tmt-summit-transcript",
-      "source": "gurufocus.com",
-      "published": "2026-12-08T22:05:24+00:00",
+      "title": "JetBlue Airways (NASDAQ:JBLU) Stock Price Target Lowered at Morgan Stanley",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-jetblue-airways-nasdaq-jblu-stock-price-target-lowered-at-morgan-stanley-2026-12-09/",
+      "source": "marketbeat.com",
+      "published": "2026-12-09T13:30:34+00:00",
       "tickers": [
-        "WFC",
+        "MS"
+      ]
+    },
+    {
+      "title": "Inventiva (NASDAQ:IVA) Downgraded by Truist Financial to Hold",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-inventiva-nasdaq-iva-downgraded-by-truist-financial-to-hold-2026-12-09/",
+      "source": "marketbeat.com",
+      "published": "2026-12-09T13:30:33+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "Citi’s medtech reset: 2 upgrades, 2 downgrades and 2 top picks for 2027",
+      "url": "https://www.investing.com/news/stock-market-news/citis-medtech-reset-2-upgrades-2-downgrades-and-2-top-picks-for-2027-5076500",
+      "source": "investing.com",
+      "published": "2026-12-09T13:29:16+00:00",
+      "tickers": [
         "C"
+      ]
+    },
+    {
+      "title": "Cooper Companies (NASDAQ:COO) Stock Rating Raised to Buy at Citigroup",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-cooper-companies-nasdaq-coo-stock-rating-raised-to-buy-at-citigroup-2026-12-09/",
+      "source": "marketbeat.com",
+      "published": "2026-12-09T13:25:51+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Automatic Data Processing (NASDAQ:ADP) Stock Moved Up to Neutral by JPMorgan Chase & Co.",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-automatic-data-processing-nasdaq-adp-stock-moved-up-to-neutral-by-jpmorgan-chase-co-2026-12-09/",
+      "source": "marketbeat.com",
+      "published": "2026-12-09T13:25:44+00:00",
+      "tickers": [
+        "JPM"
       ]
     }
   ]
