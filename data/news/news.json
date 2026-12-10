@@ -1,292 +1,282 @@
 {
-  "last_updated": "2026-12-10T06:22:51.599207+00:00",
+  "last_updated": "2026-12-10T23:22:05.157463+00:00",
   "headlines": [
     {
-      "title": "California Resources Corporation (CRC) Presents at 25th Annual Wells Fargo Energy and Power Symposium 2026 - Slideshow | $CRC",
-      "url": "https://seekingalpha.com/article/4976579-california-resources-corporation-crc-presents-at-25th-annual-wells-fargo-energy-and-power",
-      "source": "seekingalpha.com",
-      "published": "2026-12-10T05:07:33+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "China Aims for Chip Self-Sufficiency: Goldman's Si Fu",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-10/china-aims-for-chip-self-sufficiency-goldman-s-si-fu-video",
-      "source": "bloomberg.com",
-      "published": "2026-12-10T04:46:41+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "'Moynihan: AI spending will fuel the economy for 'several more years''",
-      "url": "https://awesomecapital.blogspot.com/2026/12/moynihan-ai-spending-will-fuel-economy.html",
-      "source": "awesomecapital.blogspot.com",
-      "published": "2026-12-10T03:14:20+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "‘A New Cyclical Bull Just Started,’ Morgan Stanley’s Mike Wilson Just Said. Here’s How the Last 35 Bounces Like This One Ended for a 67-Year-Old’s $1 Million in an Index Fund",
-      "url": "https://247wallst.com/investing/2026/12/09/a-new-cyclical-bull-just-started-morgan-stanleys-mike-wilson-just-said-heres-how-the-last-35-bounces-like-this-one-ended-for-a-67-year-olds-1-million-in-an-index-fund/",
-      "source": "247wallst.com",
-      "published": "2026-12-10T03:13:00+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Coinbase Global Calls Quantum Security ‘Code Red’ as It Plans for 2027 Growth",
-      "url": "https://www.marketbeat.com/instant-alerts/event-coinbase-global-calls-quantum-security-code-red-as-it-plans-for-2027-growth-2026-12-09/",
+      "title": "JPMorgan Chase & Co. (NYSE:JPM) Stock Price Down 3.1% - Here's What Happened",
+      "url": "https://www.marketbeat.com/instant-alerts/price-jpmorgan-chase-co-nyse-jpm-stock-price-down-31-heres-what-happened-2026-12-10/",
       "source": "marketbeat.com",
-      "published": "2026-12-10T03:12:07+00:00",
+      "published": "2026-12-10T22:20:48+00:00",
       "tickers": [
-        "MS"
+        "JPM"
       ]
     },
     {
-      "title": "IBM’s Quantum Day could speed up quantum-safe product sales, Bank of America says",
-      "url": "https://cryptobriefing.com/ibm-quantum-day-quantum-safe-products/",
-      "source": "cryptobriefing.com",
-      "published": "2026-12-10T02:10:09+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Wells Fargo Sees Lower-Income Spending Rebound as Wages Improve",
-      "url": "https://www.pymnts.com/consumer-insights/2026/wells-fargo-sees-lower-income-spending-rebound-as-wages-improve/",
-      "source": "pymnts.com",
-      "published": "2026-12-10T01:55:58+00:00",
-      "tickers": [
-        "WFC",
-        "C",
-        "GS",
-        "BK"
-      ]
-    },
-    {
-      "title": "Saba Capital buys $372,371 in BNY Mellon Strategic Municipals",
-      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-372371-in-bny-mellon-strategic-municipals-93CH-5077976",
-      "source": "investing.com",
-      "published": "2026-12-10T01:45:57+00:00",
-      "tickers": [
-        "BK"
-      ]
-    },
-    {
-      "title": "LPL Adds $500M Illinois Firm, $360M Texas Team in Recruiting Push",
-      "url": "https://altswire.com/lpl-adds-860m-teams-kestra-wells-fargo/",
-      "source": "altswire.com",
-      "published": "2026-12-10T01:05:09+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Onex Corporation (ONEX:CA) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript | $ONEXF",
-      "url": "https://seekingalpha.com/article/4976467-onex-corporation-onex-ca-presents-at-goldman-sachs-2026-u-s-financial-services-conference",
-      "source": "seekingalpha.com",
-      "published": "2026-12-10T00:35:14+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Blue Owl Capital Inc. (OWL) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript | $OWL",
-      "url": "https://seekingalpha.com/article/4976459-blue-owl-capital-inc-owl-presents-at-goldman-sachs-2026-u-s-financial-services-conference",
-      "source": "seekingalpha.com",
-      "published": "2026-12-10T00:15:21+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Bank of America CEO says heavy AI spending will fuel the economy for 'several more years'",
-      "url": "https://www.foxbusiness.com/business-leaders/bank-america-ceo-says-heavy-ai-spending-will-fuel-economy-several-more-years",
-      "source": "foxbusiness.com",
-      "published": "2026-12-10T00:10:09+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "UMH Properties expands credit facility to $340M, adds BofA",
-      "url": "https://www.investing.com/news/company-news/umh-properties-expands-credit-facility-to-340m-adds-bofa-93CH-5077801",
-      "source": "investing.com",
-      "published": "2026-12-09T23:12:27+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "The EW Scripps Co Wells Fargo TMT Summit Transcript",
-      "url": "https://www.gurufocus.com/news/9248901/the-ew-scripps-co-wells-fargo-tmt-summit-transcript",
-      "source": "gurufocus.com",
-      "published": "2026-12-09T23:05:22+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Magnite Inc Wells Fargo TMT Summit Transcript",
-      "url": "https://www.gurufocus.com/news/9248903/magnite-inc-wells-fargo-tmt-summit-transcript",
-      "source": "gurufocus.com",
-      "published": "2026-12-09T23:05:22+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "The Timken Company (TKR) Presents at Goldman Sachs Industrials and Materials Conference 2026 - Slideshow | $TKR",
-      "url": "https://seekingalpha.com/article/4976497-the-timken-company-tkr-presents-at-goldman-sachs-industrials-and-materials-conference-2026",
-      "source": "seekingalpha.com",
-      "published": "2026-12-09T23:03:08+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Restarts GFI Coverage at Neutral, $38 Target After Merger Talks End",
-      "url": "https://www.gurufocus.com/news/9248846/goldman-sachs-restarts-gfi-coverage-at-neutral-38-target-after-merger-talks-end",
-      "source": "gurufocus.com",
-      "published": "2026-12-09T22:55:05+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Wells Fargo & Company (WFC) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript | $WFC $WFCNP",
-      "url": "https://seekingalpha.com/article/4976493-wells-fargo-and-company-wfc-presents-at-goldman-sachs-2026-u-s-financial-services-conference",
-      "source": "seekingalpha.com",
-      "published": "2026-12-09T22:45:20+00:00",
-      "tickers": [
-        "WFC",
-        "C",
-        "GS"
-      ]
-    },
-    {
-      "title": "Why Morgan Stanley Thinks You Should Buy DigitalOcean Stock Here",
-      "url": "https://www.barchart.com/story/news/9215095/why-morgan-stanley-thinks-you-should-buy-digitalocean-stock-here",
-      "source": "barchart.com",
-      "published": "2026-12-09T22:36:51+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Equifax Inc. (EFX) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript | $EFX",
-      "url": "https://seekingalpha.com/article/4976414-equifax-inc-efx-presents-at-goldman-sachs-2026-u-s-financial-services-conference-transcript",
-      "source": "seekingalpha.com",
-      "published": "2026-12-09T22:35:08+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "U.S. Bank Increases Prime Lending Rate to 7.25 Percent",
-      "url": "http://www.businesswire.com/news/home/20261209700704/en/U.S.-Bank-Increases-Prime-Lending-Rate-to-7.25-Percent/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ",
-      "source": "businesswire.com",
-      "published": "2026-12-09T22:30:00+00:00",
+      "title": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+ (Julie Bort/TechCrunch)",
+      "url": "https://www.techmeme.com/261210/p50#a261210p50",
+      "source": "techmeme.com",
+      "published": "2026-12-10T22:10:00+00:00",
       "tickers": [
         "USB"
       ]
     },
     {
-      "title": "Wells Fargo CEO plans more layoffs as he touts AI-driven efficiencies",
-      "url": "https://www.bizjournals.com/sanfrancisco/news/2026/12/09/wells-fargo-layoffs-ceo-charlie-scharf-ai-wfc.html?ana=brss_1543",
+      "title": "Invest International invests €40 million to strengthen Europe’s sustainable maritime future",
+      "url": "https://www.hellenicshippingnews.com/invest-international-invests-e40-million-to-strengthen-europes-sustainable-maritime-future/",
+      "source": "hellenicshippingnews.com",
+      "published": "2026-12-10T22:00:41+00:00",
+      "tickers": [
+        "USB"
+      ]
+    },
+    {
+      "title": "JPMorgan’s longtime No. 2 exec to exit with $115M — as bank still seeks successor to Jamie Dimon",
+      "url": "https://nypost.com/2026/12/10/business/jpmorgans-longtime-no-2-exits-with-115m-amid-hunt-for-dimon-successor/",
+      "source": "nypost.com",
+      "published": "2026-12-10T21:56:45+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Western Digital (WDC) Stock Gets Fair Value Trim As Analysts Cut Targets",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-stock-gets-211122177.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-10T21:11:22+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "source": "techcrunch.com",
+      "published": "2026-12-10T21:09:57+00:00",
+      "tickers": [
+        "USB"
+      ]
+    },
+    {
+      "title": "Bank of America to end 2026 with 3,000 fewer employees",
+      "url": "https://www.bizjournals.com/charlotte/news/2026/12/10/bank-of-america-employee-attrition-ai-jobs-banking.html?ana=brss_1543",
       "source": "bizjournals.com",
-      "published": "2026-12-09T22:27:44+00:00",
+      "published": "2026-12-10T21:08:16+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Goldman Sachs hits $750B sustainable finance goal four years ahead of schedule",
+      "url": "https://seekingalpha.com/news/4681349-goldman-sachs-hits-750b-sustainable-finance-goal-four-years-ahead-of-schedule",
+      "source": "seekingalpha.com",
+      "published": "2026-12-10T21:03:40+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Private Debt Is the Weakest Link in US Credit Markets, Says BofA (Podcast)",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-10/private-debt-is-the-weakest-link-in-us-credit-markets-says-bofa-podcast",
+      "source": "bloomberg.com",
+      "published": "2026-12-10T21:00:00+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Coty (COTY) Shares Drop 11% as Goldman Sachs Downgrades to Sell on Gucci License Loss",
+      "url": "https://www.gurufocus.com/news/9251083/coty-coty-shares-drop-11-as-goldman-sachs-downgrades-to-sell-on-gucci-license-loss",
+      "source": "gurufocus.com",
+      "published": "2026-12-10T20:55:59+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Sector Update: Energy Stocks Lower in Late Afternoon Trading",
+      "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-lower-afternoon-205431462.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-10T20:54:31+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "Lam Research Stocks Fall 4.13% as Citi Cuts Its Target to $335",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-stocks-fall-4-204913111.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-10T20:49:13+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Goldman Sachs Issues Stark Warning on Target Stock for 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-issues-stark-warning-203535416.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-10T20:35:35+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Wells Fargo CEO signals more layoffs as bank pursues AI efficiency gains",
+      "url": "https://www.bizjournals.com/philadelphia/news/2026/12/10/wells-fargo-layoffs-ceo-charlie-scharf-ai-wfc.html?ana=brss_1543",
+      "source": "bizjournals.com",
+      "published": "2026-12-10T20:33:37+00:00",
       "tickers": [
         "WFC",
         "C"
       ]
     },
     {
-      "title": "Trump, Dimon Tout Work to Protect Infrastructure at AI Meeting",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/trump-dimon-tout-work-to-protect-infrastructure-at-ai-meeting",
-      "source": "bloomberg.com",
-      "published": "2026-12-09T22:27:02+00:00",
-      "tickers": [
-        "JPM",
-        "GS"
-      ]
-    },
-    {
-      "title": "BNY Increases Prime Lending Rate to 7.25%",
-      "url": "https://www.prnewswire.com/news-releases/bny-increases-prime-lending-rate-to-7-25-302962548.html",
-      "source": "prnewswire.com",
-      "published": "2026-12-09T22:24:00+00:00",
-      "tickers": [
-        "BK"
-      ]
-    },
-    {
-      "title": "PNC Bank, N.A., Changes Prime Rate",
-      "url": "https://www.prnewswire.com/news-releases/pnc-bank-na-changes-prime-rate-302962547.html",
-      "source": "prnewswire.com",
-      "published": "2026-12-09T22:21:00+00:00",
+      "title": "PNC taps into Nashville's wealth with expansion",
+      "url": "https://www.bizjournals.com/nashville/news/2026/12/10/pnc-private-bank-expansion-growth-updates.html?ana=brss_1543",
+      "source": "bizjournals.com",
+      "published": "2026-12-10T20:27:22+00:00",
       "tickers": [
         "C",
         "PNC"
       ]
     },
     {
-      "title": "Citigroup adds Warburg Pincus chairman Charles Kaye to board",
-      "url": "https://www.investing.com/news/stock-market-news/citigroup-adds-warburg-pincus-chairman-charles-kaye-to-board-5077674",
-      "source": "investing.com",
-      "published": "2026-12-09T22:18:40+00:00",
+      "title": "Bank of America Makes Surprising U-Turn on SoFi Stock",
+      "url": "https://www.gurufocus.com/news/9249995/bank-of-america-makes-surprising-uturn-on-sofi-stock",
+      "source": "gurufocus.com",
+      "published": "2026-12-10T20:23:01+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "BofA, Citi forecast a 10% drop in investment-banking fees",
+      "url": "https://www.americanbanker.com/news/bofa-citi-forecast-a-10-drop-in-investment-banking-fees",
+      "source": "americanbanker.com",
+      "published": "2026-12-10T20:20:58+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "NuScale Sinks 8% on BofA Downgrade After Romania Loss: Northland Calls It “Disappointing, but Not Unexpected”",
+      "url": "https://www.tikr.com/blog/nuscale-sinks-8-on-bofa-downgrade-after-romania-loss-northland-calls-it-disappointing-but-not-unexpected?ref=yahoofinance&tlnk=yf-261210-xp4p2gqh&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-10T20:10:11+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "U.S. Bancorp vs. Associated Banc-Corp: Which Dividend Stock Pays You More in 10 Years?",
+      "url": "https://www.tikr.com/blog/u-s-bancorp-vs-associated-banc-corp-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261210-j5w8hx3x&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-10T20:07:21+00:00",
+      "tickers": [
+        "USB"
+      ]
+    },
+    {
+      "title": "Why Goldman Sachs Thinks Target Stock Is Set to Fall 20% From Here",
+      "url": "https://www.barchart.com/story/news/9232952/why-goldman-sachs-thinks-target-stock-is-set-to-fall-20-from-here",
+      "source": "barchart.com",
+      "published": "2026-12-10T19:59:16+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Adobe (NASDAQ:ADBE) Stock Price Target Lowered at Citigroup",
+      "url": "https://www.tickerreport.com/banking-finance/13690851/adobe-nasdaqadbe-stock-price-target-lowered-at-citigroup.html",
+      "source": "tickerreport.com",
+      "published": "2026-12-10T19:58:42+00:00",
       "tickers": [
         "C"
       ]
     },
     {
-      "title": "M&T Bank Corporation (MTB) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript | $MTB",
-      "url": "https://seekingalpha.com/article/4976473-m-and-t-bank-corporation-mtb-presents-at-goldman-sachs-2026-u-s-financial-services-conference",
-      "source": "seekingalpha.com",
-      "published": "2026-12-09T22:15:30+00:00",
+      "title": "Minnesota AG shuts down two ‘sham’ charities that staffed stadium concessions",
+      "url": "https://minnesotareformer.com/2026/12/10/minnesota-ag-shuts-down-two-sham-charities-that-staffed-stadium-concessions/",
+      "source": "minnesotareformer.com",
+      "published": "2026-12-10T19:51:25+00:00",
+      "tickers": [
+        "USB"
+      ]
+    },
+    {
+      "title": "Goldman warns Nscale may signal Nvidia financing weakness, AI stocks could fall 8-10%",
+      "url": "https://cryptobriefing.com/goldman-warns-nscale-may-signal-nvidia-financing-weakness-ai-stocks-could-fall/",
+      "source": "cryptobriefing.com",
+      "published": "2026-12-10T19:48:22+00:00",
       "tickers": [
         "GS"
       ]
     },
     {
-      "title": "Bread Financial Holdings, Inc. (BFH) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript | $BFH",
-      "url": "https://seekingalpha.com/article/4976483-bread-financial-holdings-inc-bfh-presents-at-goldman-sachs-2026-u-s-financial-services",
-      "source": "seekingalpha.com",
-      "published": "2026-12-09T22:15:20+00:00",
+      "title": "Truist Financial (NYSE:TFC) Hits New 1-Year Low - Here's What Happened",
+      "url": "https://www.marketbeat.com/instant-alerts/price-truist-financial-nyse-tfc-hits-new-1-year-low-heres-what-happened-2026-12-10/",
+      "source": "marketbeat.com",
+      "published": "2026-12-10T19:40:36+00:00",
       "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Tradeweb Markets Inc. (TW) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript | $TW",
-      "url": "https://seekingalpha.com/article/4976463-tradeweb-markets-inc-tw-presents-at-goldman-sachs-2026-u-s-financial-services-conference",
-      "source": "seekingalpha.com",
-      "published": "2026-12-09T22:15:15+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Bank of America Corporation (BAC) Presents at Goldman Sachs 2026 U.S. Financial Services Conference Transcript | $BAC $BACRP",
-      "url": "https://seekingalpha.com/article/4976431-bank-of-america-corporation-bac-presents-at-goldman-sachs-2026-u-s-financial-services",
-      "source": "seekingalpha.com",
-      "published": "2026-12-09T22:05:12+00:00",
-      "tickers": [
-        "BAC",
         "C",
-        "GS"
+        "TFC"
+      ]
+    },
+    {
+      "title": "BNY Mellon High Yield Strategies Fund (NYSE:DHF) Stock Short Interest Report for November",
+      "url": "https://www.marketbeat.com/instant-alerts/options-bny-mellon-high-yield-strategies-fund-nyse-dhf-stock-short-interest-report-for-november-2026-12-10/",
+      "source": "marketbeat.com",
+      "published": "2026-12-10T19:40:34+00:00",
+      "tickers": [
+        "BK"
+      ]
+    },
+    {
+      "title": "DIOD Initiated by Citigroup as Neutral With $84 Price Target",
+      "url": "https://www.gurufocus.com/news/9251002/diod-initiated-by-citigroup-as-neutral-with-84-price-target",
+      "source": "gurufocus.com",
+      "published": "2026-12-10T19:35:34+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "LRCX Price Target Lowered by Citigroup to $335 from $435",
+      "url": "https://www.gurufocus.com/news/9251001/lrcx-price-target-lowered-by-citigroup-to-335-from-435",
+      "source": "gurufocus.com",
+      "published": "2026-12-10T19:35:11+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "KLAC Price Target Lowered to $210 by Citigroup",
+      "url": "https://www.gurufocus.com/news/9251000/klac-price-target-lowered-to-210-by-citigroup",
+      "source": "gurufocus.com",
+      "published": "2026-12-10T19:34:46+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "INTC Maintained Buy by Citigroup, Price Target Lowered to $90",
+      "url": "https://www.gurufocus.com/news/9250999/intc-maintained-buy-by-citigroup-price-target-lowered-to-90",
+      "source": "gurufocus.com",
+      "published": "2026-12-10T19:34:24+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "AMAT Price Target Lowered by Citigroup to $525",
+      "url": "https://www.gurufocus.com/news/9250998/amat-price-target-lowered-by-citigroup-to-525",
+      "source": "gurufocus.com",
+      "published": "2026-12-10T19:33:57+00:00",
+      "tickers": [
+        "C"
       ]
     }
   ]
