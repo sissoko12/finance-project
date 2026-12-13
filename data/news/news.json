@@ -1,6 +1,72 @@
 {
-  "last_updated": "2026-12-12T22:38:19.669577+00:00",
+  "last_updated": "2026-12-13T09:56:44.933908+00:00",
   "headlines": [
+    {
+      "title": "Keysight Technologies Sees Backlog Growing as Data Center Demand Outpaces Supply",
+      "url": "https://www.marketbeat.com/instant-alerts/event-keysight-technologies-sees-backlog-growing-as-data-center-demand-outpaces-supply-2026-12-13/",
+      "source": "marketbeat.com",
+      "published": "2026-12-13T07:12:12+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "KLA Sees Chip Equipment Market Topping $200 Billion in 2027, Expects to Outgrow It",
+      "url": "https://www.marketbeat.com/instant-alerts/event-kla-sees-chip-equipment-market-topping-200-billion-in-2027-expects-to-outgrow-it-2026-12-13/",
+      "source": "marketbeat.com",
+      "published": "2026-12-13T06:12:11+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Bank of New York Mellon Holds Outlook as CEO Sees More Room for Growth and Higher Margins",
+      "url": "https://www.marketbeat.com/instant-alerts/event-bank-of-new-york-mellon-holds-outlook-as-ceo-sees-more-room-for-growth-and-higher-margins-2026-12-12/",
+      "source": "marketbeat.com",
+      "published": "2026-12-13T04:12:07+00:00",
+      "tickers": [
+        "BK"
+      ]
+    },
+    {
+      "title": "Equinix Targets AI Networking Growth With Fabric One Launch",
+      "url": "https://www.marketbeat.com/instant-alerts/event-equinix-targets-ai-networking-growth-with-fabric-one-launch-2026-12-12/",
+      "source": "marketbeat.com",
+      "published": "2026-12-13T02:12:09+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "ExxonMobil Is Up 28% in a Year. Morgan Stanley Sees Another 19%",
+      "url": "https://www.tikr.com/blog/exxonmobil-is-up-28-in-a-year-morgan-stanley-sees-another-19?ref=yahoofinance&tlnk=yf-261212-h9x4gqhq&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-12T21:35:36+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "How Investors Are Reacting To Coty (COTY) Gucci License Loss",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-coty-coty-gucci-211204625.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-12T21:12:04+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "20% Upside for AT&T? Citi Thinks So, and Here’s How",
+      "url": "https://www.tikr.com/blog/20-upside-for-att-citi-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261212-vhp8hv3j&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-12T20:06:21+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
     {
       "title": "Is Wall Street Losing Confidence in Bitcoin After the Latest Crash?",
       "url": "https://247wallst.com/investing/cryptocurrency/2026/12/12/is-wall-street-losing-confidence-in-bitcoin-after-the-latest-crash/",
@@ -8,6 +74,44 @@
       "published": "2026-12-12T19:59:32+00:00",
       "tickers": [
         "GS"
+      ]
+    },
+    {
+      "title": "Is Procter & Gamble (PG) Overvalued Following Its Cloud 9 Haven Label?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-overvalued-following-181019982.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-12T18:10:19+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Chevron Is Up 31% in a Year. Morgan Stanley Still Sees More Upside",
+      "url": "https://www.tikr.com/blog/chevron-is-up-31-in-a-year-morgan-stanley-still-sees-more-upside?ref=yahoofinance&tlnk=yf-261212-rj74w6x4&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-12T17:36:32+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Disney Is Up 21% in a Year. Morgan Stanley Sees More Upside",
+      "url": "https://www.tikr.com/blog/disney-is-up-18-in-a-year-morgan-stanley-sees-more-upside?ref=yahoofinance&tlnk=yf-261212-w6f7xg67&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-12T17:36:29+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Wells Fargo And 2 Other Cash Flow Stocks To Own",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-2-other-cash-171627231.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-12T17:16:27+00:00",
+      "tickers": [
+        "WFC",
+        "C"
       ]
     },
     {
@@ -22,11 +126,22 @@
       ]
     },
     {
+      "title": "Ford Has Disappointed Since May: Why Morgan Stanley Sees 29% Upside",
+      "url": "https://www.tikr.com/blog/ford-has-disappointed-since-may-why-morgan-stanley-sees-29-upside?ref=yahoofinance&tlnk=yf-261212-vh8j985q&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-12T16:51:51+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
       "title": "Goldman Executive Says the AI Selloff Is “An Opportunity,” Not a Reason to Sell",
-      "url": "https://247wallst.com/investing/2026/12/12/goldman-executive-says-the-ai-selloff-is-an-opportunity-not-a-reason-to-sell/",
+      "url": "https://247wallst.com/investing/2026/12/12/goldman-executive-says-the-ai-selloff-is-an-opportunity-not-a-reason-to-sell/?.tsrc=rss",
       "source": "247wallst.com",
       "published": "2026-12-12T16:48:45+00:00",
       "tickers": [
+        "BAC",
+        "C",
         "GS"
       ]
     },
@@ -46,6 +161,16 @@
       "published": "2026-12-12T16:09:23+00:00",
       "tickers": [
         "JPM"
+      ]
+    },
+    {
+      "title": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-12T16:00:00+00:00",
+      "tickers": [
+        "BAC",
+        "C"
       ]
     },
     {
@@ -155,125 +280,6 @@
       "published": "2026-12-12T11:14:04+00:00",
       "tickers": [
         "C"
-      ]
-    },
-    {
-      "title": "Solvay (OTCMKTS:SLVYY) Raised to Strong-Buy at Citigroup",
-      "url": "https://www.tickerreport.com/banking-finance/13692676/solvay-otcmktsslvyy-raised-to-strong-buy-at-citigroup.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-12T11:00:58+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Bank of America Expects Bank of England to Raise Interest Rates to 4.25% in December",
-      "url": "https://investorshub.advfn.com/market-news/article/41719/bank-of-america-expects-bank-of-england-to-raise-interest-rates-to-4-25-in-december?.tsrc=rss",
-      "source": "advfn.com",
-      "published": "2026-12-12T11:00:00+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Best CD rates today, Saturday, December 12, 2026: Lock in up to 4.85% APY",
-      "url": "https://finance.yahoo.com/personal-finance/banking/article/best-cd-rates-today-saturday-december-12-2026-lock-in-up-to-485-apy-110000521.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-12T11:00:00+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "AMD Has Slid Since October: Why Citi Still Sees 71% Upside After Cutting Its Target",
-      "url": "https://www.tikr.com/blog/amd-has-slid-since-october-why-citi-still-sees-77-upside-after-cutting-its-target?ref=yahoofinance&tlnk=yf-261212-4fm95g6j&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-12T10:51:11+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Goldman Sachs ActiveBeta Japan Equity ETF (NYSEARCA:GSJY) Shares Shorted: Short Interest Down 91.4% in November",
-      "url": "https://www.tickerreport.com/banking-finance/13692658/goldman-sachs-activebeta-japan-equity-etf-nysearcagsjy-shares-shorted-short-interest-down-91-4-in-november.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-12T10:40:51+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Analyzing JPMorgan Chase & Co. (NYSE:JPM) & Camden National (NASDAQ:CAC)",
-      "url": "https://www.tickerreport.com/banking-finance/13692642/analyzing-jpmorgan-chase-camden-national-nasdaqcac.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-12T10:28:42+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Scraps Bitcoin Premium Income ETF Before Launch",
-      "url": "https://blockonomi.com/goldman-sachs-scraps-bitcoin-premium-income-etf-before-launch/",
-      "source": "blockonomi.com",
-      "published": "2026-12-12T08:30:38+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Kaduna, FG Commit N10bn To Revive Ginger Production",
-      "url": "https://leadership.ng/kaduna-fg-commit-n10bn-to-revive-ginger-production/",
-      "source": "leadership.ng",
-      "published": "2026-12-12T08:30:21+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "‘A last gasp before the AI banking apocalypse’: our architecture critic on JP Morgan’s plan to erect the biggest pyramid on Earth",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/12/jp-morgan-pyramid-canary-wharf-london-norman-foster-partners",
-      "source": "theguardian.com",
-      "published": "2026-12-12T08:00:28+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year",
-      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/goldman-sachs-abandons-bitcoin-premium-income-etf/cN5q7CtR9z9?.tsrc=rss",
-      "source": "stocktwits.com",
-      "published": "2026-12-12T07:38:17+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Alcoa (AA) Stock Gets Fair Value Trim As Analysts Split On Commodity Outlook",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/alcoa-aa-stock-gets-fair-070936935.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-12T07:09:36+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Rep. Jake Auchincloss Sells Shares of State Street Corporation (NYSE:STT)",
-      "url": "https://www.marketbeat.com/instant-alerts/congress-rep-jake-auchincloss-sells-shares-of-state-street-corporation-nyse-stt-2026-12-12/",
-      "source": "marketbeat.com",
-      "published": "2026-12-12T07:01:01+00:00",
-      "tickers": [
-        "STT"
-      ]
-    },
-    {
-      "title": "JPMorgan Chase & Co. (NYSE:JPM) Shares Purchased by Rep. David Taylor",
-      "url": "https://www.marketbeat.com/instant-alerts/congress-jpmorgan-chase-co-nyse-jpm-shares-purchased-by-rep-david-taylor-2026-12-12/",
-      "source": "marketbeat.com",
-      "published": "2026-12-12T07:01:00+00:00",
-      "tickers": [
-        "JPM"
       ]
     }
   ]
