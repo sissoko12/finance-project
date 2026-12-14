@@ -1,135 +1,11 @@
 {
-  "last_updated": "2026-12-14T01:43:45.494938+00:00",
+  "last_updated": "2026-12-14T17:09:03.558271+00:00",
   "headlines": [
     {
-      "title": "CICC Bests Morgan Stanley, Goldman as Top Hong Kong Dealmaker",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/cicc-bests-morgan-stanley-goldman-as-top-hong-kong-dealmaker",
-      "source": "bloomberg.com",
-      "published": "2026-12-13T23:00:00+00:00",
-      "tickers": [
-        "GS",
-        "MS"
-      ]
-    },
-    {
-      "title": "Dec 13, 2026; Charlotte, North Carolina, USA; Carolina Panthers quarterback Bryce Young (9) and head coach Dave Canales after the game against the New Orleans Saints at Bank of America Stadium. Mandatory Credit: Jim Dedmon-Imagn Images",
-      "url": "https://morganton.com/news/state-regional/north-carolina/image_64df5582-facb-5d43-8739-0b0f6f274461.html",
-      "source": "morganton.com",
-      "published": "2026-12-13T21:43:24+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Elon Musk and JPMorgan send blunt signal to Micron stock investors",
-      "url": "https://www.thestreet.com/investing/stocks/elon-musk-jpmorgan-blunt-signal-micron-stock-investors?.tsrc=rss",
-      "source": "thestreet.com",
-      "published": "2026-12-13T21:33:00+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Schwab: 80% of S&P 500’s P/E Decline Was “Driven by the Tech Sector.” Tech Isn’t the Expensive Part Anymore",
-      "url": "https://www.tikr.com/blog/schwab-80-of-sp-500s-p-e-decline-was-driven-by-the-tech-sector-tech-isnt-the-expensive-part-anymore?ref=yahoofinance&tlnk=yf-261213-pw6fwg66&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-13T20:57:13+00:00",
-      "tickers": [
-        "C",
-        "SCHW"
-      ]
-    },
-    {
-      "title": "BNY Mellon California AMT-Free Municipal Bond Fund Q3 2026 Commentary | $DCAAX $DCMIX",
-      "url": "https://seekingalpha.com/article/4977468-bny-mellon-california-amt-free-municipal-bond-fund-q3-2026-commentary",
-      "source": "seekingalpha.com",
-      "published": "2026-12-13T20:23:00+00:00",
-      "tickers": [
-        "BK"
-      ]
-    },
-    {
-      "title": "The Memo - AGI=100% - Dec/2026",
-      "url": "https://lifearchitect.substack.com/p/agi-100",
-      "source": "substack.com",
-      "published": "2026-12-13T19:49:38+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Equal Weight U.S. Large Cap Equity ETF (BATS:GSEW) Stock Short Interest Declines 70.4%",
-      "url": "https://www.tickerreport.com/banking-finance/13693764/goldman-sachs-equal-weight-u-s-large-cap-equity-etf-batsgsew-stock-short-interest-declines-70-4.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-13T19:00:42+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Goldman says Target shoppers aren't as happy as sales suggest",
-      "url": "https://www.thestreet.com/markets/goldman-says-target-shoppers-arent-as-happy-as-sales-suggest?.tsrc=rss",
-      "source": "thestreet.com",
-      "published": "2026-12-13T18:47:00+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Tactical Tilt Overlay Fund Q3 2026 Commentary | $GSLPX $TTIFX $TTRFX",
-      "url": "https://seekingalpha.com/article/4977462-goldman-sachs-tactical-tilt-overlay-fund-q3-2026-commentary",
-      "source": "seekingalpha.com",
-      "published": "2026-12-13T18:33:00+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "'Country before profits,' not 'tech oligarch omnipotence' - BofA",
-      "url": "https://seekingalpha.com/news/4681939-country-before-profits-not-tech-oligarch-omnipotence-bofa",
-      "source": "seekingalpha.com",
-      "published": "2026-12-13T18:21:08+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Pinterest Slides After Wells Fargo Downgrade as ChatGPT Ads Double to $2 Billion",
-      "url": "https://www.tikr.com/blog/pinterest-slides-after-wells-fargo-downgrade-as-chatgpt-ads-double-to-2-billion?ref=yahoofinance&tlnk=yf-261213-p9496p8v&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-13T17:44:49+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "RBC Recruits $450 Million Advisor Brian Thomas",
-      "url": "https://pulse2.com/rbc-450-million-advisor-brian-thomas/",
-      "source": "pulse2.com",
-      "published": "2026-12-13T17:43:24+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "BofA’s Kiremidjian on South Florida’s growth",
-      "url": "https://www.bizjournals.com/southflorida/news/2026/12/13/bofa-s-kiremidjian-on-south-florida-s-growth.html?ana=brss_1543",
-      "source": "bizjournals.com",
-      "published": "2026-12-13T17:41:24+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Top Bank Stocks To Research - December 13th",
-      "url": "https://www.marketbeat.com/instant-alerts/list-top-bank-stocks-to-research-december-13th-2026-12-13/",
+      "title": "Tax-Loss Selling Could Set Up These 5 Stocks for a 2027 Rebound",
+      "url": "https://www.marketbeat.com/articles/tax-loss-selling-could-set-up-these-5-stocks-for-a-2027-rebound/",
       "source": "marketbeat.com",
-      "published": "2026-12-13T17:12:18+00:00",
+      "published": "2026-12-14T16:15:00+00:00",
       "tickers": [
         "JPM",
         "BAC",
@@ -137,155 +13,277 @@
       ]
     },
     {
-      "title": "Dec 12, 2026; Washington, District of Columbia, USA; North Carolina Tar Heels guard Terrence Brown (1) dribbles as Georgetown Hoyas guard Jaland Lowe (15) defends during the first half at Capital One Arena. Mandatory Credit: Brad Mills-Imagn Images",
-      "url": "https://morganton.com/news/state-regional/north-carolina/image_d5a9b414-912e-5643-b8a3-fb2c4ffaa7f2.html",
-      "source": "morganton.com",
-      "published": "2026-12-13T16:50:35+00:00",
+      "title": "“It Now Appears That AI Agents Are as Accurate as Superforecasters”, per Michael Mauboussin. Alphabet and Microsoft Sell Them",
+      "url": "https://www.tikr.com/blog/ai-agents-superforecasters-mauboussin-alphabet-microsoft?ref=yahoofinance&tlnk=yf-261214-f4mm4vj2&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-14T15:52:03+00:00",
       "tickers": [
-        "C",
-        "COF"
+        "MS"
       ]
     },
     {
-      "title": "Charlie Munger’s $20 Million Bet in the 2009 Bank Panic Is a Warning to Anyone Buying Bank Stocks Now. Here’s His Rule for a 70-Year-Old With $600,000",
-      "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/?.tsrc=rss",
-      "source": "247wallst.com",
-      "published": "2026-12-13T16:17:00+00:00",
+      "title": "Lattice Semiconductor climbs 8% on Bank of America upgrade, hits 52-week high",
+      "url": "https://seekingalpha.com/news/4682167-lattice-semiconductor-climbs-8-percent-on-bank-of-america-upgrade-hits-52-week-high",
+      "source": "seekingalpha.com",
+      "published": "2026-12-14T15:46:19+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Trump drops Dimon from debanking lawsuit",
+      "url": "https://thehill.com/business/6278687-trump-removes-dimon-jpmorgan-lawsuit/",
+      "source": "thehill.com",
+      "published": "2026-12-14T15:42:41+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Is Wells Fargo Wrong to Give Up on Pinterest Over ChatGPT Ads? Wall Street Still Sees $25",
+      "url": "https://www.tikr.com/blog/is-wells-fargo-wrong-to-give-up-on-pinterest-over-chatgpt-ads-wall-street-still-sees-25?ref=yahoofinance&tlnk=yf-261214-c4grhqq3&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-14T15:41:53+00:00",
       "tickers": [
         "WFC",
         "C"
       ]
     },
     {
-      "title": "Saints Panthers Football - Carolina Panthers wide receiver Tetairoa McMillan arrives at ...",
-      "url": "https://www.idahopress.com/sports/national/saints-panthers-football/image_fc363fe7-b4a7-5567-8b23-db94d218e322.html",
-      "source": "idahopress.com",
-      "published": "2026-12-13T16:08:31+00:00",
+      "title": "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms",
+      "source": "indiatimes.com",
+      "published": "2026-12-14T15:37:55+00:00",
+      "tickers": [
+        "GS",
+        "MS"
+      ]
+    },
+    {
+      "title": "Bank of America Has Lowered Expectations for Micron Technology (NASDAQ:MU) Stock Price",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-bank-of-america-has-lowered-expectations-for-micron-technology-nasdaq-mu-stock-price-2026-12-14/",
+      "source": "marketbeat.com",
+      "published": "2026-12-14T15:36:32+00:00",
       "tickers": [
         "BAC",
         "C"
       ]
     },
     {
-      "title": "The 'Cloud 9' havens where investors are hiding from AI risk - BofA",
-      "url": "https://seekingalpha.com/news/4681929-the-cloud-9-havens-where-investors-are-hiding-from-ai-risk-bofa",
-      "source": "seekingalpha.com",
-      "published": "2026-12-13T15:54:42+00:00",
+      "title": "Wells Fargo pokes holes in copper bull case, cuts ratings on major miners",
+      "url": "https://www.investing.com/news/stock-market-news/wells-fargo-pokes-holes-in-copper-bull-case-cuts-ratings-on-major-miners-5085612",
+      "source": "investing.com",
+      "published": "2026-12-14T15:32:09+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Bank of America Has Lowered Expectations for Advanced Micro Devices (NASDAQ:AMD) Stock Price",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-bank-of-america-has-lowered-expectations-for-advanced-micro-devices-nasdaq-amd-stock-price-2026-12-14/",
+      "source": "marketbeat.com",
+      "published": "2026-12-14T15:18:33+00:00",
       "tickers": [
         "BAC",
         "C"
       ]
     },
     {
-      "title": "Goldman Sachs May Hire 10% Fewer Junior Bankers. Its President Says AI Agents ‘Will Be Our Robots’",
-      "url": "https://247wallst.com/investing/2026/12/13/goldman-sachs-may-hire-10-fewer-junior-bankers-its-president-says-ai-agents-will-be-our-robots/",
-      "source": "247wallst.com",
-      "published": "2026-12-13T15:48:36+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Citigroup Raised Its Dividend 12% This Year, but Its Stock Has Fallen 13% in a Month",
-      "url": "https://247wallst.com/investing/2026/12/13/citigroup-raised-its-dividend-12-this-year-but-its-stock-has-fallen-13-in-a-month/",
-      "source": "247wallst.com",
-      "published": "2026-12-13T15:07:58+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Goldman Eyes Cutting Junior Banker Hires 10% on AI Savings. That’s Good News for Its Margins",
-      "url": "https://www.tikr.com/blog/goldman-eyes-cutting-junior-banker-hires-10-on-ai-savings-thats-good-news-for-its-margins?ref=yahoofinance&tlnk=yf-261213-wfwh65m2&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-13T15:06:14+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Stocks sidestepping AI-driven volatility - Goldman",
-      "url": "https://seekingalpha.com/news/4681927-stocks-sidestepping-ai-driven-volatility-goldman",
-      "source": "seekingalpha.com",
-      "published": "2026-12-13T14:54:24+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave",
-      "url": "https://www.tikr.com/blog/ais-leverage-sits-outside-of-the-banking-system-this-time-per-danny-moses-that-spares-jpmorgan-not-coreweave?ref=yahoofinance&tlnk=yf-261213-jv4gc37f&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-13T14:50:51+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Affordable defensive stocks with earnings on the upswing - Goldman",
-      "url": "https://seekingalpha.com/news/4681921-affordable-defensive-stocks-with-earnings-on-the-upswing-goldman",
-      "source": "seekingalpha.com",
-      "published": "2026-12-13T14:03:34+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Jingle Ball 2026: All the Action Onstage and Backstage",
-      "url": "https://www.rollingstone.com/music/music-pictures/jingle-ball-2026-all-the-action-onstage-and-backstage-1235675037/",
-      "source": "rollingstone.com",
-      "published": "2026-12-13T13:37:34+00:00",
-      "tickers": [
-        "C",
-        "COF"
-      ]
-    },
-    {
-      "title": "Bank of America Cut Its Affirm Target. It Still Sees 56% Upside",
-      "url": "https://www.tikr.com/blog/bank-of-america-cut-its-affirm-target-it-still-sees-67-upside?ref=yahoofinance&tlnk=yf-261213-8vvgm52r&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-13T13:37:23+00:00",
+      "title": "Bank of America Has Lowered Expectations for Intel (NASDAQ:INTC) Stock Price",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-bank-of-america-has-lowered-expectations-for-intel-nasdaq-intc-stock-price-2026-12-14/",
+      "source": "marketbeat.com",
+      "published": "2026-12-14T15:18:33+00:00",
       "tickers": [
         "BAC",
         "C"
       ]
     },
     {
-      "title": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
-      "url": "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html",
-      "source": "cnbc.com",
-      "published": "2026-12-13T13:30:56+00:00",
+      "title": "ARM (NASDAQ:ARM) Price Target Cut to $175.00 by Analysts at Bank of America",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-arm-nasdaq-arm-price-target-cut-to-17500-by-analysts-at-bank-of-america-2026-12-14/",
+      "source": "marketbeat.com",
+      "published": "2026-12-14T15:18:32+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Why Lattice Semiconductor (LSCC) Stock Is Up Today: Bank of America Upgrade",
+      "url": "https://www.gurufocus.com/news/9255034/why-lattice-semiconductor-lscc-stock-is-up-today-bank-of-america-upgrade",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:16:04+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Why Is Savers Value Village (SVV) Stock Up Today? Goldman Sachs Upgrade",
+      "url": "https://www.gurufocus.com/news/9255027/why-is-savers-value-village-svv-stock-up-today-goldman-sachs-upgrade",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:15:38+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Why is Coherent stock rising on Monday?",
+      "url": "https://invezz.com/news/2026/12/14/why-is-coherent-stock-rising-on-monday/",
+      "source": "invezz.com",
+      "published": "2026-12-14T15:13:11+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "SLDE Upgraded by Morgan Stanley to Overweight, PT Raised to $28",
+      "url": "https://www.gurufocus.com/news/9255017/slde-upgraded-by-morgan-stanley-to-overweight-pt-raised-to-28",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:08:25+00:00",
       "tickers": [
         "MS"
       ]
     },
     {
-      "title": "Albemarle (ALB) Weighs Sale of China Lithium Refining Assets; BofA Keeps Buy",
-      "url": "https://www.gurufocus.com/news/9254188/albemarle-alb-weighs-sale-of-china-lithium-refining-assets-bofa-keeps-buy",
+      "title": "SYK Initiated by Morgan Stanley at Underweight, $292 Target",
+      "url": "https://www.gurufocus.com/news/9255015/syk-initiated-by-morgan-stanley-at-underweight-292-target",
       "source": "gurufocus.com",
-      "published": "2026-12-13T13:25:47+00:00",
+      "published": "2026-12-14T15:07:41+00:00",
       "tickers": [
-        "BAC",
-        "C"
+        "MS"
       ]
     },
     {
-      "title": "Jensen Huang’s Hearing Recalls J.P. Morgan’s 1912 Testimony",
-      "url": "https://www.bloomberg.com/opinion/articles/2026-12-13/jensen-huang-s-hearing-recalls-j-p-morgan-s-1912-testimony",
-      "source": "bloomberg.com",
-      "published": "2026-12-13T13:00:17+00:00",
+      "title": "AVTR Downgraded by JP Morgan -- Price Target Lowered to $13",
+      "url": "https://www.gurufocus.com/news/9255014/avtr-downgraded-by-jp-morgan-price-target-lowered-to-13",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:07:18+00:00",
       "tickers": [
         "JPM"
       ]
     },
     {
-      "title": "BofA says buy this market given concerns about the AI capex cycle",
-      "url": "https://www.investing.com/news/stock-market-news/bofa-says-buy-this-market-given-concerns-about-the-ai-capex-cycle-5083956",
-      "source": "investing.com",
-      "published": "2026-12-13T12:35:35+00:00",
+      "title": "GEHC Initiated by Morgan Stanley at Underweight, $79 Target",
+      "url": "https://www.gurufocus.com/news/9255013/gehc-initiated-by-morgan-stanley-at-underweight-79-target",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:06:53+00:00",
       "tickers": [
-        "BAC",
+        "MS"
+      ]
+    },
+    {
+      "title": "ALC Initiated Underweight by Morgan Stanley, $69 Target",
+      "url": "https://www.gurufocus.com/news/9255010/alc-initiated-underweight-by-morgan-stanley-69-target",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:05:37+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Bandwidth Inc Wells Fargo TMT Summit Transcript",
+      "url": "https://www.gurufocus.com/news/9255008/bandwidth-inc-wells-fargo-tmt-summit-transcript",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:05:33+00:00",
+      "tickers": [
+        "WFC",
         "C"
+      ]
+    },
+    {
+      "title": "Tenable Holdings Inc Wells Fargo TMT Summit Transcript",
+      "url": "https://www.gurufocus.com/news/9255006/tenable-holdings-inc-wells-fargo-tmt-summit-transcript",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:05:32+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "IonQ Inc Wells Fargo TMT Summit Transcript",
+      "url": "https://www.gurufocus.com/news/9255002/ionq-inc-wells-fargo-tmt-summit-transcript",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:05:28+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "ZBH Initiated by Morgan Stanley at Equal-Weight, $114 Target",
+      "url": "https://www.gurufocus.com/news/9255001/zbh-initiated-by-morgan-stanley-at-equalweight-114-target",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:05:14+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "PODD Initiated by Morgan Stanley at Equal-Weight, $150 Target",
+      "url": "https://www.gurufocus.com/news/9255000/podd-initiated-by-morgan-stanley-at-equalweight-150-target",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:04:51+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "BSX Initiated at Equal-Weight by Morgan Stanley -- $48 Price Target",
+      "url": "https://www.gurufocus.com/news/9254999/bsx-initiated-at-equalweight-by-morgan-stanley-48-price-target",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:04:27+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Fast-Twitch Trading, Leverage And Liquidity Are Causing Extreme Volatility | $QQQ $IWM $C $VFFSX $VFIAX",
+      "url": "https://seekingalpha.com/article/4977635-fast-twitch-trading-leverage-and-liquidity-are-causing-extreme-volatility",
+      "source": "seekingalpha.com",
+      "published": "2026-12-14T15:03:37+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "BDX Initiated by Morgan Stanley at Equal-Weight, $222 Target",
+      "url": "https://www.gurufocus.com/news/9254997/bdx-initiated-by-morgan-stanley-at-equalweight-222-target",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:03:36+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "SOLV Initiated Overweight at Morgan Stanley, $101 Target",
+      "url": "https://www.gurufocus.com/news/9254994/solv-initiated-overweight-at-morgan-stanley-101-target",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:03:14+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "MDT Initiated by Morgan Stanley at Overweight, $110 Target",
+      "url": "https://www.gurufocus.com/news/9254992/mdt-initiated-by-morgan-stanley-at-overweight-110-target",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:02:51+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "ISRG Initiated by Morgan Stanley at Overweight -- $512 Price Target",
+      "url": "https://www.gurufocus.com/news/9254989/isrg-initiated-by-morgan-stanley-at-overweight-512-price-target",
+      "source": "gurufocus.com",
+      "published": "2026-12-14T15:02:29+00:00",
+      "tickers": [
+        "MS"
       ]
     }
   ]
