@@ -1,300 +1,290 @@
 {
-  "last_updated": "2026-12-16T17:52:09.044300+00:00",
+  "last_updated": "2026-12-16T23:55:20.825324+00:00",
   "headlines": [
     {
-      "title": "APA (NASDAQ:APA) Given New $44.00 Price Target at Truist Financial",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-apa-nasdaq-apa-given-new-4400-price-target-at-truist-financial-2026-12-16/",
-      "source": "marketbeat.com",
-      "published": "2026-12-16T16:48:34+00:00",
+      "title": "Citi is telling customers to keep AI agents out of their bank accounts",
+      "url": "https://www.businessinsider.com/citi-credit-cards-ai-agents-2026-12",
+      "source": "businessinsider.com",
+      "published": "2026-12-16T23:03:52+00:00",
       "tickers": [
-        "C",
-        "TFC"
-      ]
-    },
-    {
-      "title": "Chord Energy (NASDAQ:CHRD) Price Target Cut to $180.00 by Analysts at Truist Financial",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-chord-energy-nasdaq-chrd-price-target-cut-to-18000-by-analysts-at-truist-financial-2026-12-16/",
-      "source": "marketbeat.com",
-      "published": "2026-12-16T16:48:34+00:00",
-      "tickers": [
-        "C",
-        "TFC"
-      ]
-    },
-    {
-      "title": "Truist Financial Issues Pessimistic Forecast for Comstock Resources (NYSE:CRK) Stock Price",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-truist-financial-issues-pessimistic-forecast-for-comstock-resources-nyse-crk-stock-price-2026-12-16/",
-      "source": "marketbeat.com",
-      "published": "2026-12-16T16:48:34+00:00",
-      "tickers": [
-        "C",
-        "TFC"
-      ]
-    },
-    {
-      "title": "Citigroup (NYSE:C) Stock Price Target Cut by Truist Financial",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-citigroup-nyse-c-stock-price-target-cut-by-truist-financial-2026-12-16/",
-      "source": "marketbeat.com",
-      "published": "2026-12-16T16:48:33+00:00",
-      "tickers": [
-        "C",
-        "TFC"
-      ]
-    },
-    {
-      "title": "Crescent Energy (NYSE:CRGY) Stock Gets Price Target Reduction from Truist Financial",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-crescent-energy-nyse-crgy-stock-gets-price-target-reduction-from-truist-financial-2026-12-16/",
-      "source": "marketbeat.com",
-      "published": "2026-12-16T16:48:33+00:00",
-      "tickers": [
-        "C",
-        "TFC"
-      ]
-    },
-    {
-      "title": "Truist Financial Issues Pessimistic Forecast for Ameris Bancorp (NYSE:ABCB) Stock Price",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-truist-financial-issues-pessimistic-forecast-for-ameris-bancorp-nyse-abcb-stock-price-2026-12-16/",
-      "source": "marketbeat.com",
-      "published": "2026-12-16T16:48:32+00:00",
-      "tickers": [
-        "C",
-        "TFC"
-      ]
-    },
-    {
-      "title": "Antero Resources (NYSE:AR) Price Target Cut to $45.00 by Analysts at Truist Financial",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-antero-resources-nyse-ar-price-target-cut-to-4500-by-analysts-at-truist-financial-2026-12-16/",
-      "source": "marketbeat.com",
-      "published": "2026-12-16T16:48:32+00:00",
-      "tickers": [
-        "C",
-        "TFC"
-      ]
-    },
-    {
-      "title": "Goldman sued over program allowing retail shareholders to vote with board by default - report",
-      "url": "https://seekingalpha.com/news/4683444-goldman-sued-over-program-allowing-retail-shareholders-to-vote-with-board-by-default---report",
-      "source": "seekingalpha.com",
-      "published": "2026-12-16T16:45:30+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Goldman Sachs, Apollo mull $17B chip debt deal for Anthropic - report",
-      "url": "https://seekingalpha.com/news/4683447-goldman-sachs-apollo-mull-17b-chip-debt-deal-for-anthropic-report",
-      "source": "seekingalpha.com",
-      "published": "2026-12-16T16:37:48+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Goldman Sachs and Apollo reportedly weigh $17 billion chip debt deal for Anthropic",
-      "url": "https://cryptobriefing.com/goldman-apollo-anthropic-17-billion-chip-debt/",
-      "source": "cryptobriefing.com",
-      "published": "2026-12-16T16:26:02+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "CABA Maintained by Wells Fargo, Price Target Lowered to $1.00",
-      "url": "https://www.gurufocus.com/news/9259754/caba-maintained-by-wells-fargo-price-target-lowered-to-100",
-      "source": "gurufocus.com",
-      "published": "2026-12-16T16:08:59+00:00",
-      "tickers": [
-        "WFC",
         "C"
       ]
     },
     {
-      "title": "ANNX Price Target Cut by Wells Fargo to $16",
-      "url": "https://www.gurufocus.com/news/9259753/annx-price-target-cut-by-wells-fargo-to-16",
-      "source": "gurufocus.com",
-      "published": "2026-12-16T16:08:33+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "ALMS Price Target Cut to $11 by Wells Fargo, Overweight Kept",
-      "url": "https://www.gurufocus.com/news/9259751/alms-price-target-cut-to-11-by-wells-fargo-overweight-kept",
-      "source": "gurufocus.com",
-      "published": "2026-12-16T16:07:44+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "POST Price Target Lowered by Wells Fargo to $82",
-      "url": "https://www.gurufocus.com/news/9259750/post-price-target-lowered-by-wells-fargo-to-82",
-      "source": "gurufocus.com",
-      "published": "2026-12-16T16:07:17+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Sphere Entertainment (NYSE:SPHR) Given a $152.00 Price Target at Bank of America",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-sphere-entertainment-nyse-sphr-given-a-15200-price-target-at-bank-of-america-2026-12-16/",
+      "title": "Bank of America (NYSE:BAC) Shares Up 1.4% - Still a Buy?",
+      "url": "https://www.marketbeat.com/instant-alerts/price-bank-of-america-nyse-bac-shares-up-14-still-a-buy-2026-12-16/",
       "source": "marketbeat.com",
-      "published": "2026-12-16T16:06:35+00:00",
+      "published": "2026-12-16T22:40:36+00:00",
       "tickers": [
         "BAC",
         "C"
       ]
     },
     {
-      "title": "FRPT Price Target Lowered by Wells Fargo to $77",
-      "url": "https://www.gurufocus.com/news/9259746/frpt-price-target-lowered-by-wells-fargo-to-77",
-      "source": "gurufocus.com",
-      "published": "2026-12-16T16:06:04+00:00",
+      "title": "Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work",
+      "url": "https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work",
+      "source": "theinformation.com",
+      "published": "2026-12-16T22:34:30+00:00",
       "tickers": [
-        "WFC",
+        "GS"
+      ]
+    },
+    {
+      "title": "Bank of America dramatically resets Micron stock target for 2027",
+      "url": "https://www.thestreet.com/investing/stocks/bank-of-america-dramatically-cuts-micron-stock-target-2027?.tsrc=rss",
+      "source": "thestreet.com",
+      "published": "2026-12-16T22:17:00+00:00",
+      "tickers": [
+        "BAC",
         "C"
       ]
     },
     {
-      "title": "SMG Price Target Cut by Wells Fargo to $69, Overweight Kept",
-      "url": "https://www.gurufocus.com/news/9259737/smg-price-target-cut-by-wells-fargo-to-69-overweight-kept",
-      "source": "gurufocus.com",
-      "published": "2026-12-16T16:05:15+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "SPB Target Lowered by Wells Fargo to $75, Equal-Weight Kept",
-      "url": "https://www.gurufocus.com/news/9259736/spb-target-lowered-by-wells-fargo-to-75-equalweight-kept",
-      "source": "gurufocus.com",
-      "published": "2026-12-16T16:04:49+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "CLX Rating Maintained by Wells Fargo -- Price Target Raised to $110",
-      "url": "https://www.gurufocus.com/news/9259734/clx-rating-maintained-by-wells-fargo-price-target-raised-to-110",
-      "source": "gurufocus.com",
-      "published": "2026-12-16T16:03:58+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "HSY Price Target Raised to $170 by Wells Fargo",
-      "url": "https://www.gurufocus.com/news/9259732/hsy-price-target-raised-to-170-by-wells-fargo",
-      "source": "gurufocus.com",
-      "published": "2026-12-16T16:03:03+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "BNY Mellon Floating Rate Income Fund Q3 2026 Commentary | $DFLAX $DFLIX $DFLCX",
-      "url": "https://seekingalpha.com/article/4978328-bny-mellon-floating-rate-income-fund-q3-2026-commentary",
-      "source": "seekingalpha.com",
-      "published": "2026-12-16T16:03:00+00:00",
-      "tickers": [
-        "BK"
-      ]
-    },
-    {
-      "title": "MDLZ Target Raised to $75 by Wells Fargo, Overweight Maintained",
-      "url": "https://www.gurufocus.com/news/9259729/mdlz-target-raised-to-75-by-wells-fargo-overweight-maintained",
-      "source": "gurufocus.com",
-      "published": "2026-12-16T16:01:45+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "GIS Maintained Underweight by Wells Fargo -- Price Target Cut to $30",
-      "url": "https://www.gurufocus.com/news/9259725/gis-maintained-underweight-by-wells-fargo-price-target-cut-to-30",
-      "source": "gurufocus.com",
-      "published": "2026-12-16T16:00:54+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "U.S. Bancorp (NYSE:USB) Hits New 12-Month Low - Here's What Happened",
-      "url": "https://www.marketbeat.com/instant-alerts/price-us-bancorp-nyse-usb-hits-new-12-month-low-heres-what-happened-2026-12-16/",
+      "title": "Cloudflare (NYSE:NET) Given a $400.00 Price Target at Truist Financial",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-cloudflare-nyse-net-given-a-40000-price-target-at-truist-financial-2026-12-16/",
       "source": "marketbeat.com",
-      "published": "2026-12-16T16:00:36+00:00",
-      "tickers": [
-        "USB"
-      ]
-    },
-    {
-      "title": "Truist Financial (NYSE:TFC) Reaches New 12-Month Low - Should You Sell?",
-      "url": "https://www.marketbeat.com/instant-alerts/price-truist-financial-nyse-tfc-reaches-new-12-month-low-should-you-sell-2026-12-16/",
-      "source": "marketbeat.com",
-      "published": "2026-12-16T16:00:34+00:00",
+      "published": "2026-12-16T22:06:32+00:00",
       "tickers": [
         "C",
         "TFC"
       ]
     },
     {
-      "title": "Bank of America Awards $500,000 Grant to Support the Nature & Culture Museum of Wisconsin",
-      "url": "https://www.prnewswire.com/news-releases/bank-of-america-awards-500-000-grant-to-support-the-nature--culture-museum-of-wisconsin-302969468.html",
-      "source": "prnewswire.com",
-      "published": "2026-12-16T16:00:00+00:00",
+      "title": "Truist Financial Reiterates $47.00 Price Target for Zeta Global (NYSE:ZETA)",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-truist-financial-reiterates-4700-price-target-for-zeta-global-nyse-zeta-2026-12-16/",
+      "source": "marketbeat.com",
+      "published": "2026-12-16T22:06:32+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "J.P. Morgan and Jefferies cut S&P 500 targets, citing Fed and AI risks",
+      "url": "https://qz.com/risks-to-stocks-in-2027-as-jp-morgan-and-jefferies-cut-s-p-500-targets",
+      "source": "qz.com",
+      "published": "2026-12-16T22:02:44+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Bank of America Corporation 4.125% DP PFD PP declares $0.2578 dividend",
+      "url": "https://seekingalpha.com/news/4683612-bank-of-america-corporation-4_125-percent-dp-pfd-pp-declares-0_2578-dividend",
+      "source": "seekingalpha.com",
+      "published": "2026-12-16T21:50:04+00:00",
       "tickers": [
         "BAC",
         "C"
       ]
     },
     {
-      "title": "STZ Maintained by Wells Fargo at Overweight, Price Target Raised to $155",
-      "url": "https://www.gurufocus.com/news/9259667/stz-maintained-by-wells-fargo-at-overweight-price-target-raised-to-155",
-      "source": "gurufocus.com",
-      "published": "2026-12-16T15:43:16+00:00",
+      "title": "Bank of America Corporation DP SH NCUM NN declares $0.2734 dividend",
+      "url": "https://seekingalpha.com/news/4683610-bank-of-america-corporation-dp-sh-ncum-nn-declares-0_2734-dividend",
+      "source": "seekingalpha.com",
+      "published": "2026-12-16T21:49:15+00:00",
       "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "MKC Initiated by Wells Fargo at Equal-Weight, $52 Price Target",
-      "url": "https://www.gurufocus.com/news/9259661/mkc-initiated-by-wells-fargo-at-equalweight-52-price-target",
-      "source": "gurufocus.com",
-      "published": "2026-12-16T15:41:14+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Watch live: Pirro outlines probe of major banks over political debanking",
-      "url": "https://thehill.com/business/6284294-watch-live-jeanine-pirro-doj-political-debanking-investigation/",
-      "source": "thehill.com",
-      "published": "2026-12-16T15:40:33+00:00",
-      "tickers": [
-        "JPM",
         "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Bank of America Corp Depositary Shs Repr Non-Cum Perp Red Pfd Registered Shs Ser -HH- declares $0.3672 dividend",
+      "url": "https://seekingalpha.com/news/4683609-bank-of-america-corp-depositary-shs-repr-non-cum-perp-red-pfd-registered-shs-ser-hh-declares",
+      "source": "seekingalpha.com",
+      "published": "2026-12-16T21:48:50+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Truist Financial adds PSEG chief LaRossa to its board",
+      "url": "https://www.investing.com/news/company-news/truist-financial-adds-pseg-chief-larossa-to-its-board-93CH-5091075",
+      "source": "investing.com",
+      "published": "2026-12-16T21:36:28+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "Ralph A. LaRossa appointed to Truist Board of Directors",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ralph-larossa-appointed-truist-board-213000459.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-16T21:30:00+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "For Morgan Stanley And Goldman Sachs, Data Center Debt Is The New Cash Cow",
+      "url": "https://www.bisnow.com/news/national/data-center-capital-markets/for-morgan-stanley-and-goldman-sachs-data-center-debt-is-the-new-cash-cow",
+      "source": "bisnow.com",
+      "published": "2026-12-16T21:29:35+00:00",
+      "tickers": [
+        "GS",
+        "MS"
+      ]
+    },
+    {
+      "title": "Bank of America Declares Preferred Stock Dividends Payable in January and February 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-declares-preferred-stock-211500017.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-16T21:15:00+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Biden EPA weighted DEI scores over financial warnings in $20B green-grant ‘Titanic’ rush, major report finds",
+      "url": "https://www.foxnews.com/politics/biden-epa-weighted-dei-scores-over-financial-warnings-20b-green-grant-titanic-rush-major-report-finds",
+      "source": "foxnews.com",
+      "published": "2026-12-16T21:13:41+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Wells Fargo issues clear message on SpaceX as shares hit kids’ Trump Accounts — how high they could go",
+      "url": "https://nypost.com/2026/12/16/business/wells-fargo-changes-spacex-prediction-as-shares-hit-kids-accounts/",
+      "source": "nypost.com",
+      "published": "2026-12-16T21:13:13+00:00",
+      "tickers": [
         "WFC",
         "C"
       ]
     },
     {
-      "title": "UL Initiated by Wells Fargo at Overweight, $80 Price Target",
-      "url": "https://www.gurufocus.com/news/9259641/ul-initiated-by-wells-fargo-at-overweight-80-price-target",
+      "title": "P3 Health Partners to Participate at the J.P. Morgan 45th Annual Healthcare Conference",
+      "url": "http://www.businesswire.com/news/home/20261216666627/en/P3-Health-Partners-to-Participate-at-the-J.P.-Morgan-45th-Annual-Healthcare-Conference/?feedref=JjAwJuNHiystnCoBq_hl-RLXHJgazfQJNuOVHefdHP-D8R-QU5o2AvY8bhI9uvWSD8DYIYv4TIC1g1u0AKcacnnViVjtb72bOP4-4nHK5ieT3WxPE8m_kWI77F87CseT",
+      "source": "businesswire.com",
+      "published": "2026-12-16T21:05:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Eric Kleiner Morgan Stanley Complaints: Barred by FINRA, $1.8 Million in Settlements",
+      "url": "https://whitesecuritieslaw.com/eric-kleiner-morgan-stanley-complaints-barred/",
+      "source": "whitesecuritieslaw.com",
+      "published": "2026-12-16T21:02:17+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Jan 10, 2026; Charlotte, NC, USA; Carolina Panthers head coach Dave Canales and cornerback Jaycee Horn (8) react after the game in the NFC Wild Card Round game at Bank of America Stadium. Mandatory Credit: Jim Dedmon-Imagn Images",
+      "url": "https://greensboro.com/news/state-regional/north-carolina/image_7a482b48-fe44-5437-93a4-ddd73e5718c7.html",
+      "source": "greensboro.com",
+      "published": "2026-12-16T21:01:00+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
+      "url": "https://247wallst.com/investing/2026/12/16/the-robust-growth-continues-in-q1-2027-says-broadcom-ceo-hock-tan-the-stock-just-rose-4-extending-a-17-one-week-rally/",
+      "source": "247wallst.com",
+      "published": "2026-12-16T20:57:31+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Lattice Semiconductor (LSCC) Jumps 10% to 52-Week High on BofA Upgrade",
+      "url": "https://www.gurufocus.com/news/9260182/lattice-semiconductor-lscc-jumps-10-to-52week-high-on-bofa-upgrade",
       "source": "gurufocus.com",
-      "published": "2026-12-16T15:34:35+00:00",
+      "published": "2026-12-16T20:56:19+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Goldman Upgrades Cleveland-Cliffs (CLF) to Buy on Steel Pricing Cycle Outlook",
+      "url": "https://www.gurufocus.com/news/9260180/goldman-upgrades-clevelandcliffs-clf-to-buy-on-steel-pricing-cycle-outlook",
+      "source": "gurufocus.com",
+      "published": "2026-12-16T20:55:31+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Applied Digital Is Down 55% This Year, Even With Wells Fargo Keeping an Overweight Rating. What Will It Take to Get APLD Stock Back to $18?",
+      "url": "https://247wallst.com/investing/2026/12/16/applied-digital-is-down-55-this-year-even-with-wells-fargo-keeping-an-overweight-rating-what-will-it-take-to-get-apld-stock-back-to-18/",
+      "source": "247wallst.com",
+      "published": "2026-12-16T20:54:30+00:00",
       "tickers": [
         "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "‘Anthropic Is Going to Lead the Way,’ Says Citi’s Heath Terry. The Stock Just Climbed 4% as Piper Sandler Joins the Bulls With a $170 Target",
+      "url": "https://247wallst.com/investing/2026/12/16/anthropic-is-going-to-lead-the-way-says-citis-heath-terry-the-stock-just-climbed-4-as-piper-sandler-joins-the-bulls-with-a-170-target/",
+      "source": "247wallst.com",
+      "published": "2026-12-16T20:51:04+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Sector Update: Consumer Stocks Ease Late Afternoon",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-ease-afternoon-205038211.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-16T20:50:38+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "Bank of America plans branch at former Beans & Barley site",
+      "url": "https://www.bizjournals.com/milwaukee/news/2026/12/16/bank-of-america-plans-branch-beans-barley-site.html?ana=brss_1543",
+      "source": "bizjournals.com",
+      "published": "2026-12-16T20:48:40+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That’s Good News for Nvidia’s Cash Flow",
+      "url": "https://www.tikr.com/blog/anthropic-is-in-talks-to-borrow-17-billion-for-nvidia-chips-thats-good-news-for-nvidias-cash-flow?ref=yahoofinance&tlnk=yf-261216-qhrw8vc6&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-16T20:45:30+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Chubb (NYSE:CB) Given New $407.00 Price Target at Citigroup",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-chubb-nyse-cb-given-new-40700-price-target-at-citigroup-2026-12-16/",
+      "source": "marketbeat.com",
+      "published": "2026-12-16T20:36:35+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "The Hartford Insurance Group (NYSE:HIG) Stock Gets Price Target Trim from Citigroup",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-the-hartford-insurance-group-nyse-hig-stock-gets-price-target-trim-from-citigroup-2026-12-16/",
+      "source": "marketbeat.com",
+      "published": "2026-12-16T20:36:35+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Hudson Pacific Properties (NYSE:HPP) Given New $8.00 Price Target at Citigroup",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-hudson-pacific-properties-nyse-hpp-given-new-800-price-target-at-citigroup-2026-12-16/",
+      "source": "marketbeat.com",
+      "published": "2026-12-16T20:36:33+00:00",
+      "tickers": [
         "C"
       ]
     }
