@@ -1,301 +1,282 @@
 {
-  "last_updated": "2026-12-17T18:17:13.024106+00:00",
+  "last_updated": "2026-12-17T22:23:42.053981+00:00",
   "headlines": [
     {
-      "title": "Promising Bank Stocks To Watch Now - December 17th",
-      "url": "https://www.marketbeat.com/instant-alerts/list-promising-bank-stocks-to-watch-now-december-17th-2026-12-17/",
+      "title": "GRAIL to Present at the J.P. Morgan 2027 Healthcare Conference",
+      "url": "https://www.prnewswire.com/news-releases/grail-to-present-at-the-jp-morgan-2027-healthcare-conference-302971155.html",
+      "source": "prnewswire.com",
+      "published": "2026-12-17T21:02:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Credit Edge: Morgan Stanley Sees AI Debt Peak in 2027 (Podcast)",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-17/credit-edge-morgan-stanley-sees-ai-debt-peak-in-2027-podcast",
+      "source": "bloomberg.com",
+      "published": "2026-12-17T21:00:00+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Capital One Financial Corporation to Webcast Conference Call on Fourth Quarter 2026 Earnings",
+      "url": "http://www.businesswire.com/news/home/20261217631823/en/Capital-One-Financial-Corporation-to-Webcast-Conference-Call-on-Fourth-Quarter-2026-Earnings/?feedref=JjAwJuNHiystnCoBq_hl-VJQ4LChRQEJgEJh9kC8YlSqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5nt7Rl4sG9WNhgpwCiv0iU",
+      "source": "businesswire.com",
+      "published": "2026-12-17T21:00:00+00:00",
+      "tickers": [
+        "C",
+        "COF"
+      ]
+    },
+    {
+      "title": "One of America’s most powerful CEOs remains bullish on Texas",
+      "url": "https://www.bizjournals.com/dallas/news/2026/12/17/jamie-dimon-jpmc-texas-blue-wave.html?ana=brss_1543",
+      "source": "bizjournals.com",
+      "published": "2026-12-17T20:51:36+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Devon, Diamondback lead list of oil company downgrades at Citi as macro casts a cloud",
+      "url": "https://seekingalpha.com/news/4684074-devon-diamondback-lead-list-of-oil-company-downgrades-at-citi-as-macro-casts-a-cloud",
+      "source": "seekingalpha.com",
+      "published": "2026-12-17T20:43:37+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "RenaissanceRe (NYSE:RNR) Stock Gets Price Target Trim from Citigroup",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-renaissancere-nyse-rnr-stock-gets-price-target-trim-from-citigroup-2026-12-17/",
       "source": "marketbeat.com",
-      "published": "2026-12-17T17:13:35+00:00",
+      "published": "2026-12-17T20:36:33+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Everest Group (NYSE:EG) Stock Price Target Cut by Citigroup",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-everest-group-nyse-eg-stock-price-target-cut-by-citigroup-2026-12-17/",
+      "source": "marketbeat.com",
+      "published": "2026-12-17T20:36:33+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Citigroup Issues Pessimistic Forecast for SLB (NYSE:SLB) Stock Price",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-citigroup-issues-pessimistic-forecast-for-slb-nyse-slb-stock-price-2026-12-17/",
+      "source": "marketbeat.com",
+      "published": "2026-12-17T20:36:32+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Citigroup Begins Coverage on Transdigm Group (NYSE:TDG)",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-citigroup-begins-coverage-on-transdigm-group-nyse-tdg-2026-12-17/",
+      "source": "marketbeat.com",
+      "published": "2026-12-17T20:36:32+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Las Vegas Sands Stock Sinks to Its Lowest Since April 2025 After a Citi Cut",
+      "url": "https://247wallst.com/investing/2026/12/17/las-vegas-sands-stock-sinks-to-its-lowest-since-april-2025-after-a-citi-cut/",
+      "source": "247wallst.com",
+      "published": "2026-12-17T20:32:49+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Citi Hires RBC’s Rosenbaum to Run Industrials Investment Banking",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/citi-hires-rbc-s-rosenbaum-to-run-industrials-investment-banking",
+      "source": "bloomberg.com",
+      "published": "2026-12-17T20:02:41+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Bank of America Slashed Its Price Target on Nvidia Stock. Here’s What to Know.",
+      "url": "https://www.barchart.com/story/news/9336678/bank-of-america-slashed-its-price-target-on-nvidia-stock-heres-what-to-know",
+      "source": "barchart.com",
+      "published": "2026-12-17T19:56:47+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Ero Copper started Neutral at J.P. Morgan, with next chapter 'still distant'",
+      "url": "https://seekingalpha.com/news/4684063-ero-copper-started-neutral-at-j-p-morgan-with-next-chapter-still-distant",
+      "source": "seekingalpha.com",
+      "published": "2026-12-17T19:56:12+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Fomento Economico Mexicano (NYSE:FMX) Stock Gets Price Target Cut from JPMorgan Chase & Co.",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-fomento-economico-mexicano-nyse-fmx-stock-gets-price-target-cut-from-jpmorgan-chase-co-2026-12-17/",
+      "source": "marketbeat.com",
+      "published": "2026-12-17T19:54:32+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Agility Robotics (AGLT) Stock Jumps 22% After Citi Reiterates Buy",
+      "url": "https://www.gurufocus.com/news/9262414/agility-robotics-aglt-stock-jumps-22-after-citi-reiterates-buy",
+      "source": "gurufocus.com",
+      "published": "2026-12-17T19:50:26+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
+      "url": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
+      "source": "marketwatch.com",
+      "published": "2026-12-17T19:42:00+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Array Technologies raised ahead of Shoals merger, Solar Edge cut at Morgan Stanley",
+      "url": "https://seekingalpha.com/news/4684049-array-technologies-raised-ahead-of-shoals-merger-solar-edge-cut-at-morgan-stanley",
+      "source": "seekingalpha.com",
+      "published": "2026-12-17T19:39:46+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "USB Maintained Neutral by JP Morgan, Price Target Cut to $62",
+      "url": "https://www.gurufocus.com/news/9262409/usb-maintained-neutral-by-jp-morgan-price-target-cut-to-62",
+      "source": "gurufocus.com",
+      "published": "2026-12-17T19:33:05+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "TFC Price Target Cut by JP Morgan to $48.50, Underweight Kept",
+      "url": "https://www.gurufocus.com/news/9262408/tfc-price-target-cut-by-jp-morgan-to-4850-underweight-kept",
+      "source": "gurufocus.com",
+      "published": "2026-12-17T19:32:40+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "STT Price Target Lowered by JP Morgan to $189 -- Neutral Rating Kept",
+      "url": "https://www.gurufocus.com/news/9262407/stt-price-target-lowered-by-jp-morgan-to-189-neutral-rating-kept",
+      "source": "gurufocus.com",
+      "published": "2026-12-17T19:32:14+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "RF Lowered by JP Morgan -- Price Target Cut to $29",
+      "url": "https://www.gurufocus.com/news/9262406/rf-lowered-by-jp-morgan-price-target-cut-to-29",
+      "source": "gurufocus.com",
+      "published": "2026-12-17T19:31:47+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "PNC Maintained Overweight by JP Morgan -- Price Target Lowered to $236",
+      "url": "https://www.gurufocus.com/news/9262405/pnc-maintained-overweight-by-jp-morgan-price-target-lowered-to-236",
+      "source": "gurufocus.com",
+      "published": "2026-12-17T19:31:20+00:00",
       "tickers": [
         "JPM",
-        "BAC",
-        "C"
+        "C",
+        "PNC"
       ]
     },
     {
-      "title": "IBM's Quantum Day targets, chip plans, investments, and what analysts said",
-      "url": "https://qz.com/ibm-quantum-day-targets-chip-plans-and-investments-and-what-analysts",
-      "source": "qz.com",
-      "published": "2026-12-17T17:10:54+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "J.P. Morgan Survey Underscores Not-for-Profit Healthcare Investment Offices' Alignment of Portfolio Decisions with Broader Financial and Operational Priorities",
-      "url": "https://www.prnewswire.com/news-releases/jp-morgan-survey-underscores-not-for-profit-healthcare-investment-offices-alignment-of-portfolio-decisions-with-broader-financial-and-operational-priorities-302971010.html",
-      "source": "prnewswire.com",
-      "published": "2026-12-17T17:00:00+00:00",
+      "title": "NTRS Maintained Neutral by JP Morgan -- Price Target Lowered to $189",
+      "url": "https://www.gurufocus.com/news/9262404/ntrs-maintained-neutral-by-jp-morgan-price-target-lowered-to-189",
+      "source": "gurufocus.com",
+      "published": "2026-12-17T19:30:51+00:00",
       "tickers": [
         "JPM"
       ]
     },
     {
-      "title": "Wells Fargo’s Joe Quatrochi Just Downgraded Micron and Slashed Its Target to $860. The Stock Is Climbing 4% Anyway on a $600 Million Wolfspeed Deal",
-      "url": "https://247wallst.com/investing/2026/12/17/wells-fargos-joe-quatrochi-just-downgraded-micron-and-slashed-its-target-to-860-the-stock-is-climbing-4-anyway-on-a-600-million-wolfspeed-deal/",
-      "source": "247wallst.com",
-      "published": "2026-12-17T16:56:29+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/petroperu-closes-up-to-2-billion-financing-deal-led-by-jpmorgan-citi",
-      "source": "bloomberg.com",
-      "published": "2026-12-17T16:42:49+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Safehold (NYSE:SAFE) Price Target Cut to $9.00 by Analysts at Truist Financial",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-safehold-nyse-safe-price-target-cut-to-900-by-analysts-at-truist-financial-2026-12-17/",
-      "source": "marketbeat.com",
-      "published": "2026-12-17T16:42:34+00:00",
-      "tickers": [
-        "C",
-        "TFC"
-      ]
-    },
-    {
-      "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
-      "url": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
-      "source": "marketwatch.com",
-      "published": "2026-12-17T16:28:00+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "FOOTBALL-NCAA/ - Miami wide receiver Malachi Toney runs against Wake Forest during ...",
-      "url": "https://pantagraph.com/sports/college/football/image_286504ec-cd93-59bf-b3df-117bb0061f4b.html",
-      "source": "pantagraph.com",
-      "published": "2026-12-17T16:15:00+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Bank of America Reiterates $80.00 Price Target for Xenon Pharmaceuticals (NASDAQ:XENE)",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-bank-of-america-reiterates-8000-price-target-for-xenon-pharmaceuticals-nasdaq-xene-2026-12-17/",
-      "source": "marketbeat.com",
-      "published": "2026-12-17T16:06:33+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "SNDK Equal-Weight at Wells Fargo, Price Target Cut to $100",
-      "url": "https://www.gurufocus.com/news/9262023/sndk-equalweight-at-wells-fargo-price-target-cut-to-100",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T16:03:26+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "ON Maintained Overweight by Wells Fargo -- Price Target Cut to $85",
-      "url": "https://www.gurufocus.com/news/9262020/on-maintained-overweight-by-wells-fargo-price-target-cut-to-85",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T16:03:02+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Intel Climbs 6% on a Nikkei Report of a Toray Chip Packaging Deal, Despite Wells Fargo Cutting Its Price Target to $50",
-      "url": "https://247wallst.com/investing/2026/12/17/intel-climbs-6-on-a-nikkei-report-of-a-toray-chip-packaging-deal-despite-wells-fargo-cutting-its-price-target-to-50/",
-      "source": "247wallst.com",
-      "published": "2026-12-17T16:02:46+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "NVDA Price Target Lowered to $200 by Wells Fargo",
-      "url": "https://www.gurufocus.com/news/9262018/nvda-price-target-lowered-to-200-by-wells-fargo",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T16:02:36+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Petco faces structural hurdles 'too large to overcome'—Citi Research",
-      "url": "https://seekingalpha.com/news/4683825-petco-faces-structural-hurdles-too-large-to-overcome---citi-research",
+      "title": "Morgan Stanley arm adds to its investment in fintech Ramp",
+      "url": "https://seekingalpha.com/news/4684050-morgan-stanley-arm-adds-to-its-investment-in-fintech-ramp",
       "source": "seekingalpha.com",
-      "published": "2026-12-17T16:01:11+00:00",
+      "published": "2026-12-17T19:30:38+00:00",
       "tickers": [
-        "C"
+        "MS"
       ]
     },
     {
-      "title": "Truist’s board moves further from its BB&T roots as two directors plan to retire",
-      "url": "https://greensboro.com/news/local/business/article_8c62c395-8dc4-5aff-9013-f38aded9fa24.html",
-      "source": "greensboro.com",
-      "published": "2026-12-17T16:00:00+00:00",
-      "tickers": [
-        "C",
-        "TFC"
-      ]
-    },
-    {
-      "title": "How energy companies are reinventing power for AI demand – BofA Global Research",
-      "url": "https://seekingalpha.com/news/4683949-how-energy-companies-are-reinventing-power-for-ai-demand-bofa-global-research",
-      "source": "seekingalpha.com",
-      "published": "2026-12-17T15:57:09+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "J.P. Morgan Private Bank Launches Latest AI Assistant",
-      "url": "https://www.prnewswire.com/news-releases/jp-morgan-private-bank-launches-latest-ai-assistant-302970969.html",
-      "source": "prnewswire.com",
-      "published": "2026-12-17T15:54:00+00:00",
+      "title": "KEY Price Target Lowered by JP Morgan to $21.50",
+      "url": "https://www.gurufocus.com/news/9262403/key-price-target-lowered-by-jp-morgan-to-2150",
+      "source": "gurufocus.com",
+      "published": "2026-12-17T19:30:28+00:00",
       "tickers": [
         "JPM"
       ]
     },
     {
-      "title": "AVT Price Target Lowered by Wells Fargo to $80",
-      "url": "https://www.gurufocus.com/news/9261864/avt-price-target-lowered-by-wells-fargo-to-80",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T15:40:52+00:00",
+      "title": "U.S. Bancorp (NYSE:USB) Stock Price Target Cut by JPMorgan Chase & Co.",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-us-bancorp-nyse-usb-stock-price-target-cut-by-jpmorgan-chase-co-2026-12-17/",
+      "source": "marketbeat.com",
+      "published": "2026-12-17T19:12:32+00:00",
+      "tickers": [
+        "JPM",
+        "USB"
+      ]
+    },
+    {
+      "title": "Truist Financial (NYSE:TFC) Stock Price Target Cut by JPMorgan Chase & Co.",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-truist-financial-nyse-tfc-stock-price-target-cut-by-jpmorgan-chase-co-2026-12-17/",
+      "source": "marketbeat.com",
+      "published": "2026-12-17T19:12:32+00:00",
+      "tickers": [
+        "JPM",
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "Already Own Nvidia? 3 AI Infrastructure Stocks Worth a Look Before Investing Another $10,000",
+      "url": "https://247wallst.com/investing/2026/12/17/already-own-nvidia-3-ai-infrastructure-stocks-worth-a-look-before-investing-another-10000/",
+      "source": "247wallst.com",
+      "published": "2026-12-17T19:10:59+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "SanDisk Rises 6% Despite Wells Fargo Slashing Its Price Target to $100 From $163, as Memory Stocks Rally Ahead of Micron’s Report",
+      "url": "https://247wallst.com/investing/2026/12/17/sandisk-rises-6-despite-wells-fargo-slashing-its-price-target-to-100-from-163-as-memory-stocks-rally-ahead-of-microns-report/",
+      "source": "247wallst.com",
+      "published": "2026-12-17T19:06:56+00:00",
       "tickers": [
         "WFC",
         "C"
       ]
     },
     {
-      "title": "ARW Maintained Underweight by Wells Fargo, Price Target Cut to $180",
-      "url": "https://www.gurufocus.com/news/9261863/arw-maintained-underweight-by-wells-fargo-price-target-cut-to-180",
+      "title": "HBAN Price Target Lowered by JP Morgan to $16.50",
+      "url": "https://www.gurufocus.com/news/9262391/hban-price-target-lowered-by-jp-morgan-to-1650",
       "source": "gurufocus.com",
-      "published": "2026-12-17T15:40:28+00:00",
+      "published": "2026-12-17T19:02:02+00:00",
       "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "LRCX Rating Maintained by Wells Fargo, Target Cut to $215",
-      "url": "https://www.gurufocus.com/news/9261862/lrcx-rating-maintained-by-wells-fargo-target-cut-to-215",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T15:40:05+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "KLAC Price Target Cut by Wells Fargo to $180",
-      "url": "https://www.gurufocus.com/news/9261861/klac-price-target-cut-by-wells-fargo-to-180",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T15:39:40+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "AMAT Price Target Cut to $380 by Wells Fargo",
-      "url": "https://www.gurufocus.com/news/9261859/amat-price-target-cut-to-380-by-wells-fargo",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T15:39:17+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "AEIS Price Target Lowered by Wells Fargo to $280",
-      "url": "https://www.gurufocus.com/news/9261858/aeis-price-target-lowered-by-wells-fargo-to-280",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T15:38:54+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "ASML Maintained by Wells Fargo, Price Target Lowered to $2,200",
-      "url": "https://www.gurufocus.com/news/9261857/asml-maintained-by-wells-fargo-price-target-lowered-to-2200",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T15:38:31+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "STLD Maintained Overweight by Wells Fargo -- Price Target Cut to $250",
-      "url": "https://www.gurufocus.com/news/9261855/stld-maintained-overweight-by-wells-fargo-price-target-cut-to-250",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T15:37:41+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "TRU Lowered by Wells Fargo -- Price Target Cut to $78",
-      "url": "https://www.gurufocus.com/news/9261852/tru-lowered-by-wells-fargo-price-target-cut-to-78",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T15:36:33+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "XENE Maintained by Wells Fargo, Price Target Raised to $93",
-      "url": "https://www.gurufocus.com/news/9261850/xene-maintained-by-wells-fargo-price-target-raised-to-93",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T15:35:43+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "MCRI Price Target Lowered to $113 by Wells Fargo",
-      "url": "https://www.gurufocus.com/news/9261848/mcri-price-target-lowered-to-113-by-wells-fargo",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T15:34:51+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "TNL Price Target Raised to $91 by Wells Fargo",
-      "url": "https://www.gurufocus.com/news/9261845/tnl-price-target-raised-to-91-by-wells-fargo",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T15:33:41+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "WYNN Price Target Lowered by Wells Fargo to $118",
-      "url": "https://www.gurufocus.com/news/9261843/wynn-price-target-lowered-by-wells-fargo-to-118",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T15:32:52+00:00",
-      "tickers": [
-        "WFC",
-        "C"
+        "JPM"
       ]
     }
   ]
