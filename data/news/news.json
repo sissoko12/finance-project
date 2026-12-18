@@ -1,282 +1,301 @@
 {
-  "last_updated": "2026-12-18T14:54:09.992666+00:00",
+  "last_updated": "2026-12-18T19:38:00.496343+00:00",
   "headlines": [
     {
-      "title": "Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
-      "url": "https://www.newsbtc.com/bitcoin-news/citi-bitcoin-price-target-2027-etf-outlook/",
-      "source": "newsbtc.com",
-      "published": "2026-12-18T13:45:50+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Microsoft (MSFT) Stock: Morgan Stanley’s Top 2027 Software Pick Targets 54% Upside",
-      "url": "https://blockonomi.com/microsoft-msft-stock-morgan-stanleys-top-2027-software-pick-targets-54-upside/",
-      "source": "blockonomi.com",
-      "published": "2026-12-18T13:27:23+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Citigroup (NYSE:C) Upgraded at Oppenheimer",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-citigroup-nyse-c-upgraded-at-oppenheimer-2026-12-18/",
-      "source": "marketbeat.com",
-      "published": "2026-12-18T13:06:37+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "The Goldman Sachs Group (NYSE:GS) Stock Lifted to Market Perform by Oppenheimer",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-the-goldman-sachs-group-nyse-gs-stock-lifted-to-market-perform-by-oppenheimer-2026-12-18/",
-      "source": "marketbeat.com",
-      "published": "2026-12-18T13:06:36+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "CarMax (NYSE:KMX) Stock Rating Raised to Overweight at JPMorgan Chase & Co.",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-carmax-nyse-kmx-stock-rating-raised-to-overweight-at-jpmorgan-chase-co-2026-12-18/",
-      "source": "marketbeat.com",
-      "published": "2026-12-18T13:06:35+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Morgan Stanley (NYSE:MS) Stock Rating Upgraded by Oppenheimer",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-morgan-stanley-nyse-ms-stock-rating-upgraded-by-oppenheimer-2026-12-18/",
-      "source": "marketbeat.com",
-      "published": "2026-12-18T13:06:34+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "JPMorgan Chase & Co. Upgrades Southern Copper (NYSE:SCCO) to \"Neutral\"",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-jpmorgan-chase-co-upgrades-southern-copper-nyse-scco-to-neutral-2026-12-18/",
-      "source": "marketbeat.com",
-      "published": "2026-12-18T13:06:33+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "PPG Industries (NYSE:PPG) Stock Rating Raised to \"Buy\" at Citigroup",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-ppg-industries-nyse-ppg-stock-rating-raised-to-buy-at-citigroup-2026-12-18/",
-      "source": "marketbeat.com",
-      "published": "2026-12-18T13:06:33+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Stellantis (NYSE:STLA) Cut to \"Underweight\" at JPMorgan Chase & Co.",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-stellantis-nyse-stla-cut-to-underweight-at-jpmorgan-chase-co-2026-12-18/",
-      "source": "marketbeat.com",
-      "published": "2026-12-18T13:06:32+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Wells Fargo Sees AMD Stock at $650, Names It a Top 2027 Pick",
-      "url": "https://247wallst.com/investing/2026/12/18/wells-fargo-sees-amd-stock-at-650-names-it-a-top-2027-pick/",
-      "source": "247wallst.com",
-      "published": "2026-12-18T13:03:12+00:00",
+      "title": "CrowdStrike Stocks Jump 8.67% as Wells Fargo Names Cybersecurity a 2027 Winner",
+      "url": "https://www.gurufocus.com/news/9264527/crowdstrike-stocks-jump-867-as-wells-fargo-names-cybersecurity-a-2027-winner",
+      "source": "gurufocus.com",
+      "published": "2026-12-18T17:58:08+00:00",
       "tickers": [
         "WFC",
         "C"
       ]
     },
     {
-      "title": "Databricks: Fiscal 3Q26 Financial Results",
-      "url": "https://www.storagenewsletter.com/2026/12/18/databricks-fiscal-3q26-financial-results/",
-      "source": "storagenewsletter.com",
-      "published": "2026-12-18T13:01:54+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Morgan Stanley Keeps NKE Underweight, $25 Target",
-      "url": "https://www.gurufocus.com/news/9264001/morgan-stanley-keeps-nke-underweight-25-target",
+      "title": "Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target",
+      "url": "https://www.gurufocus.com/news/9264526/palo-alto-networks-stocks-jump-741-to-a-record-as-wells-fargo-lifts-target",
       "source": "gurufocus.com",
-      "published": "2026-12-18T13:00:08+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Morgan Stanley cuts Applied Digital price target to $22, citing dilution and borrowing costs",
-      "url": "https://cryptobriefing.com/morgan-stanley-cuts-applied-digital-target/",
-      "source": "cryptobriefing.com",
-      "published": "2026-12-18T12:57:56+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "What Are Analysts Saying About Moderna's Cancer Vaccine?",
-      "url": "https://www.gurufocus.com/news/9263733/what-are-analysts-saying-about-modernas-cancer-vaccine",
-      "source": "gurufocus.com",
-      "published": "2026-12-18T12:56:52+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "We could see a housing cycle over the next few years, says BofA's Savita Subramanian",
-      "url": "https://www.cnbc.com/video/2026/12/18/we-could-see-a-housing-cycle-over-the-next-few-years-says-bofas-savita-subramanian.html",
-      "source": "cnbc.com",
-      "published": "2026-12-18T12:50:33+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Tesla (TSLA) Stock Slips Premarket After Cybercab Hits Road Barrier",
-      "url": "https://blockonomi.com/tesla-tsla-stock-slips-premarket-after-cybercab-hits-road-barrier/",
-      "source": "blockonomi.com",
-      "published": "2026-12-18T12:45:44+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
-      "url": "https://www.investing.com/news/stock-market-news/citi-cuts-microsoft-target-on-nearterm-headwinds-says-shares-attractive-for-2027-5094955",
-      "source": "investing.com",
-      "published": "2026-12-18T12:45:14+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "JPMorgan, Bank of America help finance $21B Japan-backed U.S. chip project",
-      "url": "https://seekingalpha.com/news/4684350-jpmorgan-bank-of-america-help-finance-21b-japan-backed-us-chip-project",
-      "source": "seekingalpha.com",
-      "published": "2026-12-18T12:37:59+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Stocks flash contrarian buy signal with 91% of markets oversold: BofA’s Hartnett",
-      "url": "https://www.investing.com/news/stock-market-news/stocks-flash-contrarian-buy-signal-with-91-of-markets-oversold-bofas-hartnett-5094930",
-      "source": "investing.com",
-      "published": "2026-12-18T12:29:06+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Cybersecurity, AI Natives And Vertical Software Could Emerge As 2027 Winners, Says Wells Fargo — CRWD, PANW, ZS Targets Raised",
-      "url": "https://stocktwits.com/news-articles/markets/equity/cybersecurity-ai-natives-and-vertical-software-could-emerge-as-2027-winners-says-wells-fargo-crwd-panw-zs-targets-raised/cNddVOfRa5R?.tsrc=rss",
-      "source": "stocktwits.com",
-      "published": "2026-12-18T12:17:02+00:00",
+      "published": "2026-12-18T17:58:03+00:00",
       "tickers": [
         "WFC",
         "C"
       ]
     },
     {
-      "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
-      "url": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
-      "source": "marketwatch.com",
-      "published": "2026-12-18T12:13:00+00:00",
+      "title": "Fortinet Stocks Jump 8.76% as Cybersecurity Rally Broadens",
+      "url": "https://www.gurufocus.com/news/9264533/fortinet-stocks-jump-876-as-cybersecurity-rally-broadens",
+      "source": "gurufocus.com",
+      "published": "2026-12-18T17:57:06+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Okta Stocks Jump 6.40% as Wells Fargo Raises Its Target to $245",
+      "url": "https://www.gurufocus.com/news/9264541/okta-stocks-jump-640-as-wells-fargo-raises-its-target-to-245",
+      "source": "gurufocus.com",
+      "published": "2026-12-18T17:56:52+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Zscaler Stocks Jump 8.63%, Tracking CrowdStrike Under Their Merger Deal",
+      "url": "https://www.gurufocus.com/news/9264539/zscaler-stocks-jump-863-tracking-crowdstrike-under-their-merger-deal",
+      "source": "gurufocus.com",
+      "published": "2026-12-18T17:56:47+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Check Point Stocks Jump 5.46% as Wells Fargo Lifts Target to $165",
+      "url": "https://www.gurufocus.com/news/9264542/check-point-stocks-jump-546-as-wells-fargo-lifts-target-to-165",
+      "source": "gurufocus.com",
+      "published": "2026-12-18T17:55:36+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "How banks can make agentic commerce trustworthy",
+      "url": "https://www.americanbanker.com/news/how-banks-can-make-agentic-commerce-trustworthy",
+      "source": "americanbanker.com",
+      "published": "2026-12-18T17:52:15+00:00",
+      "tickers": [
+        "C",
+        "COF"
+      ]
+    },
+    {
+      "title": "Wells Fargo Names CrowdStrike Its Top Software Pick With a $280 Price Target",
+      "url": "https://www.gurufocus.com/news/9264403/wells-fargo-names-crowdstrike-its-top-software-pick-with-a-280-price-target",
+      "source": "gurufocus.com",
+      "published": "2026-12-18T17:48:20+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "As Americans Make Their 2027 Resolutions, Bank of America Data Shows How They Did in 2026",
+      "url": "https://www.investopedia.com/as-americans-make-their-2027-resolutions-bank-of-america-data-shows-how-they-did-in-2026-12392251",
+      "source": "investopedia.com",
+      "published": "2026-12-18T17:18:38+00:00",
       "tickers": [
         "BAC",
         "C"
       ]
     },
     {
-      "title": "Tenaya Therapeutics (NASDAQ:TNYA) Stock Gets Downgrade from Morgan Stanley",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-tenaya-therapeutics-nasdaq-tnya-stock-gets-downgrade-from-morgan-stanley-2026-12-18/",
+      "title": "Promising Bank Stocks To Consider - December 18th",
+      "url": "https://www.marketbeat.com/instant-alerts/list-promising-bank-stocks-to-consider-december-18th-2026-12-18/",
       "source": "marketbeat.com",
-      "published": "2026-12-18T12:06:37+00:00",
+      "published": "2026-12-18T17:13:19+00:00",
       "tickers": [
-        "MS"
+        "JPM",
+        "BAC",
+        "C"
       ]
     },
     {
-      "title": "State Street (NYSE:STT) Rating Lowered to \"Market Perform\" at BMO Capital Markets",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-state-street-nyse-stt-rating-lowered-to-market-perform-at-bmo-capital-markets-2026-12-18/",
+      "title": "Truist Financial Issues Pessimistic Forecast for NIKE (NYSE:NKE) Stock Price",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-truist-financial-issues-pessimistic-forecast-for-nike-nyse-nke-stock-price-2026-12-18/",
       "source": "marketbeat.com",
-      "published": "2026-12-18T12:06:35+00:00",
+      "published": "2026-12-18T17:12:41+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "Mastercard (NYSE:MA) Given New $750.00 Price Target at Truist Financial",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-mastercard-nyse-ma-given-new-75000-price-target-at-truist-financial-2026-12-18/",
+      "source": "marketbeat.com",
+      "published": "2026-12-18T17:12:40+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "Truist Financial Issues Pessimistic Forecast for Lennar (NYSE:LEN) Stock Price",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-truist-financial-issues-pessimistic-forecast-for-lennar-nyse-len-stock-price-2026-12-18/",
+      "source": "marketbeat.com",
+      "published": "2026-12-18T17:12:39+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "Truist Financial Has Lowered Expectations for KBR (NYSE:KBR) Stock Price",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-truist-financial-has-lowered-expectations-for-kbr-nyse-kbr-stock-price-2026-12-18/",
+      "source": "marketbeat.com",
+      "published": "2026-12-18T17:12:39+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "SoFi Technologies (NASDAQ:SOFI) Given New $15.00 Price Target at Truist Financial",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-sofi-technologies-nasdaq-sofi-given-new-1500-price-target-at-truist-financial-2026-12-18/",
+      "source": "marketbeat.com",
+      "published": "2026-12-18T17:12:37+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "Science Applications International (NASDAQ:SAIC) Stock Gets Price Target Cut from Truist Financial",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-science-applications-international-nasdaq-saic-stock-gets-price-target-cut-from-truist-financial-2026-12-18/",
+      "source": "marketbeat.com",
+      "published": "2026-12-18T17:12:36+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "Insulet (NASDAQ:PODD) Price Target Cut to $156.00 by Analysts at Truist Financial",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-insulet-nasdaq-podd-price-target-cut-to-15600-by-analysts-at-truist-financial-2026-12-18/",
+      "source": "marketbeat.com",
+      "published": "2026-12-18T17:12:35+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "State Street Corporation (NYSE:STT) Shareholders Set to Receive $0.92 Quarterly Dividend",
+      "url": "https://www.marketbeat.com/instant-alerts/dividend-state-street-corporation-nyse-stt-shareholders-set-to-receive-092-quarterly-dividend-2026-12-18/",
+      "source": "marketbeat.com",
+      "published": "2026-12-18T17:10:23+00:00",
       "tickers": [
         "STT"
       ]
     },
     {
-      "title": "Genuine Parts (NYSE:GPC) Downgraded by JPMorgan Chase & Co. to Neutral",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-genuine-parts-nyse-gpc-downgraded-by-jpmorgan-chase-co-to-neutral-2026-12-18/",
-      "source": "marketbeat.com",
-      "published": "2026-12-18T12:06:33+00:00",
+      "title": "Wells Fargo Sets $650 AMD Stock Target on AI Chip Growth",
+      "url": "https://www.gurufocus.com/news/9263945/wells-fargo-sets-650-amd-stock-target-on-ai-chip-growth",
+      "source": "gurufocus.com",
+      "published": "2026-12-18T17:03:13+00:00",
       "tickers": [
-        "JPM"
+        "WFC",
+        "C"
       ]
     },
     {
-      "title": "Axis Capital (NYSE:AXS) Stock Bumped Up to Buy by Bank of America",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-axis-capital-nyse-axs-stock-bumped-up-to-buy-by-bank-of-america-2026-12-18/",
-      "source": "marketbeat.com",
-      "published": "2026-12-18T12:06:32+00:00",
+      "title": "Bank of America is giving 18 million customers a new gas discount. Here’s how to get it",
+      "url": "https://www.fastcompany.com/91645377/bank-of-america-is-giving-18-million-customers-a-new-gas-discount-heres-how-to-get-it?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss",
+      "source": "fastcompany.com",
+      "published": "2026-12-18T16:52:40+00:00",
       "tickers": [
         "BAC",
         "C"
       ]
     },
     {
-      "title": "Goldman Sachs Clears Elon Musk to Give Away SpaceX Shares to Millions of Children",
-      "url": "https://www.gurufocus.com/news/9261144/goldman-sachs-clears-elon-musk-to-give-away-spacex-shares-to-millions-of-children",
-      "source": "gurufocus.com",
-      "published": "2026-12-18T12:02:33+00:00",
+      "title": "Citi’s top broadlines & hardlines picks for 2027",
+      "url": "https://www.investing.com/news/stock-market-news/citis-top-broadlines--hardlines-picks-for-2027-5095387",
+      "source": "investing.com",
+      "published": "2026-12-18T16:50:10+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Insperity (NYSE:NSP) Stock Price Target Cut by Truist Financial",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-insperity-nyse-nsp-stock-price-target-cut-by-truist-financial-2026-12-18/",
+      "source": "marketbeat.com",
+      "published": "2026-12-18T16:48:35+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "Inspire Medical Systems (NYSE:INSP) Price Target Cut to $64.00 by Analysts at Truist Financial",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-inspire-medical-systems-nyse-insp-price-target-cut-to-6400-by-analysts-at-truist-financial-2026-12-18/",
+      "source": "marketbeat.com",
+      "published": "2026-12-18T16:48:34+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "ICF International (NASDAQ:ICFI) Price Target Cut to $84.00 by Analysts at Truist Financial",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-icf-international-nasdaq-icfi-price-target-cut-to-8400-by-analysts-at-truist-financial-2026-12-18/",
+      "source": "marketbeat.com",
+      "published": "2026-12-18T16:48:33+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "DexCom (NASDAQ:DXCM) Stock Price Target Cut by Truist Financial",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-dexcom-nasdaq-dxcm-stock-price-target-cut-by-truist-financial-2026-12-18/",
+      "source": "marketbeat.com",
+      "published": "2026-12-18T16:48:32+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "Fiserv (NASDAQ:FISV) Stock Price Target Cut by Truist Financial",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-fiserv-nasdaq-fisv-stock-price-target-cut-by-truist-financial-2026-12-18/",
+      "source": "marketbeat.com",
+      "published": "2026-12-18T16:48:32+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "J.P. Morgan Private Bank Unveils Third-Gen AI Platform with 25 Specialized Agents",
+      "url": "https://ffnews.com/news/j-p-morgan-private-bank-launches-latest-ai-assistant-ba8692d5",
+      "source": "ffnews.com",
+      "published": "2026-12-18T16:44:12+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "AI deflation, rate pressures cloud 2027 macro risks - Goldman",
+      "url": "https://seekingalpha.com/news/4684524-ai-deflation-rate-pressures-cloud-2027-macro-risks-goldman",
+      "source": "seekingalpha.com",
+      "published": "2026-12-18T16:38:58+00:00",
       "tickers": [
         "GS"
       ]
     },
     {
-      "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
-      "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
-      "source": "marketwatch.com",
-      "published": "2026-12-18T12:00:00+00:00",
+      "title": "CRM Maintained by Wells Fargo, PT Lowered to $170",
+      "url": "https://www.gurufocus.com/news/9264438/crm-maintained-by-wells-fargo-pt-lowered-to-170",
+      "source": "gurufocus.com",
+      "published": "2026-12-18T16:37:43+00:00",
       "tickers": [
-        "BAC",
+        "WFC",
         "C"
       ]
     },
     {
-      "title": "Morgan Stanley Sees 54% Upside for Microsoft Stock in 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-54-upside-115840595.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-18T11:58:40+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "TNYA Cut to Equal Weight at Morgan Stanley, PT Lowered to $1",
-      "url": "https://www.gurufocus.com/news/9263908/tnya-cut-to-equal-weight-at-morgan-stanley-pt-lowered-to-1",
+      "title": "PATH Maintained by Wells Fargo, PT Lowered to $10",
+      "url": "https://www.gurufocus.com/news/9264437/path-maintained-by-wells-fargo-pt-lowered-to-10",
       "source": "gurufocus.com",
-      "published": "2026-12-18T11:51:49+00:00",
+      "published": "2026-12-18T16:37:16+00:00",
       "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "JPMorgan Targets July for Post-Quantum Encryption as Banks Race to Respond",
-      "url": "https://www.pymnts.com/cybersecurity/2026/jpmorgan-targets-july-for-post-quantum-encryption-as-banks-race-to-respond/",
-      "source": "pymnts.com",
-      "published": "2026-12-18T11:22:52+00:00",
-      "tickers": [
-        "JPM"
+        "WFC",
+        "C"
       ]
     }
   ]
