@@ -1,6 +1,97 @@
 {
-  "last_updated": "2026-12-18T01:39:59.940579+00:00",
+  "last_updated": "2026-12-18T07:58:04.801617+00:00",
   "headlines": [
+    {
+      "title": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+      "url": "https://www.investing.com/news/economy-news/jpmorgan-bofa-to-help-finance-21-billion-japanbacked-us-chip-project-5094279",
+      "source": "investing.com",
+      "published": "2026-12-18T06:12:36+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Saba Capital buys $443,760 in BNY Mellon strategic municipals",
+      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-443760-in-bny-mellon-strategic-municipals-93CH-5094289",
+      "source": "investing.com",
+      "published": "2026-12-18T06:01:00+00:00",
+      "tickers": [
+        "BK"
+      ]
+    },
+    {
+      "title": "Goldman Sachs names three airline stocks to buy for 2027 as fuel costs ease",
+      "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-names-three-airline-stocks-to-buy-for-2027-as-fuel-costs-ease-5094260",
+      "source": "investing.com",
+      "published": "2026-12-18T05:31:57+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Czechs Fear JPMorgan Upgrade Would Backfire and Spur Bond Losses",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses",
+      "source": "bloomberg.com",
+      "published": "2026-12-18T05:15:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "STT Declares $0.92 Quarterly Dividend, Yield Holds at 2.38%",
+      "url": "https://www.gurufocus.com/news/9263063/stt-declares-092-quarterly-dividend-yield-holds-at-238",
+      "source": "gurufocus.com",
+      "published": "2026-12-18T04:56:46+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "State Street declares $0.92 dividend",
+      "url": "https://seekingalpha.com/news/4684184-state-street-declares-092-dividend",
+      "source": "seekingalpha.com",
+      "published": "2026-12-18T04:39:00+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+      "url": "https://www.investing.com/news/commodities-news/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-5094139",
+      "source": "investing.com",
+      "published": "2026-12-18T03:42:34+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Protecting America's Biotech Future Without Sacrificing American Lives",
+      "url": "https://thepeopleseconomist.substack.com/p/protecting-americas-biotech-future",
+      "source": "substack.com",
+      "published": "2026-12-18T03:28:46+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "JEPI vs. Goldman’s GPIX: $250,000 in Each Pays $1,882 and $1,872 a Month. Here’s Which Kept More of the Market’s Gains",
+      "url": "https://247wallst.com/investing/etf/2026/12/17/jepi-vs-goldmans-gpix-250000-in-each-pays-1882-and-1872-a-month-heres-which-kept-more-of-the-markets-gains/",
+      "source": "247wallst.com",
+      "published": "2026-12-18T02:03:47+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "MSFT: Morgan Stanley Reiterates Overweight, $650 Target",
+      "url": "https://www.gurufocus.com/news/9262973/msft-morgan-stanley-reiterates-overweight-650-target",
+      "source": "gurufocus.com",
+      "published": "2026-12-18T01:31:27+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
     {
       "title": "UMX Integrates BNY Mellon Clearing Network to Bridge Crypto and Global Equities",
       "url": "https://ffnews.com/news/umx-integrates-bny-clearing-network-and-kgi-to-open-usd-and-hkd-funding-for-u-s--328488fd",
@@ -8,6 +99,16 @@
       "published": "2026-12-18T00:30:00+00:00",
       "tickers": [
         "BK"
+      ]
+    },
+    {
+      "title": "GCCs cut around 10,000 jobs in a year even as hiring continues",
+      "url": "https://economictimes.indiatimes.com/tech/technology/gccs-cut-around-10000-jobs-in-a-year-even-as-hiring-continues/articleshow/136826657.cms",
+      "source": "indiatimes.com",
+      "published": "2026-12-18T00:30:00+00:00",
+      "tickers": [
+        "WFC",
+        "C"
       ]
     },
     {
@@ -179,108 +280,6 @@
       "published": "2026-12-17T21:05:00+00:00",
       "tickers": [
         "JPM"
-      ]
-    },
-    {
-      "title": "GRAIL to Present at the J.P. Morgan 2027 Healthcare Conference",
-      "url": "https://finance.yahoo.com/healthcare/articles/grail-present-j-p-morgan-210200325.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-17T21:02:00+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "TDG Coverage Initiated by Citigroup at Buy, PT $1,600",
-      "url": "https://www.gurufocus.com/news/9262507/tdg-coverage-initiated-by-citigroup-at-buy-pt-1600",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T21:01:52+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "SLB Buy Rating Maintained by Citigroup, PT Lowered to $60",
-      "url": "https://www.gurufocus.com/news/9262506/slb-buy-rating-maintained-by-citigroup-pt-lowered-to-60",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T21:01:26+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Capital One Financial Corporation to Webcast Conference Call on Fourth Quarter 2026 Earnings",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/capital-one-financial-corporation-webcast-210000391.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-17T21:00:00+00:00",
-      "tickers": [
-        "C",
-        "COF"
-      ]
-    },
-    {
-      "title": "Credit Edge: Morgan Stanley Sees AI Debt Peak in 2027 (Podcast)",
-      "url": "https://www.bloomberg.com/news/audio/2026-12-17/credit-edge-morgan-stanley-sees-ai-debt-peak-in-2027-podcast",
-      "source": "bloomberg.com",
-      "published": "2026-12-17T21:00:00+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Wells Fargo Slashes Chip Stock Targets. Wall Street Is Looking Beyond the AI Boom.",
-      "url": "https://finance.yahoo.com/m/438f4307-b37f-39c9-99b0-7d82455d5513/wells-fargo-slashes-chip.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-17T20:57:00+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "J.P. Morgan Initiates ERO at Neutral, $24 Target",
-      "url": "https://www.gurufocus.com/news/9262470/jp-morgan-initiates-ero-at-neutral-24-target",
-      "source": "gurufocus.com",
-      "published": "2026-12-17T20:56:47+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Bank Of America Reportedly Adopts New DEI-Related Policy For Black Hires",
-      "url": "https://finance.yahoo.com/small-business/articles/bank-america-reportedly-adopts-dei-205427496.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-17T20:54:27+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "One of America’s most powerful CEOs remains bullish on Texas",
-      "url": "https://www.bizjournals.com/dallas/news/2026/12/17/jamie-dimon-jpmc-texas-blue-wave.html?ana=brss_1543",
-      "source": "bizjournals.com",
-      "published": "2026-12-17T20:51:36+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Sector Update: Tech Stocks Sharply Higher Late Afternoon",
-      "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-sharply-higher-204444676.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-17T20:44:44+00:00",
-      "tickers": [
-        "STT"
-      ]
-    },
-    {
-      "title": "Devon, Diamondback lead list of oil company downgrades at Citi as macro casts a cloud",
-      "url": "https://seekingalpha.com/news/4684074-devon-diamondback-lead-list-of-oil-company-downgrades-at-citi-as-macro-casts-a-cloud",
-      "source": "seekingalpha.com",
-      "published": "2026-12-17T20:43:37+00:00",
-      "tickers": [
-        "C"
       ]
     }
   ]
