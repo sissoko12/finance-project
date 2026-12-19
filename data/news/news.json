@@ -1,6 +1,149 @@
 {
-  "last_updated": "2026-12-19T09:00:11.437922+00:00",
+  "last_updated": "2026-12-19T14:56:42.695502+00:00",
   "headlines": [
+    {
+      "title": "Goldman Likes “Heavy Assets, Low Obsolescence” Stocks AI Can’t Disrupt. Caterpillar and Exxon Fit the Bill",
+      "url": "https://www.tikr.com/blog/goldman-likes-heavy-assets-low-obsolescence-stocks-ai-cant-disrupt-caterpillar-and-exxon-fit-the-bill?ref=yahoofinance&tlnk=yf-261219-mcpq98fh&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T13:50:48+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Goldman Sachs Cuts 2027 US Growth Forecast to 2% Amid AI Investment Concerns and Higher Interest Rates",
+      "url": "https://investorshub.advfn.com/market-news/article/42216/goldman-sachs-cuts-2027-us-growth-forecast-to-2-amid-ai-investment-concerns-and-higher-interest-rates?.tsrc=rss",
+      "source": "advfn.com",
+      "published": "2026-12-19T13:35:00+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "The Fed Is “Playing With Fire” with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames",
+      "url": "https://www.tikr.com/blog/the-fed-is-playing-with-fire-with-rate-hikes-bank-of-america-and-jpmorgan-are-closest-to-the-flames?ref=yahoofinance&tlnk=yf-261219-r6c535h8&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T13:20:35+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Goldman Sachs Lifts US Recession Odds to 20% as Bitcoin Tops $47K",
+      "url": "https://blockonomi.com/goldman-sachs-lifts-us-recession-odds-to-20-as-bitcoin-tops-47k/",
+      "source": "blockonomi.com",
+      "published": "2026-12-19T12:40:25+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Eli Lilly Is Up 24% in a Year. Wells Fargo Sees Another 29%",
+      "url": "https://www.tikr.com/blog/eli-lilly-is-up-24-in-a-year-wells-fargo-sees-another-29?ref=yahoofinance&tlnk=yf-261219-37pgvqjg&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T12:20:26+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "MarketBeat Week In Review - 12/14 - 12/18",
+      "url": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-14-12-18/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "source": "marketbeat.com",
+      "published": "2026-12-19T12:00:00+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Mortgages Are “Never Going Back to Three Percent,” Says BofA’s Savita Subramanian. That Could Unlock Home Depot",
+      "url": "https://www.tikr.com/blog/mortgages-are-never-going-back-to-three-percent-says-bofas-savita-subramanian-that-could-unlock-home-depot?ref=yahoofinance&tlnk=yf-261219-j3j7m7j3&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T11:38:13+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "BofA Survey Shows Investor Sentiment Remains Above Levels Typically Associated With Market Bottoms",
+      "url": "https://investorshub.advfn.com/market-news/article/42214/bofa-survey-shows-investor-sentiment-remains-above-levels-typically-associated-with-market-bottoms?.tsrc=rss",
+      "source": "advfn.com",
+      "published": "2026-12-19T11:31:00+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Best CD rates today, Saturday, December 19, 2026: Lock in up to 4.70% APY",
+      "url": "https://finance.yahoo.com/personal-finance/banking/article/best-cd-rates-today-saturday-december-19-2026-lock-in-up-to-470-apy-110000890.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-19T11:00:00+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Nvidia Could Cover Up to 25% of Losses on Anthropic’s $17 Billion Chip Loan. Its Financing Role Isn’t Over",
+      "url": "https://www.tikr.com/blog/nvidia-could-cover-up-to-25-of-losses-on-anthropics-17-billion-chip-loan-its-financing-role-isnt-over?ref=yahoofinance&tlnk=yf-261219-5rxqwgvw&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T10:50:46+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Coca-Cola Is Up 32% in a Year. Bank of America Sees Another 15%",
+      "url": "https://www.tikr.com/blog/coca-cola-is-up-32-in-a-year-bank-of-america-sees-another-15?ref=yahoofinance&tlnk=yf-261219-v86prxhq&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T10:40:21+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Citi crypto forecast 2027: Bitcoin, Ethereum and ETF inflow outlook",
+      "url": "https://invezz.com/news/2026/12/19/bitcoin-price-forecast-2027-citi-crypto-etf-quantum-risks/",
+      "source": "invezz.com",
+      "published": "2026-12-19T10:25:00+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Wells Fargo Raises Its Zscaler Target to $315. Is It Still Too Low?",
+      "url": "https://www.tikr.com/blog/wells-fargo-raises-its-zscaler-target-to-315-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261219-ggw4q22w&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T09:50:16+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "8th Pay Commission:Why Repeating 2.57 Fitment Factor Could Lift Salaries More Than In 2016",
+      "url": "https://www.ndtvprofit.com/business/8th-pay-commission-why-repeating-2-57-fitment-factor-could-lift-salaries-more-than-in-2016-12486498",
+      "source": "ndtvprofit.com",
+      "published": "2026-12-19T08:16:33+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "What Is Charles Schwab (SCHW) Saying About Its Thinkorswim Desktop Outage?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/charles-schwab-schw-saying-thinkorswim-071506773.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-19T07:15:06+00:00",
+      "tickers": [
+        "C",
+        "SCHW"
+      ]
+    },
     {
       "title": "BNY Mellon New York AMT-Free Municipal Bond Fund Q3 2026 Commentary | $PSNYX $DNYYX $DNYIX $DNYAX $PNYCX",
       "url": "https://seekingalpha.com/article/4979154-bny-mellon-new-york-amt-free-municipal-bond-fund-q3-2026-commentary",
@@ -21,12 +164,78 @@
       ]
     },
     {
+      "title": "Wells Fargo Raises Its Palo Alto Networks Target to $540. Is It Still Too Low?",
+      "url": "https://www.tikr.com/blog/wells-fargo-raises-its-palo-alto-networks-target-to-540-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261219-465rc232&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T05:52:14+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "BMO Raises Its Visa Target to $485. Is It Still Too Low?",
+      "url": "https://www.tikr.com/blog/bmo-raises-its-visa-target-to-485-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261219-4h83282p&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T05:40:44+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "Could Citigroup Actually Climb 41%? Or Is Oppenheimer Totally Wrong?",
+      "url": "https://www.tikr.com/blog/could-citigroup-actually-climb-41-or-is-oppenheimer-totally-wrong?ref=yahoofinance&tlnk=yf-261219-9pwjq3jh&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T05:32:40+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Citi Cut Its Microsoft Target, but Still Sees 44% Upside. Here’s How",
+      "url": "https://www.tikr.com/blog/citi-cut-its-microsoft-target-but-still-sees-44-upside-heres-how?ref=yahoofinance&tlnk=yf-261219-hpx46fxr&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T05:19:17+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
       "title": "Eighth Pay Commission may raise government salary, pension bill by up to 1% of GDP: Morgan Stanley",
       "url": "https://economictimes.indiatimes.com/news/economy/policy/eighth-pay-commission-may-raise-government-salary-pension-bill-by-up-to-1-of-gdp-morgan-stanley/articleshow/136868833.cms",
       "source": "indiatimes.com",
       "published": "2026-12-19T04:45:19+00:00",
       "tickers": [
         "MS"
+      ]
+    },
+    {
+      "title": "Wells Fargo rethinks AMD, Micron stocks ahead of 2027",
+      "url": "https://www.thestreet.com/investing/stocks/wells-fargo-rethinks-amd-micron-stocks-2027?.tsrc=rss",
+      "source": "thestreet.com",
+      "published": "2026-12-19T04:33:00+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook",
+      "url": "https://stocktwits.com/news-articles/markets/equity/citi-slashes-strategy-price-target-by-more-than-half-as-ai-quantum-fears-weigh-on-bitcoin-s-2027-outlook/cNdIizWRa5x?.tsrc=rss",
+      "source": "stocktwits.com",
+      "published": "2026-12-19T03:52:14+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Strategy Is Down 70% From Its May High. Citi Slashed Its Target to $105 but Still Sees 78% Upside",
+      "url": "https://www.tikr.com/blog/strategy-is-down-70-from-its-may-high-citi-slashed-its-target-to-105-but-still-sees-78-upside?ref=yahoofinance&tlnk=yf-261219-cvgjp8p9&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T03:23:22+00:00",
+      "tickers": [
+        "C"
       ]
     },
     {
@@ -68,217 +277,12 @@
       ]
     },
     {
-      "title": "Goldman Sachs maps the state legislative calendars that could slow the data center boom",
-      "url": "https://cryptobriefing.com/goldman-sachs-state-legislation-data-centers/",
-      "source": "cryptobriefing.com",
-      "published": "2026-12-19T01:05:01+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
-      "url": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v?.tsrc=rss",
-      "source": "stocktwits.com",
-      "published": "2026-12-19T01:02:35+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Cleveland-Cliffs Extends $4.325 Billion ABL To 2031 With BofA Securities, Wells Fargo, And J.P. Morgan",
-      "url": "https://pulse2.com/cleveland-cliffs-extends-4-325-billion-abl-to-2031-with-bofa-securities-wells-fargo-and-j-p-morgan/",
-      "source": "pulse2.com",
-      "published": "2026-12-19T00:45:55+00:00",
-      "tickers": [
-        "JPM",
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Saba Capital buys $801,220 of BNY Mellon Strategic Municipals",
-      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-801220-of-bny-mellon-strategic-municipals-93CH-5095992",
-      "source": "investing.com",
-      "published": "2026-12-19T00:45:51+00:00",
-      "tickers": [
-        "BK"
-      ]
-    },
-    {
-      "title": "Eighth Pay Commission could lift wage and pension bill by up to 1% of GDP: Morgan Stanley",
-      "url": "https://economictimes.indiatimes.com/news/economy/policy/eighth-pay-commission-could-lift-wage-and-pension-bill-by-up-to-1-of-gdp-morgan-stanley/articleshow/136868833.cms",
-      "source": "indiatimes.com",
-      "published": "2026-12-18T23:15:19+00:00",
+      "title": "Morgan Stanley just picked a side in software's budget war",
+      "url": "https://www.thestreet.com/investing/crowdstrike-salesforce-servicenow-software-budget-war-morgan-stanley?.tsrc=rss",
+      "source": "thestreet.com",
+      "published": "2026-12-19T01:37:00+00:00",
       "tickers": [
         "MS"
-      ]
-    },
-    {
-      "title": "Carlyle Group sets new compensation terms for CEO Harvey Schwartz and launches executive incentive pool",
-      "url": "https://www.investing.com/news/sec-filings/carlyle-group-sets-new-compensation-terms-for-ceo-harvey-schwartz-and-launches-executive-incentive-pool-93CH-5095875",
-      "source": "investing.com",
-      "published": "2026-12-18T23:12:51+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Exclusive — JP Morgan Chase’s Brian Lamb: Other States Are Trying to Model Florida’s Tax Policy",
-      "url": "https://www.breitbart.com/events/2026/12/18/exclusive-jp-morgan-chases-brian-lamb-other-states-are-trying-to-model-floridas-tax-policy/",
-      "source": "breitbart.com",
-      "published": "2026-12-18T23:05:10+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "The Memo - Special edition - End-2026 AI retrospective",
-      "url": "https://lifearchitect.substack.com/p/the-memo-special-edition-end-2026",
-      "source": "substack.com",
-      "published": "2026-12-18T22:58:25+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "AppLovin (APP) – Investment Analysts’ Recent Ratings Updates",
-      "url": "https://www.tickerreport.com/banking-finance/13698573/applovin-app-investment-analysts-recent-ratings-updates.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-18T22:56:41+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Bank of America (NYSE:BAC) Stock Jumps 1% - Should You Buy?",
-      "url": "https://www.marketbeat.com/instant-alerts/price-bank-of-america-nyse-bac-stock-jumps-1-should-you-buy-2026-12-18/",
-      "source": "marketbeat.com",
-      "published": "2026-12-18T22:40:31+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-money-12-18-2026-video",
-      "source": "bloomberg.com",
-      "published": "2026-12-18T22:37:50+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Why Goldman Sachs Upgraded Micron (MU) Despite a Lower Target",
-      "url": "https://www.insidermonkey.com/news/why-goldman-sachs-upgraded-micron-mu-despite-a-lower-target-1879917/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-18T22:37:33+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
-      "source": "bloomberg.com",
-      "published": "2026-12-18T22:25:39+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "JPMorgan Chase & Co. (NYSE:JPM) Shares Up 1.2% - What's Next?",
-      "url": "https://www.marketbeat.com/instant-alerts/price-jpmorgan-chase-co-nyse-jpm-shares-up-12-whats-next-2026-12-18/",
-      "source": "marketbeat.com",
-      "published": "2026-12-18T22:20:43+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "SEDG Jumps 10% After Morgan Stanley Cuts to Underweight",
-      "url": "https://www.gurufocus.com/news/9264804/sedg-jumps-10-after-morgan-stanley-cuts-to-underweight",
-      "source": "gurufocus.com",
-      "published": "2026-12-18T22:02:13+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "source": "marketwatch.com",
-      "published": "2026-12-18T22:01:00+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Goldman Sachs predicts oil shipping costs will remain high amid U.S.-Iran war",
-      "url": "https://www.hellenicshippingnews.com/goldman-sachs-predicts-oil-shipping-costs-will-remain-high-amid-u-s-iran-war/",
-      "source": "hellenicshippingnews.com",
-      "published": "2026-12-18T22:00:47+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "JPMorganChase to Host Fourth-Quarter and Full-Year 2026 Earnings Call",
-      "url": "http://www.businesswire.com/news/home/20261218567541/en/JPMorganChase-to-Host-Fourth-Quarter-and-Full-Year-2026-Earnings-Call/?feedref=JjAwJuNHiystnCoBq_hl-VJQ4LChRQEJgEJh9kC8YlSqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5nt7Rl4sG9WNhgpwCiv0iU",
-      "source": "businesswire.com",
-      "published": "2026-12-18T21:42:00+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Non-Alc Bevs Decelerate Over Thanksgiving as Bad Weather Hurt Sales",
-      "url": "https://www.bevnet.com/news/2026/non-alc-bevs-decelerate-over-thanksgiving-as-bad-weather-hurt-sales",
-      "source": "bevnet.com",
-      "published": "2026-12-18T21:40:41+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "State Street Corporation to Report Fourth-Quarter and Full-Year 2026 Financial Results and Host Conference Call Webcast on January 15",
-      "url": "http://www.businesswire.com/news/home/20261218278770/en/State-Street-Corporation-to-Report-Fourth-Quarter-and-Full-Year-2026-Financial-Results-and-Host-Conference-Call-Webcast-on-January-15/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ",
-      "source": "businesswire.com",
-      "published": "2026-12-18T21:30:00+00:00",
-      "tickers": [
-        "STT"
-      ]
-    },
-    {
-      "title": "Goldman’s Chief Economist on Navigating Volatility",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-chief-economist-on-navigating-volatility-video",
-      "source": "bloomberg.com",
-      "published": "2026-12-18T21:29:36+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Securitize launches tokenized AAA CLO fund on Injective with BNY support",
-      "url": "https://cryptobriefing.com/securitize-tokenized-aaa-clo-fund-injective-bny/",
-      "source": "cryptobriefing.com",
-      "published": "2026-12-18T21:22:11+00:00",
-      "tickers": [
-        "BK"
-      ]
-    },
-    {
-      "title": "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-18T21:15:25+00:00",
-      "tickers": [
-        "WFC",
-        "C"
       ]
     }
   ]
