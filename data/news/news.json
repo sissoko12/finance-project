@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T22:28:30.480145+00:00",
+  "last_updated": "2026-12-20T01:22:55.881648+00:00",
   "headlines": [
     {
       "title": "Jamie Dimon Weighs a London Headquarters Bigger Than JPMorgan’s New York Tower",
@@ -40,10 +40,38 @@
       ]
     },
     {
+      "title": "U.S. Bancorp (USB) Stock May Be A Bargain As Prime Rate Rises",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-bancorp-usb-stock-may-190703614.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-19T19:07:03+00:00",
+      "tickers": [
+        "USB"
+      ]
+    },
+    {
+      "title": "Bank of America resets Micron stock price target after earnings",
+      "url": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-micron-stock-price-target-after-earnings?.tsrc=rss",
+      "source": "thestreet.com",
+      "published": "2026-12-19T19:03:00+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
       "title": "Americans soured on AI in 2026, and adults under 30 are leading the backlash, Pew finds",
       "url": "https://fortune.com/2026/12/19/americans-ai-negative-pew-survey-1-trillion-investment/",
       "source": "fortune.com",
       "published": "2026-12-19T18:53:16+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "The Market Says Memory Profits Won’t “Look Anything Like” Today’s, per Goldman’s Ben Snider. Micron’s 2028 Contracts Disagree",
+      "url": "https://www.tikr.com/blog/the-market-says-memory-profits-wont-look-anything-like-todays-per-goldmans-ben-snider-microns-2028-contracts-disagree?ref=yahoofinance&tlnk=yf-261219-x8wq9fff&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T18:07:09+00:00",
       "tickers": [
         "GS"
       ]
@@ -100,6 +128,25 @@
       ]
     },
     {
+      "title": "U.S. Bancorp (USB) Funding Push Meets A Valuation Gap As Shares Slide",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-bancorp-usb-funding-push-171007571.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-19T17:10:07+00:00",
+      "tickers": [
+        "USB"
+      ]
+    },
+    {
+      "title": "What’s the Magic Number to Retire? Americans Told Northwestern Mutual $1.26 Million. Schwab’s Survey Said $1.6 Million",
+      "url": "https://247wallst.com/personal-finance/2026/12/19/whats-the-magic-number-to-retire-americans-told-northwestern-mutual-1-26-million-schwabs-survey-said-1-6-million/?.tsrc=rss",
+      "source": "247wallst.com",
+      "published": "2026-12-19T17:09:55+00:00",
+      "tickers": [
+        "C",
+        "SCHW"
+      ]
+    },
+    {
       "title": "Who is Indian-American Goldman Sachs executive Vivek J. Bantwal, donating to Wharton’s AI research?",
       "url": "https://www.livemint.com/ai/who-is-indian-american-goldman-sachs-executive-vivek-j-bantwal-donating-to-wharton-s-ai-research-11797698765492.html",
       "source": "livemint.com",
@@ -109,12 +156,12 @@
       ]
     },
     {
-      "title": "Disney Stock: Can Avengers: Doomsday Break the Opening Weekend Record?",
-      "url": "https://247wallst.com/investing/2026/12/19/disney-stock-can-avengers-doomsday-break-the-opening-weekend-record/?.tsrc=rss",
-      "source": "247wallst.com",
-      "published": "2026-12-19T16:42:29+00:00",
+      "title": "Goldman Sees $225 Billion of “Shell Financing” Next Year. Chips Are Easy to Borrow Against; Neocloud Buildings Aren’t",
+      "url": "https://www.tikr.com/blog/goldman-sees-225-billion-of-shell-financing-next-year-chips-are-easy-to-borrow-against-neocloud-buildings-arent?ref=yahoofinance&tlnk=yf-261219-5265833q&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T16:51:16+00:00",
       "tickers": [
-        "MS"
+        "GS"
       ]
     },
     {
@@ -137,12 +184,21 @@
     },
     {
       "title": "Okta Stock: CFO Sold $11.8 Million 2 Days Before Cyber Stocks Took Off",
-      "url": "https://247wallst.com/investing/2026/12/19/okta-stock-cfo-sold-11-8-million-2-days-before-cyber-stocks-took-off/",
+      "url": "https://247wallst.com/investing/2026/12/19/okta-stock-cfo-sold-11-8-million-2-days-before-cyber-stocks-took-off/?.tsrc=rss",
       "source": "247wallst.com",
       "published": "2026-12-19T16:12:32+00:00",
       "tickers": [
         "BAC",
         "C"
+      ]
+    },
+    {
+      "title": "Will Fee Business Expansion Change U.S. Bancorp's (USB) Narrative",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fee-business-expansion-change-u-160833707.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-19T16:08:33+00:00",
+      "tickers": [
+        "USB"
       ]
     },
     {
@@ -155,20 +211,12 @@
       ]
     },
     {
-      "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments",
-      "url": "https://247wallst.com/investing/2026/12/19/nvidias-biggest-china-rival-plans-to-double-its-ai-chip-shipments/?.tsrc=rss",
-      "source": "247wallst.com",
-      "published": "2026-12-19T14:52:40+00:00",
+      "title": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
+      "url": "https://www.tikr.com/blog/tesla-earns-9x-waymos-profit-per-ride-says-wells-fargo-alphabet-has-a-robotaxi-problem?ref=yahoofinance&tlnk=yf-261219-925339r7&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-19T13:50:51+00:00",
       "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/19/can-bitcoin-get-back-above-58000-before-year-end-gemini-responds-to-fidelitys-jurrien-timmer/?.tsrc=rss",
-      "source": "247wallst.com",
-      "published": "2026-12-19T14:01:51+00:00",
-      "tickers": [
+        "WFC",
         "C"
       ]
     },
@@ -236,53 +284,6 @@
       "published": "2026-12-19T11:38:13+00:00",
       "tickers": [
         "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "BofA Survey Shows Investor Sentiment Remains Above Levels Typically Associated With Market Bottoms",
-      "url": "https://investorshub.advfn.com/market-news/article/42214/bofa-survey-shows-investor-sentiment-remains-above-levels-typically-associated-with-market-bottoms?.tsrc=rss",
-      "source": "advfn.com",
-      "published": "2026-12-19T11:31:00+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Best CD rates today, Saturday, December 19, 2026: Lock in up to 4.70% APY",
-      "url": "https://finance.yahoo.com/personal-finance/banking/article/best-cd-rates-today-saturday-december-19-2026-lock-in-up-to-470-apy-110000890.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-19T11:00:00+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Nvidia Could Cover Up to 25% of Losses on Anthropic’s $17 Billion Chip Loan. Its Financing Role Isn’t Over",
-      "url": "https://www.tikr.com/blog/nvidia-could-cover-up-to-25-of-losses-on-anthropics-17-billion-chip-loan-its-financing-role-isnt-over?ref=yahoofinance&tlnk=yf-261219-5rxqwgvw&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-19T10:50:46+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Coca-Cola Is Up 32% in a Year. Bank of America Sees Another 15%",
-      "url": "https://www.tikr.com/blog/coca-cola-is-up-32-in-a-year-bank-of-america-sees-another-15?ref=yahoofinance&tlnk=yf-261219-v86prxhq&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-19T10:40:21+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Citi crypto forecast 2027: Bitcoin, Ethereum and ETF inflow outlook",
-      "url": "https://invezz.com/news/2026/12/19/bitcoin-price-forecast-2027-citi-crypto-etf-quantum-risks/",
-      "source": "invezz.com",
-      "published": "2026-12-19T10:25:00+00:00",
-      "tickers": [
         "C"
       ]
     }
