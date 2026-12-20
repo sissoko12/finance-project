@@ -1,6 +1,27 @@
 {
-  "last_updated": "2026-12-20T01:22:55.881648+00:00",
+  "last_updated": "2026-12-20T06:58:32.316937+00:00",
   "headlines": [
+    {
+      "title": "Nvidia stock down 24% in 2026: Why Wells Fargo, BOA, others are turning cautious despite seeing 42% upside",
+      "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html",
+      "source": "livemint.com",
+      "published": "2026-12-20T02:33:15+00:00",
+      "tickers": [
+        "BAC",
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "NHL: St. Louis Blues at Washington Capitals",
+      "url": "https://www.stltoday.com/image_6b5847ea-77d5-55de-b5db-8c9593d922d8.html",
+      "source": "stltoday.com",
+      "published": "2026-12-20T00:10:20+00:00",
+      "tickers": [
+        "C",
+        "COF"
+      ]
+    },
     {
       "title": "Jamie Dimon Weighs a London Headquarters Bigger Than JPMorgan’s New York Tower",
       "url": "https://observer.com/2026/12/jamie-dimon-weighs-a-london-headquarters-bigger-than-jpmorgans-new-york-tower/",
@@ -264,26 +285,6 @@
       "published": "2026-12-19T12:20:26+00:00",
       "tickers": [
         "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "MarketBeat Week In Review - 12/14 - 12/18",
-      "url": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-14-12-18/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-      "source": "marketbeat.com",
-      "published": "2026-12-19T12:00:00+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Mortgages Are “Never Going Back to Three Percent,” Says BofA’s Savita Subramanian. That Could Unlock Home Depot",
-      "url": "https://www.tikr.com/blog/mortgages-are-never-going-back-to-three-percent-says-bofas-savita-subramanian-that-could-unlock-home-depot?ref=yahoofinance&tlnk=yf-261219-j3j7m7j3&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-19T11:38:13+00:00",
-      "tickers": [
-        "BAC",
         "C"
       ]
     }
