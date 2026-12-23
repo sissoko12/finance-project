@@ -1,164 +1,274 @@
 {
-  "last_updated": "2026-12-22T20:30:30.416359+00:00",
+  "last_updated": "2026-12-23T01:11:37.802764+00:00",
   "headlines": [
     {
-      "title": "Big Law Redefined Podcast | Financial Institutions Series Episode 3: Who Has the Power, When Can You Sue, and Which Rules Apply? Three Supreme Court Decisions That Matter to Financial Services Companies and Banks [Podcast]",
-      "url": "https://natlawreview.com/article/big-law-redefined-podcast-financial-institutions-series-episode-3-who-has-power",
-      "source": "natlawreview.com",
-      "published": "2026-12-22T19:41:00+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Bank of America avoids $9.1B capital increase after Fed decision",
-      "url": "https://www.bizjournals.com/charlotte/news/2026/12/22/bank-of-america-jpmorgan-capital-surcharges-fed.html?ana=brss_1543",
+      "title": "Bank of America avoids $9.1B capital increase after Fed vote",
+      "url": "https://www.bizjournals.com/charlotte/news/2026/12/22/bank-of-america-jpmorgan-capital-surcharges-fed.html#new_tab",
       "source": "bizjournals.com",
-      "published": "2026-12-22T19:09:57+00:00",
+      "published": "2026-12-22T23:16:04+00:00",
       "tickers": [
         "BAC",
         "C"
       ]
     },
     {
-      "title": "Nov 9, 2025; Minneapolis, Minnesota, USA; Baltimore Ravens wide receiver Rashod Bateman (7) salutes the crowd after his two-point conversion against the Minnesota Vikings in the fourth quarter at U.S. Bank Stadium. Mandatory Credit: Brad Rempel-Imagn Image",
-      "url": "https://www.stltoday.com/image_40123110-e369-5f19-afa2-3b92df878dfa.html",
-      "source": "stltoday.com",
-      "published": "2026-12-22T18:31:00+00:00",
+      "title": "Five major Charlotte developments poised to break ground in 2027",
+      "url": "https://www.axios.com/local/charlotte/2026/12/18/developments-construction-breaking-ground-2027?lctg=6077388cdf9419149468bfc8#new_tab",
+      "source": "axios.com",
+      "published": "2026-12-22T23:09:31+00:00",
       "tickers": [
-        "USB"
+        "BAC",
+        "WFC",
+        "C"
       ]
     },
     {
-      "title": "Wells Fargo Names Top Biotech Picks for 2027",
-      "url": "https://www.investing.com/news/stock-market-news/wells-fargo-names-top-biotech-picks-for-2027-5100786",
-      "source": "investing.com",
-      "published": "2026-12-22T18:28:52+00:00",
+      "title": "Bitmine Forms Post-Quantum Institutional Alliance to Secure Ethereum Against AI and Quantum Threats",
+      "url": "https://ffnews.com/news/bitmine-immersion-technologies-bmnr-announces-the-post-quantum-institutional-all-06cbd5b5",
+      "source": "ffnews.com",
+      "published": "2026-12-22T22:27:58+00:00",
+      "tickers": [
+        "BK"
+      ]
+    },
+    {
+      "title": "State Street: Why I'm Careful Despite 33% Earnings Growth | $STT",
+      "url": "https://seekingalpha.com/article/4979800-state-street-why-im-careful-despite-33-percent-earnings-growth",
+      "source": "seekingalpha.com",
+      "published": "2026-12-22T22:17:54+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "Truist Financial Reiterates $28.00 Price Target for Tandem Diabetes Care (NASDAQ:TNDM)",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-truist-financial-reiterates-2800-price-target-for-tandem-diabetes-care-nasdaq-tndm-2026-12-22/",
+      "source": "marketbeat.com",
+      "published": "2026-12-22T22:06:32+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "BAC CEO Expects Tougher Bank Scrutiny From 2027 Congress",
+      "url": "https://www.gurufocus.com/news/9268105/bac-ceo-expects-tougher-bank-scrutiny-from-2027-congress",
+      "source": "gurufocus.com",
+      "published": "2026-12-22T21:58:36+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "BofA CEO Says Bank Is Spending $200M More Than Two Quarters Ago To Defend Against AI-Related Cyber Threats",
+      "url": "https://stocktwits.com/news-articles/markets/equity/bof-a-ceo-says-bank-is-spending-200-m-more-than-two-quarters-ago-to-defend-against-ai-related-cyber-threats/cNdhslaRaIQ?.tsrc=rss",
+      "source": "stocktwits.com",
+      "published": "2026-12-22T21:26:46+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "WFC Stock Dips as Options Traders Turn Cautious",
+      "url": "https://www.gurufocus.com/news/9268081/wfc-stock-dips-as-options-traders-turn-cautious",
+      "source": "gurufocus.com",
+      "published": "2026-12-22T21:26:15+00:00",
       "tickers": [
         "WFC",
         "C"
       ]
     },
     {
-      "title": "Research Analysts’ Recent Ratings Changes for Heico (HEI)",
-      "url": "https://www.tickerreport.com/banking-finance/13700508/research-analysts-recent-ratings-changes-for-heico-hei.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-22T18:26:42+00:00",
+      "title": "Primoris Services Corporation to Participate in Upcoming Investor Conferences",
+      "url": "http://www.businesswire.com/news/home/20261222562262/en/Primoris-Services-Corporation-to-Participate-in-Upcoming-Investor-Conferences/?feedref=JjAwJuNHiystnCoBq_hl-VJQ4LChRQEJgEJh9kC8YlSqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5nt7Rl4sG9WNhgpwCiv0iU",
+      "source": "businesswire.com",
+      "published": "2026-12-22T21:15:00+00:00",
       "tickers": [
-        "MS"
+        "GS"
       ]
     },
     {
-      "title": "FactSet Research Systems (FDS) – Investment Analysts’ Weekly Ratings Changes",
-      "url": "https://www.tickerreport.com/banking-finance/13700507/factset-research-systems-fds-investment-analysts-weekly-ratings-changes.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-22T18:26:42+00:00",
+      "title": "Innovator ETFs® Announces Reorganization of Innovator S&P Investment Grade Preferred ETF Into Goldman Sachs Access U.S. Preferred Stock and Hybrid Securities ETF",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/innovator-etfs-announces-reorganization-innovator-211500503.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-22T21:15:00+00:00",
       "tickers": [
-        "MS"
+        "GS"
       ]
     },
     {
-      "title": "Capital One to buy Cars.com in nearly $1 billion deal",
-      "url": "https://richmond.com/news/local/business/employment/article_d2c7ced7-900b-4023-ac1a-6c490a93a163.html",
-      "source": "richmond.com",
-      "published": "2026-12-22T18:15:00+00:00",
+      "title": "Feds knew of suspicious Epstein money flows worth millions years before 2006 arrest",
+      "url": "https://thebrunswicknews.com/news/national_news/feds-knew-of-suspicious-epstein-money-flows-worth-millions-years-before-2006-arrest/article_3bebc7fb-eec1-5069-8b71-50ac3bc33aef.html",
+      "source": "thebrunswicknews.com",
+      "published": "2026-12-22T21:13:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Stock Movers: Nvidia, Bank of America, Gilead Sciences (Podcast)",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-22/stock-movers-nvidia-bank-of-america-gilead-sciences-podcast",
+      "source": "bloomberg.com",
+      "published": "2026-12-22T21:08:25+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Septerna to Present at 45th Annual J.P. Morgan Healthcare Conference",
+      "url": "https://www.newspressnow.com/sports/chiefs/septerna-to-present-at-45th-annual-j-p-morgan-healthcare-conference/article_1fdb7e56-2bb4-50db-8fba-0be9b7cf963e.html",
+      "source": "newspressnow.com",
+      "published": "2026-12-22T21:05:34+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Gilead Sciences to Present at Upcoming J.P. Morgan 2027 Healthcare Conference",
+      "url": "http://www.businesswire.com/news/home/20261222239695/en/Gilead-Sciences-to-Present-at-Upcoming-J.P.-Morgan-2027-Healthcare-Conference/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==",
+      "source": "businesswire.com",
+      "published": "2026-12-22T21:05:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Azenta to Present at J.P. Morgan 2027 Healthcare Conference",
+      "url": "https://finance.yahoo.com/healthcare/articles/azenta-present-j-p-morgan-210500911.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-22T21:05:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Capital One agrees to purchase Cars.com for $993M: Reports",
+      "url": "https://www.fox9.com/news/capital-one-agrees-purchase-cars-com-993m",
+      "source": "fox9.com",
+      "published": "2026-12-22T21:04:39+00:00",
       "tickers": [
         "C",
         "COF"
       ]
     },
     {
-      "title": "Car crashes into Wells Fargo bank in Holly Springs",
-      "url": "https://www.wral.com/news/local/car-wells-fargo-holly-springs-crash-december-2026/",
-      "source": "wral.com",
-      "published": "2026-12-22T18:06:18+00:00",
+      "title": "Meta Platforms Bonds: Why Morgan Stanley Sees a Buying Opportunity",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-bonds-why-morgan-210342169.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-22T21:03:42+00:00",
       "tickers": [
-        "WFC",
-        "C"
+        "MS"
       ]
     },
     {
-      "title": "BofA Trails Rivals With $82 New York Times Target",
-      "url": "https://www.gurufocus.com/news/9267322/bofa-trails-rivals-with-82-new-york-times-target",
+      "title": "STAAR Surgical Management to Meet with Investors in San Francisco During J.P. Morgan Healthcare Conference Week",
+      "url": "http://www.businesswire.com/news/home/20261222616466/en/STAAR-Surgical-Management-to-Meet-with-Investors-in-San-Francisco-During-J.P.-Morgan-Healthcare-Conference-Week/?feedref=JjAwJuNHiystnCoBq_hl-RLXHJgazfQJNuOVHefdHP-D8R-QU5o2AvY8bhI9uvWSD8DYIYv4TIC1g1u0AKcacnnViVjtb72bOP4-4nHK5ieT3WxPE8m_kWI77F87CseT",
+      "source": "businesswire.com",
+      "published": "2026-12-22T21:01:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "AMAT Stock Falls 6% as Citi Turns Defensive on Chips",
+      "url": "https://www.gurufocus.com/news/9268058/amat-stock-falls-6-as-citi-turns-defensive-on-chips",
       "source": "gurufocus.com",
-      "published": "2026-12-22T18:04:18+00:00",
+      "published": "2026-12-22T20:57:14+00:00",
       "tickers": [
-        "BAC",
         "C"
       ]
     },
     {
-      "title": "Regeneron Pharmaceuticals (NASDAQ:REGN) Stock Price Target Raised at Bank of America",
-      "url": "https://www.tickerreport.com/banking-finance/13700469/regeneron-pharmaceuticals-nasdaqregn-stock-price-target-raised-at-bank-of-america-2.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-22T17:54:42+00:00",
+      "title": "JPMorgan, Oxford Lend $750M For Greenpoint Megaproject: The N.Y. Deal Sheet",
+      "url": "https://www.bisnow.com/news/new-york/deal-sheet/lmxd-domain-cos-jpmorgan-oxford-properties-greenpoint-landing-loan",
+      "source": "bisnow.com",
+      "published": "2026-12-22T20:48:25+00:00",
       "tickers": [
-        "BAC",
-        "C"
+        "JPM"
       ]
     },
     {
-      "title": "U.S. Bank’s Mary Miklethun on Relationship Banking and AI Enablement",
-      "url": "https://finovate.com/u-s-banks-mary-miklethun-on-relationship-banking-and-ai-enablement/",
-      "source": "finovate.com",
-      "published": "2026-12-22T17:50:28+00:00",
-      "tickers": [
-        "USB"
-      ]
-    },
-    {
-      "title": "Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks",
-      "url": "https://www.financemagnates.com/cryptocurrency/coinbase-bitgo-and-kraken-join-bitmine-in-preparing-ethereum-against-quantum-computing-attacks/",
-      "source": "financemagnates.com",
-      "published": "2026-12-22T17:43:00+00:00",
-      "tickers": [
-        "BK"
-      ]
-    },
-    {
-      "title": "BofA: Pack-Ripping Flirts With ‘Heavy’ End of Betting Spectrum",
-      "url": "https://www.casino.org/news/bofa-pack-ripping-flirts-with-heavy-end-of-betting-spectrum/",
-      "source": "casino.org",
-      "published": "2026-12-22T17:37:41+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Goldman Traders See Pension Funds, CTAs Supporting S&P Rebound",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/goldman-traders-see-pension-funds-ctas-supporting-s-p-rebound",
-      "source": "bloomberg.com",
-      "published": "2026-12-22T17:23:53+00:00",
+      "title": "Goldman Sachs sends strong signal to the oil market ahead of 2027",
+      "url": "https://www.thestreet.com/investing/goldman-sachs-sends-strong-signal-to-the-oil-market-ahead-of-2027?.tsrc=rss",
+      "source": "thestreet.com",
+      "published": "2026-12-22T20:47:00+00:00",
       "tickers": [
         "GS"
       ]
     },
     {
-      "title": "BofA's Moynihan Expects Congress to Focus More on Banks",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-22/bofa-s-moynihan-expects-congress-to-focus-more-on-banks-video",
-      "source": "bloomberg.com",
-      "published": "2026-12-22T17:19:59+00:00",
+      "title": "America's New Chip Controls: A Potential Windfall for U.S. Semiconductor Companies or a Risk to the Strategic Stability Pact Between the U.S. and China?",
+      "url": "https://thepeopleseconomist.substack.com/p/americas-new-chip-controls-a-potential",
+      "source": "substack.com",
+      "published": "2026-12-22T20:43:47+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "BofA CEO Expects Increased Congressional Banking Oversight",
+      "url": "https://www.pymnts.com/legal/bank-regulation/2026/bofa-ceo-expects-increased-congressional-banking-oversight/",
+      "source": "pymnts.com",
+      "published": "2026-12-22T20:36:25+00:00",
       "tickers": [
         "BAC",
         "C"
       ]
     },
     {
-      "title": "BofA's Moynihan on Spending, AI, Fed Policy, Regulation",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-22/bofa-s-moynihan-on-spending-ai-fed-policy-regulation-video",
-      "source": "bloomberg.com",
-      "published": "2026-12-22T17:14:34+00:00",
+      "title": "Applied Materials retreats 6% amid Citi's semiconductor caution and chip-export vote",
+      "url": "https://seekingalpha.com/news/4685931-applied-materials-retreats-6-percent-amid-citis-semiconductor-caution-and-chip-export-vote",
+      "source": "seekingalpha.com",
+      "published": "2026-12-22T20:33:49+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Morgan Stanley Sees 98% Upside for SpaceX Stock in AI Push",
+      "url": "https://www.gurufocus.com/news/9267343/morgan-stanley-sees-98-upside-for-spacex-stock-in-ai-push",
+      "source": "gurufocus.com",
+      "published": "2026-12-22T20:19:58+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "BofA Raises Vistra Stock Target Twice in Two Days to $215",
+      "url": "https://www.gurufocus.com/news/9267377/bofa-raises-vistra-stock-target-twice-in-two-days-to-215",
+      "source": "gurufocus.com",
+      "published": "2026-12-22T20:19:56+00:00",
       "tickers": [
         "BAC",
         "C"
       ]
     },
     {
-      "title": "Bank Stocks To Research - December 22nd",
-      "url": "https://www.marketbeat.com/instant-alerts/list-bank-stocks-to-research-december-22nd-2026-12-22/",
-      "source": "marketbeat.com",
-      "published": "2026-12-22T17:12:05+00:00",
+      "title": "JPMorgan Unveils Top European Internet Stocks for 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-unveils-top-european-internet-201935588.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-22T20:19:35+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Citi Reveals What Could Drive AI Stocks Higher in 2027",
+      "url": "https://finance.yahoo.com/technology/ai/articles/citi-reveals-could-drive-ai-201909298.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-22T20:19:09+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Fed Gives JPMorgan, BofA Unexpected Capital Reprieve",
+      "url": "https://www.gurufocus.com/news/9267660/fed-gives-jpmorgan-bofa-unexpected-capital-reprieve",
+      "source": "gurufocus.com",
+      "published": "2026-12-22T20:18:59+00:00",
       "tickers": [
         "JPM",
         "BAC",
@@ -166,121 +276,12 @@
       ]
     },
     {
-      "title": "Morgan Stanley Sees a 2027 Twist for SpaceX and Tesla Stocks",
-      "url": "https://www.gurufocus.com/news/9267292/morgan-stanley-sees-a-2027-twist-for-spacex-and-tesla-stocks",
-      "source": "gurufocus.com",
-      "published": "2026-12-22T17:10:50+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Mets Owner Steve Cohen’s Plan to Turn Citi Field’s Surroundings Into a Year-Round Draw Faces City Review",
-      "url": "https://observer.com/2026/12/mets-owner-steve-cohens-plan-to-turn-citi-fields-surroundings-into-a-year-round-draw-faces-city-review/",
-      "source": "observer.com",
-      "published": "2026-12-22T17:08:18+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "VAC Maintained by Morgan Stanley, PT Raised to $86",
-      "url": "https://www.gurufocus.com/news/9267929/vac-maintained-by-morgan-stanley-pt-raised-to-86",
-      "source": "gurufocus.com",
-      "published": "2026-12-22T17:02:13+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "LEN Maintained by Morgan Stanley, PT Lowered to $45",
-      "url": "https://www.gurufocus.com/news/9267927/len-maintained-by-morgan-stanley-pt-lowered-to-45",
-      "source": "gurufocus.com",
-      "published": "2026-12-22T17:01:46+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "KMI Maintained by Morgan Stanley, PT Raised to $40",
-      "url": "https://www.gurufocus.com/news/9267925/kmi-maintained-by-morgan-stanley-pt-raised-to-40",
-      "source": "gurufocus.com",
-      "published": "2026-12-22T17:01:19+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "JPMorgan Just Revealed Its Top Stock Picks for 2027. Here Are My 3 Favorites",
-      "url": "https://www.fool.com/investing/2026/12/22/jpmorgan-just-revealed-its-top-stock-picks-for-2027-here-are-my-3-favorites/?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-22T17:00:02+00:00",
+      "title": "Top Analyst Reports for JPMorgan Chase, Palantir & Caterpillar",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-jpmorgan-chase-201700903.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-22T20:17:00+00:00",
       "tickers": [
         "JPM"
-      ]
-    },
-    {
-      "title": "Bloomberg Talks: Brian Moynihan (Podcast)",
-      "url": "https://www.bloomberg.com/news/audio/2026-12-22/bloomberg-talks-brian-moynihan-podcast",
-      "source": "bloomberg.com",
-      "published": "2026-12-22T16:59:10+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Onto Innovation (ONTO) Falls 7% as Citi Turns Cautious",
-      "url": "https://www.gurufocus.com/news/9267901/onto-innovation-onto-falls-7-as-citi-turns-cautious",
-      "source": "gurufocus.com",
-      "published": "2026-12-22T16:57:56+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Lennar (NYSE:LEN) Stock Price Target Cut by Morgan Stanley",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-lennar-nyse-len-stock-price-target-cut-by-morgan-stanley-2026-12-22/",
-      "source": "marketbeat.com",
-      "published": "2026-12-22T16:48:33+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Morgan Stanley Issues Positive Forecast for Marriott Vacations Worldwide (NYSE:VAC) Stock Price",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-morgan-stanley-issues-positive-forecast-for-marriott-vacations-worldwide-nyse-vac-stock-price-2026-12-22/",
-      "source": "marketbeat.com",
-      "published": "2026-12-22T16:48:33+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "SPDR Citi International Government Inflation-Protected Bond ETF declares monthly distribution of $0.2543",
-      "url": "https://seekingalpha.com/news/4685865-spdr-citi-international-government-inflation-protected-bond-etf-declares-monthly-distribution-of-02543",
-      "source": "seekingalpha.com",
-      "published": "2026-12-22T16:36:03+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Marriott International's (MAR) \"Underweight\" Rating Reaffirmed at Morgan Stanley",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-marriott-internationals-mar-underweight-rating-reaffirmed-at-morgan-stanley-2026-12-22/",
-      "source": "marketbeat.com",
-      "published": "2026-12-22T16:06:34+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Citigroup Reaffirms Sell Rating for Sirius XM (NASDAQ:SIRI)",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-citigroup-reaffirms-sell-rating-for-sirius-xm-nasdaq-siri-2026-12-22/",
-      "source": "marketbeat.com",
-      "published": "2026-12-22T16:06:33+00:00",
-      "tickers": [
-        "C"
       ]
     }
   ]
