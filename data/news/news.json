@@ -1,6 +1,117 @@
 {
-  "last_updated": "2026-12-23T01:11:37.802764+00:00",
+  "last_updated": "2026-12-23T07:44:50.284331+00:00",
   "headlines": [
+    {
+      "title": "Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect",
+      "url": "https://www.livemint.com/money/personal-finance/gold-price-forecast-2027-can-bullion-rebound-to-5-000-what-ubs-morgan-stanley-goldman-world-bank-and-others-expect-11798003997715.html",
+      "source": "livemint.com",
+      "published": "2026-12-23T06:39:12+00:00",
+      "tickers": [
+        "GS",
+        "MS"
+      ]
+    },
+    {
+      "title": "flipper44 $JPM week is the biotech industry's premier dealmaking",
+      "url": "https://investorshub.advfn.com/boards/read_msg.aspx?message_id=178229033",
+      "source": "advfn.com",
+      "published": "2026-12-23T06:19:42+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Was George Peabody a real life Ebenezer Scrooge? | The Story of Money",
+      "url": "https://www.ft.com/video/98455107-5fa1-47cb-8ebe-55ae1ca46239",
+      "source": "ft.com",
+      "published": "2026-12-23T06:00:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Gold vs silver vs copper: What are UBS, JPMorgan and Goldman Sachs forecasting for precious and base metals in 2027?",
+      "url": "https://www.livemint.com/market/commodities/gold-vs-silver-vs-copper-what-are-ubs-jpmorgan-and-goldman-sachs-forecasting-for-precious-and-base-metals-in-2027-11798003162873.html",
+      "source": "livemint.com",
+      "published": "2026-12-23T05:53:15+00:00",
+      "tickers": [
+        "JPM",
+        "GS"
+      ]
+    },
+    {
+      "title": "JP Morgan AI Tracker report [pdf]",
+      "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+      "source": "jpmorgan.com",
+      "published": "2026-12-23T05:03:17+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Citi (C) Commits $400M to $1B India Solar and Storage Loan",
+      "url": "https://www.gurufocus.com/news/9268593/citi-c-commits-400m-to-1b-india-solar-and-storage-loan",
+      "source": "gurufocus.com",
+      "published": "2026-12-23T04:50:41+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "TSLA: JPMorgan Lifts Tesla Target to $385, Raises Forecasts",
+      "url": "https://www.gurufocus.com/news/9268590/tsla-jpmorgan-lifts-tesla-target-to-385-raises-forecasts",
+      "source": "gurufocus.com",
+      "published": "2026-12-23T04:12:44+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Saba Capital buys $1.7M in BNY Mellon strategic municipals",
+      "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-17m-in-bny-mellon-strategic-municipals-93CH-5101792",
+      "source": "investing.com",
+      "published": "2026-12-23T01:45:43+00:00",
+      "tickers": [
+        "BK"
+      ]
+    },
+    {
+      "title": "Man accused of doing more than $30K in damage inside closed Santa Fe bank",
+      "url": "https://www.santafenewmexican.com/news/local_news/man-accused-of-doing-more-than-30k-in-damage-inside-closed-santa-fe-bank/article_c6732756-05a2-459c-9329-ccfdc1e53679.html",
+      "source": "santafenewmexican.com",
+      "published": "2026-12-23T01:35:00+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "‘We Wouldn’t Wait for a Meaningful Pullback,’ Morgan Stanley’s Mike Wilson Just Told Investors. Here’s What Waiting Did to a 63-Year-Old’s $300,000 the Last 22 Times Stocks Jumped This Fast",
+      "url": "https://247wallst.com/investing/2026/12/22/we-wouldnt-wait-for-a-meaningful-pullback-morgan-stanleys-mike-wilson-just-told-investors-heres-what-waiting-did-to-a-63-year-olds-300000-the-last-22-times-stocks-jumped-this-fast/",
+      "source": "247wallst.com",
+      "published": "2026-12-23T01:17:00+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "News briefs - Feds knew of suspicious Epstein money flows worth millions years ...",
+      "url": "https://thebrunswicknews.com/news/national_news/news-briefs/article_d64abeeb-ee08-5980-bb10-782ccb10eda5.html",
+      "source": "thebrunswicknews.com",
+      "published": "2026-12-23T00:45:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Citigroup commits $400 million to NaBFID loan for solar and battery projects across India",
+      "url": "https://economictimes.indiatimes.com/industry/banking/finance/citigroup-commits-400-million-to-nabfid-loan-for-solar-and-battery-projects-across-india/articleshow/136971778.cms",
+      "source": "indiatimes.com",
+      "published": "2026-12-23T00:38:47+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
     {
       "title": "Bank of America avoids $9.1B capital increase after Fed vote",
       "url": "https://www.bizjournals.com/charlotte/news/2026/12/22/bank-of-america-jpmorgan-capital-surcharges-fed.html#new_tab",
@@ -20,6 +131,15 @@
         "BAC",
         "WFC",
         "C"
+      ]
+    },
+    {
+      "title": "Banks Urge 2nd Circ. To Reject Cardholders' Swipe Fee Q",
+      "url": "https://www.law360.com/classaction/articles/2570074?utm_source=rss&utm_medium=rss&utm_campaign=section",
+      "source": "law360.com",
+      "published": "2026-12-22T22:32:08+00:00",
+      "tickers": [
+        "JPM"
       ]
     },
     {
@@ -161,127 +281,6 @@
       "published": "2026-12-22T21:03:42+00:00",
       "tickers": [
         "MS"
-      ]
-    },
-    {
-      "title": "STAAR Surgical Management to Meet with Investors in San Francisco During J.P. Morgan Healthcare Conference Week",
-      "url": "http://www.businesswire.com/news/home/20261222616466/en/STAAR-Surgical-Management-to-Meet-with-Investors-in-San-Francisco-During-J.P.-Morgan-Healthcare-Conference-Week/?feedref=JjAwJuNHiystnCoBq_hl-RLXHJgazfQJNuOVHefdHP-D8R-QU5o2AvY8bhI9uvWSD8DYIYv4TIC1g1u0AKcacnnViVjtb72bOP4-4nHK5ieT3WxPE8m_kWI77F87CseT",
-      "source": "businesswire.com",
-      "published": "2026-12-22T21:01:00+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "AMAT Stock Falls 6% as Citi Turns Defensive on Chips",
-      "url": "https://www.gurufocus.com/news/9268058/amat-stock-falls-6-as-citi-turns-defensive-on-chips",
-      "source": "gurufocus.com",
-      "published": "2026-12-22T20:57:14+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "JPMorgan, Oxford Lend $750M For Greenpoint Megaproject: The N.Y. Deal Sheet",
-      "url": "https://www.bisnow.com/news/new-york/deal-sheet/lmxd-domain-cos-jpmorgan-oxford-properties-greenpoint-landing-loan",
-      "source": "bisnow.com",
-      "published": "2026-12-22T20:48:25+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Goldman Sachs sends strong signal to the oil market ahead of 2027",
-      "url": "https://www.thestreet.com/investing/goldman-sachs-sends-strong-signal-to-the-oil-market-ahead-of-2027?.tsrc=rss",
-      "source": "thestreet.com",
-      "published": "2026-12-22T20:47:00+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "America's New Chip Controls: A Potential Windfall for U.S. Semiconductor Companies or a Risk to the Strategic Stability Pact Between the U.S. and China?",
-      "url": "https://thepeopleseconomist.substack.com/p/americas-new-chip-controls-a-potential",
-      "source": "substack.com",
-      "published": "2026-12-22T20:43:47+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "BofA CEO Expects Increased Congressional Banking Oversight",
-      "url": "https://www.pymnts.com/legal/bank-regulation/2026/bofa-ceo-expects-increased-congressional-banking-oversight/",
-      "source": "pymnts.com",
-      "published": "2026-12-22T20:36:25+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Applied Materials retreats 6% amid Citi's semiconductor caution and chip-export vote",
-      "url": "https://seekingalpha.com/news/4685931-applied-materials-retreats-6-percent-amid-citis-semiconductor-caution-and-chip-export-vote",
-      "source": "seekingalpha.com",
-      "published": "2026-12-22T20:33:49+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Morgan Stanley Sees 98% Upside for SpaceX Stock in AI Push",
-      "url": "https://www.gurufocus.com/news/9267343/morgan-stanley-sees-98-upside-for-spacex-stock-in-ai-push",
-      "source": "gurufocus.com",
-      "published": "2026-12-22T20:19:58+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "BofA Raises Vistra Stock Target Twice in Two Days to $215",
-      "url": "https://www.gurufocus.com/news/9267377/bofa-raises-vistra-stock-target-twice-in-two-days-to-215",
-      "source": "gurufocus.com",
-      "published": "2026-12-22T20:19:56+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "JPMorgan Unveils Top European Internet Stocks for 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-unveils-top-european-internet-201935588.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-22T20:19:35+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Citi Reveals What Could Drive AI Stocks Higher in 2027",
-      "url": "https://finance.yahoo.com/technology/ai/articles/citi-reveals-could-drive-ai-201909298.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-22T20:19:09+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Fed Gives JPMorgan, BofA Unexpected Capital Reprieve",
-      "url": "https://www.gurufocus.com/news/9267660/fed-gives-jpmorgan-bofa-unexpected-capital-reprieve",
-      "source": "gurufocus.com",
-      "published": "2026-12-22T20:18:59+00:00",
-      "tickers": [
-        "JPM",
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Top Analyst Reports for JPMorgan Chase, Palantir & Caterpillar",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-jpmorgan-chase-201700903.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-22T20:17:00+00:00",
-      "tickers": [
-        "JPM"
       ]
     }
   ]
