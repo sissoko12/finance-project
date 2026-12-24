@@ -1,6 +1,116 @@
 {
-  "last_updated": "2026-12-24T01:45:04.763336+00:00",
+  "last_updated": "2026-12-24T08:37:02.838732+00:00",
   "headlines": [
+    {
+      "title": "Bank Of America: An Attractive Entry Yield For Preferred Investor | $BAC",
+      "url": "https://seekingalpha.com/article/4980110-bank-of-america-an-attractive-entry-yield-for-preferred-investor",
+      "source": "seekingalpha.com",
+      "published": "2026-12-24T07:56:36+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Goldman Sachs to Buy Korea’s Top Navigation App for $449 Million",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/goldman-sachs-to-buy-korea-s-top-navigation-app-for-449-million",
+      "source": "bloomberg.com",
+      "published": "2026-12-24T07:28:18+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "JPMorgan Chase & Co. (NYSE:JPM) Stock Sold by Rep. Kevin Hern",
+      "url": "https://www.marketbeat.com/instant-alerts/congress-jpmorgan-chase-co-nyse-jpm-stock-sold-by-rep-kevin-hern-2026-12-24/",
+      "source": "marketbeat.com",
+      "published": "2026-12-24T07:01:21+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Kraken Owner and Citi Will Let US Users Get Paid Into the Krak App",
+      "url": "https://www.financemagnates.com/cryptocurrency/exchange/kraken-owner-and-citi-will-let-us-users-get-paid-into-the-krak-app/",
+      "source": "financemagnates.com",
+      "published": "2026-12-24T06:36:00+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "JPM’s 2027 Balancing Act: Long Equities, Long US Dollar and Praying Nothing Breaks",
+      "url": "https://www.investing.com/analysis/jpmorgans-2027-balancing-act-long-equities-long-the-dollar-and-praying-nothing-breaks-200694189",
+      "source": "investing.com",
+      "published": "2026-12-24T05:44:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
+      "url": "https://www.investing.com/analysis/goldman-middle-east-oil-exports-hold-up-despite-hormuz-slowdown-200694184",
+      "source": "investing.com",
+      "published": "2026-12-24T05:02:00+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "BNY Mellon Core Bond ETF (NYSEARCA:BKAG) Share Price Breaks Below 50 Day Moving Average – Here’s Why",
+      "url": "https://www.tickerreport.com/banking-finance/13701493/bny-mellon-core-bond-etf-nysearcabkag-share-price-breaks-below-50-day-moving-average-heres-why.html",
+      "source": "tickerreport.com",
+      "published": "2026-12-24T03:00:42+00:00",
+      "tickers": [
+        "BK"
+      ]
+    },
+    {
+      "title": "Goldman Sachs: The Current Price Needs A 21.4% ROTE Every Year | $GS",
+      "url": "https://seekingalpha.com/article/4980071-goldman-sachs-the-current-price-needs-a-21-4-percent-rote-every-year",
+      "source": "seekingalpha.com",
+      "published": "2026-12-24T02:47:36+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Man found dead Tuesday is fourth St. Clair County pedestrian fatality this week",
+      "url": "https://www.stltoday.com/news/local/crime-courts/article_c26902dc-f54e-4328-955b-92945e4c9865.html",
+      "source": "stltoday.com",
+      "published": "2026-12-24T01:40:00+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "AI infrastructure deals set to accelerate in 2027 despite higher funding costs: Morgan Stanley",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-infrastructure-deals-set-to-accelerate-in-2027-despite-higher-funding-costs-morgan-stanley/articleshow/137006624.cms",
+      "source": "indiatimes.com",
+      "published": "2026-12-24T01:38:47+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Bank of America (BAC) Up 0.8%: GF Value $55.69 vs $46.89",
+      "url": "https://www.gurufocus.com/news/9269929/bank-of-america-bac-up-08-gf-value-5569-vs-4689",
+      "source": "gurufocus.com",
+      "published": "2026-12-24T01:23:39+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Too Late to Buy JPMorgan Chase (JPM) After 0.5% Rally?",
+      "url": "https://www.gurufocus.com/news/9269909/too-late-to-buy-jpmorgan-chase-jpm-after-05-rally",
+      "source": "gurufocus.com",
+      "published": "2026-12-24T01:04:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
     {
       "title": "Jim Cramer Says He May Have to Buy Capital One After Its Discover Deal Adds 24 Million Cardholders",
       "url": "https://247wallst.com/investing/2026/12/23/jim-cramer-says-he-may-have-to-buy-capital-one-after-its-discover-deal-adds-24-million-cardholders/",
@@ -9,6 +119,16 @@
       "tickers": [
         "C",
         "COF"
+      ]
+    },
+    {
+      "title": "The multicomponent formulation Bone Plus Extract-I attenuates bone loss by promoting osteoblastogenesis and suppressing osteoclastogenesis in ovariectomized mice",
+      "url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2012247",
+      "source": "frontiersin.org",
+      "published": "2026-12-24T00:00:00+00:00",
+      "tickers": [
+        "BAC",
+        "C"
       ]
     },
     {
@@ -121,6 +241,16 @@
       ]
     },
     {
+      "title": "What Capital One’s $993 Million Cars.com Deal Means for Car Buyers",
+      "url": "https://www.youtube.com/watch?v=2tje9tPJmPs",
+      "source": "youtube.com",
+      "published": "2026-12-23T20:17:04+00:00",
+      "tickers": [
+        "C",
+        "COF"
+      ]
+    },
+    {
       "title": "Why Bank of America Calls Quantinuum (QNT) “Current Performance Leader”",
       "url": "https://www.insidermonkey.com/news/why-bank-of-america-calls-quantinuum-qnt-current-performance-leader-1880595/",
       "source": "insidermonkey.com",
@@ -147,134 +277,6 @@
       "published": "2026-12-23T20:15:43+00:00",
       "tickers": [
         "MS"
-      ]
-    },
-    {
-      "title": "Citi Sees a Surprising Shift Coming for the S&P 500",
-      "url": "https://www.gurufocus.com/news/9268844/citi-sees-a-surprising-shift-coming-for-the-sp-500",
-      "source": "gurufocus.com",
-      "published": "2026-12-23T20:10:58+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
-      "url": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
-      "source": "marketwatch.com",
-      "published": "2026-12-23T19:51:00+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Wilentz Attorneys Samantha Stillo and Edward A. Malanda Admitted to Practice Before the U.S. Supreme Court",
-      "url": "https://www.prnewswire.com/news-releases/wilentz-attorneys-samantha-stillo-and-edward-a-malanda-admitted-to-practice-before-the-us-supreme-court-302974532.html",
-      "source": "prnewswire.com",
-      "published": "2026-12-23T19:27:00+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Feed Me: London Edition - 18 Londoners on mince pie, Jamie Dimon’s new Canary Wharf tower, ...",
-      "url": "https://www.readfeedme.com/p/feed-me-london-edition-4fe",
-      "source": "readfeedme.com",
-      "published": "2026-12-23T19:11:02+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "GS: Goldman Sachs to Acquire KraneShares Thematic ETF Series",
-      "url": "https://www.gurufocus.com/news/9269481/gs-goldman-sachs-to-acquire-kraneshares-thematic-etf-series",
-      "source": "gurufocus.com",
-      "published": "2026-12-23T19:10:32+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Payward and Citi Collaborate to Simplify Money Movement for U.S. Krak Customers",
-      "url": "http://www.businesswire.com/news/home/20261223489504/en/Payward-and-Citi-Collaborate-to-Simplify-Money-Movement-for-U.S.-Krak-Customers/?feedref=JjAwJuNHiystnCoBq_hl-SP7CEH_PxTjduXJ0SDrbU6qcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu67Ap_pA_yJ1XPgPy1DuJnY",
-      "source": "businesswire.com",
-      "published": "2026-12-23T19:00:00+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Forget AI Stocks. Goldman Sachs Picks 2 Standout Stocks for 2027.",
-      "url": "https://www.barchart.com/story/news/9417225/forget-ai-stocks-goldman-sachs-picks-2-standout-stocks-for-2027",
-      "source": "barchart.com",
-      "published": "2026-12-23T18:57:59+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Biz Judge Lets Derivative Claims Against BNY Mellon Proceed",
-      "url": "https://www.law360.com/banking/articles/2571063?utm_source=rss&utm_medium=rss&utm_campaign=section",
-      "source": "law360.com",
-      "published": "2026-12-23T18:54:21+00:00",
-      "tickers": [
-        "BK"
-      ]
-    },
-    {
-      "title": "Former Wachovia CEO Ken Thompson to leave LendingTree board",
-      "url": "https://www.bizjournals.com/charlotte/news/2026/12/23/ken-thompson-retire-lendingtree-board-wachovia-ceo.html?ana=brss_1543",
-      "source": "bizjournals.com",
-      "published": "2026-12-23T18:39:31+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Citi, HSBC and JPMorgan Back $1 Billion India Energy Deal",
-      "url": "https://www.gurufocus.com/news/9269238/citi-hsbc-and-jpmorgan-back-1-billion-india-energy-deal",
-      "source": "gurufocus.com",
-      "published": "2026-12-23T18:33:42+00:00",
-      "tickers": [
-        "JPM",
-        "C"
-      ]
-    },
-    {
-      "title": "Get ready for AI-fueled inflation to make computers and electronics even more expensive in 2027",
-      "url": "https://www.businessinsider.com/goldman-sachs-ai-inflation-computers-smartphones-prices-2026-12",
-      "source": "businessinsider.com",
-      "published": "2026-12-23T18:32:53+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Morgan Stanley flags a hurdle in Bitcoin’s race to upgrade its security",
-      "url": "https://crypto.news/morgan-stanley-bitcoin-quantum-upgrade/",
-      "source": "crypto.news",
-      "published": "2026-12-23T18:25:09+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "State Street Investment Management Expands Active ETF Lineup with Two Buffer ETFs and Two Premium Yield ETFs",
-      "url": "http://www.businesswire.com/news/home/20261223422742/en/State-Street-Investment-Management-Expands-Active-ETF-Lineup-with-Two-Buffer-ETFs-and-Two-Premium-Yield-ETFs/?feedref=JjAwJuNHiystnCoBq_hl-XEemlDQ6NgDkiei3bSxnzGlJCVVeQL8sr5Wvng8AXxRSfe41V1BKA-b6v2ZVrSSNs-dUYKiDvY7XniNSqv88QcY1Ge_vf9QIMZ4alzIf_0HE01s4RTGeX_C4TDnN9C9Cg==",
-      "source": "businesswire.com",
-      "published": "2026-12-23T18:00:00+00:00",
-      "tickers": [
-        "STT"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Provides $27M Construction Loan for Brooklyn Affordable Housing Project",
-      "url": "https://commercialobserver.com/2026/12/goldman-sachs-construction-financing-affordable-housing-bushwick/",
-      "source": "commercialobserver.com",
-      "published": "2026-12-23T17:38:59+00:00",
-      "tickers": [
-        "GS"
       ]
     }
   ]
