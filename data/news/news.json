@@ -1,288 +1,283 @@
 {
-  "last_updated": "2026-12-25T08:50:24.639978+00:00",
+  "last_updated": "2026-12-25T16:24:30.075034+00:00",
   "headlines": [
     {
-      "title": "State Street (STT) Secures $429 Billion in New Asset Servicing Mandates",
-      "url": "https://www.insidermonkey.com/news/state-street-stt-secures-429-billion-in-new-asset-servicing-mandates-1881631/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-25T02:21:27+00:00",
-      "tickers": [
-        "STT"
-      ]
-    },
-    {
-      "title": "Why BNY (BNY)’s Fee-Based Business Faces a Different Kind of Bear Market Risk",
-      "url": "https://www.insidermonkey.com/news/why-bny-bnys-fee-based-business-faces-a-different-kind-of-bear-market-risk-1881627/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-25T02:20:55+00:00",
-      "tickers": [
-        "BK"
-      ]
-    },
-    {
-      "title": "PNC Financial (PNC) Grows Revenue as Commercial Loan Risks Rise",
-      "url": "https://www.insidermonkey.com/news/pnc-financial-pnc-grows-revenue-as-commercial-loan-risks-rise-1881629/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-25T02:20:32+00:00",
-      "tickers": [
-        "C",
-        "PNC"
-      ]
-    },
-    {
-      "title": "Wells Fargo (WFC) Expands Its Loan Book. What Happens if Credit Losses Rise?",
-      "url": "https://www.insidermonkey.com/news/wells-fargo-wfc-expands-its-loan-book-what-happens-if-credit-losses-rise-1881625/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-25T02:18:51+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Goldman Sachs (GS) Faces a Dealmaking Slowdown as Hedge Fund Ownership Rises",
-      "url": "https://www.insidermonkey.com/news/goldman-sachs-gs-faces-a-dealmaking-slowdown-as-hedge-fund-ownership-rises-1881622/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-25T02:17:37+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "‘A Lot of Cards Are Canceled,’ Jamie Dimon Says of a 10% Credit Card Rate Cap. Here’s the Math for a 68-Year-Old Who Pays in Full and Her Son Who Carries a Balance",
-      "url": "https://247wallst.com/investing/2026/12/24/a-lot-of-cards-are-canceled-jamie-dimon-says-of-a-10-credit-card-rate-cap-heres-the-math-for-a-68-year-old-who-pays-in-full-and-her-son-who-carries-a-balance/",
-      "source": "247wallst.com",
-      "published": "2026-12-25T01:17:00+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Bank of New York Mellon (BNY) Jumps 0.5%, GF Score 84/100",
-      "url": "https://www.gurufocus.com/news/9271148/bank-of-new-york-mellon-bny-jumps-05-gf-score-84100",
-      "source": "gurufocus.com",
-      "published": "2026-12-25T01:11:02+00:00",
-      "tickers": [
-        "BK"
-      ]
-    },
-    {
-      "title": "5 most-read tech stories of 2026",
-      "url": "https://www.americanbanker.com/news/5-most-read-tech-stories-of-2026",
-      "source": "americanbanker.com",
-      "published": "2026-12-25T01:00:00+00:00",
-      "tickers": [
-        "BAC",
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Capital One Financial (COF) Jumps 0.6%, GF Score 87/100",
-      "url": "https://www.gurufocus.com/news/9271128/capital-one-financial-cof-jumps-06-gf-score-87100",
-      "source": "gurufocus.com",
-      "published": "2026-12-25T00:52:19+00:00",
+      "title": "Capital One CEO Richard Fairbank Offers $993 Million to Reach Car Buyers Before They Choose a Lender",
+      "url": "https://observer.com/2026/12/capital-one-ceo-richard-fairbank-offers-993-million-to-reach-car-buyers-before-they-choose-a-lender/",
+      "source": "observer.com",
+      "published": "2026-12-25T15:45:38+00:00",
       "tickers": [
         "C",
         "COF"
       ]
     },
     {
-      "title": "GS: Goldman Sachs to Acquire 81.5% Stake in Tmap Mobility",
-      "url": "https://www.gurufocus.com/news/9271105/gs-goldman-sachs-to-acquire-815-stake-in-tmap-mobility",
-      "source": "gurufocus.com",
-      "published": "2026-12-25T00:31:05+00:00",
+      "title": "Dimon Says 10% Credit Card Cap Would Cancel Cards and Push Borrowers to Payday Lenders",
+      "url": "https://www.ibtimes.co.uk/jpmorgan-dimon-credit-card-interest-cap-1840911",
+      "source": "ibtimes.co.uk",
+      "published": "2026-12-25T13:20:40+00:00",
       "tickers": [
-        "GS"
+        "JPM"
       ]
     },
     {
-      "title": "Citigroup (C) Jumps 0.7%, GF Score 83/100",
-      "url": "https://www.gurufocus.com/news/9271044/citigroup-c-jumps-07-gf-score-83100",
-      "source": "gurufocus.com",
-      "published": "2026-12-24T23:42:48+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Wells Fargo (WFC) Jumps 0.5%, GF Score 83/100",
-      "url": "https://www.gurufocus.com/news/9271022/wells-fargo-wfc-jumps-05-gf-score-83100",
-      "source": "gurufocus.com",
-      "published": "2026-12-24T23:22:15+00:00",
+      "title": "Wells Fargo & Company (WFC) is Attracting Investor Attention: Here is What You Should Know",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-company-wfc-attracting-130005223.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-25T13:00:05+00:00",
       "tickers": [
         "WFC",
         "C"
       ]
     },
     {
-      "title": "Morgan Stanley (MS) Jumps 0.6%, GF Score 82/100",
-      "url": "https://www.gurufocus.com/news/9271018/morgan-stanley-ms-jumps-06-gf-score-82100",
-      "source": "gurufocus.com",
-      "published": "2026-12-24T23:18:16+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Bank of America (NYSE:BAC) Shares Up 1.2% - Here's Why",
-      "url": "https://www.marketbeat.com/instant-alerts/price-bank-of-america-nyse-bac-shares-up-12-heres-why-2026-12-24/",
-      "source": "marketbeat.com",
-      "published": "2026-12-24T22:20:37+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
-      "url": "https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042",
-      "source": "investing.com",
-      "published": "2026-12-24T22:15:37+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "What AlphaSense CEO Jack Kokko Can Do With $500 Million Before an IPO",
-      "url": "https://observer.com/2026/12/alphasense-jack-kokko-500-million-credit-ipo/",
-      "source": "observer.com",
-      "published": "2026-12-24T18:27:32+00:00",
+      "title": "Jamie Dimon Says He’s Not a Humble Person. But His Christmas Tradition Offers a Lesson in Humility",
+      "url": "https://www.inc.com/victoria-salves/jamie-dimon-not-humble-person-christmas-tradition-lesson-in-humility/91447150",
+      "source": "inc.com",
+      "published": "2026-12-25T13:00:00+00:00",
       "tickers": [
         "JPM"
       ]
     },
     {
-      "title": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success?",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/24/does-owning-xrp-give-investors-any-exposure-to-ripples-business-success/",
-      "source": "247wallst.com",
-      "published": "2026-12-24T18:11:13+00:00",
+      "title": "TSLA: Morgan Stanley Sees Robotaxi Fleet at 2.4M by 2035",
+      "url": "https://www.gurufocus.com/news/9271244/tsla-morgan-stanley-sees-robotaxi-fleet-at-24m-by-2035",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T12:50:35+00:00",
       "tickers": [
-        "BK"
+        "MS"
       ]
     },
     {
-      "title": "PNC sues Canadian fintech over 'boring' branding",
-      "url": "https://www.bizjournals.com/pittsburgh/news/2026/12/24/pnc-trademark-lawsuit.html?ana=brss_1543",
-      "source": "bizjournals.com",
-      "published": "2026-12-24T18:03:08+00:00",
+      "title": "6% of Households Pay for AI, PNC Says. That’s “Doubling Every 11 Months.” Alphabet and Microsoft Have Room to Sell",
+      "url": "https://www.tikr.com/blog/6-of-households-pay-for-ai-pnc-says-thats-doubling-every-11-months-alphabet-and-microsoft-have-room-to-sell?ref=yahoofinance&tlnk=yf-261225-3xpmfwhw&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-25T12:36:23+00:00",
       "tickers": [
         "C",
         "PNC"
       ]
     },
     {
-      "title": "Citi Offloads Last of Would-Be Queens Campus for $24M",
-      "url": "https://commercialobserver.com/2026/12/citi-sells-two-court-square-offices-maddd-equities/",
-      "source": "commercialobserver.com",
-      "published": "2026-12-24T17:48:23+00:00",
+      "title": "The burning question at the Duke's Mayo Bowl: Will Bill Belichick take a mayonnaise bath?",
+      "url": "https://www.idahopress.com/sports/national/the-burning-question-at-the-dukes-mayo-bowl-will-bill-belichick-take-a-mayonnaise-bath/article_cc08c375-ef0e-5a24-84f7-b6fa8bfdd6b4.html",
+      "source": "idahopress.com",
+      "published": "2026-12-25T12:16:44+00:00",
       "tickers": [
+        "BAC",
         "C"
       ]
     },
     {
-      "title": "JPMorgan Says Broadcom Is a Top Semiconductor Pick for 2027. What This Means for AVGO Stock",
-      "url": "https://www.barchart.com/story/news/9430647/jpmorgan-says-broadcom-is-a-top-semiconductor-pick-for-2027-what-this-means-for-avgo-stock",
-      "source": "barchart.com",
-      "published": "2026-12-24T17:42:48+00:00",
+      "title": "JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-chase-jpm-opens-kinexys-110632372.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-25T11:06:32+00:00",
       "tickers": [
         "JPM"
       ]
     },
     {
-      "title": "Financial Stocks To Add to Your Watchlist - December 24th",
-      "url": "https://www.marketbeat.com/instant-alerts/list-financial-stocks-to-add-to-your-watchlist-december-24th-2026-12-24/",
-      "source": "marketbeat.com",
-      "published": "2026-12-24T17:11:55+00:00",
-      "tickers": [
-        "JPM",
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Better Dividend Stock for Retirees: Bank of America vs. Cohen & Steers",
-      "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-bank-of-america-vs-cohen-steers?ref=yahoofinancedividend&tlnk=yf-261224-63gg5hw9&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-24T17:06:58+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Sector Update: Tech Stocks Mixed Thursday Afternoon",
-      "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-mixed-thursday-165842504.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-24T16:58:42+00:00",
+      "title": "XLY Buys $29.8M More Amazon (AMZN) on Dec. 23",
+      "url": "https://www.gurufocus.com/news/9271240/xly-buys-298m-more-amazon-amzn-on-dec-23",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T11:04:39+00:00",
       "tickers": [
         "STT"
       ]
     },
     {
-      "title": "Agility Robotics resumes rally on factory deployment hopes, Morgan Stanley nod",
-      "url": "https://seekingalpha.com/news/4686653-agility-robotics-resumes-rally-on-factory-deployment-hopes-morgan-stanley-nod",
-      "source": "seekingalpha.com",
-      "published": "2026-12-24T16:11:37+00:00",
+      "title": "DIA Sells $14.5M of Goldman Sachs (GS) on Dec. 23",
+      "url": "https://www.gurufocus.com/news/9271236/dia-sells-145m-of-goldman-sachs-gs-on-dec-23",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T11:04:25+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "IWD Buys $13.2M More Amazon (AMZN) on Wednesday",
+      "url": "https://www.gurufocus.com/news/9271232/iwd-buys-132m-more-amazon-amzn-on-wednesday",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T11:04:13+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "XLV Adds $36.7M of Eli Lilly (LLY) on Dec. 23",
+      "url": "https://www.gurufocus.com/news/9271231/xlv-adds-367m-of-eli-lilly-lly-on-dec-23",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T11:04:10+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "XOP Sells $7.3M of Valero Energy (VLO) on Dec. 23",
+      "url": "https://www.gurufocus.com/news/9271228/xop-sells-73m-of-valero-energy-vlo-on-dec-23",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T11:03:59+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "AVLV Buys $38.5M of Nvidia (NVDA) on Wednesday",
+      "url": "https://www.gurufocus.com/news/9271227/avlv-buys-385m-of-nvidia-nvda-on-wednesday",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T11:03:57+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "SPYM Adds $54.1M of Apple (AAPL) and Microsoft on Wednesday",
+      "url": "https://www.gurufocus.com/news/9271222/spym-adds-541m-of-apple-aapl-and-microsoft-on-wednesday",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T11:03:39+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "XLF Sells $110.6M of Berkshire Hathaway (BRK.B) on Dec. 23",
+      "url": "https://www.gurufocus.com/news/9271221/xlf-sells-1106m-of-berkshire-hathaway-brkb-on-dec-23",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T11:03:36+00:00",
+      "tickers": [
+        "JPM",
+        "BAC",
+        "C",
+        "STT"
+      ]
+    },
+    {
+      "title": "SPY Adds $138.0M of Apple (AAPL) and Microsoft on Wednesday",
+      "url": "https://www.gurufocus.com/news/9271217/spy-adds-1380m-of-apple-aapl-and-microsoft-on-wednesday",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T11:03:26+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "ETFs Are Net Sellers of JPMorgan Chase (JPM) on Wednesday",
+      "url": "https://www.gurufocus.com/news/9271199/etfs-are-net-sellers-of-jpmorgan-chase-jpm-on-wednesday",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T11:02:03+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "ETF Activity: QQQ Leads, IVV Sold on Dec. 23",
+      "url": "https://www.gurufocus.com/news/9271178/etf-activity-qqq-leads-ivv-sold-on-dec-23",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T11:00:12+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Should BNY Mellon US Large Cap Core Equity ETF (BKLC) Be on Your Investing Radar?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bny-mellon-us-large-cap-102002033.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-25T10:20:02+00:00",
+      "tickers": [
+        "BK"
+      ]
+    },
+    {
+      "title": "Is Goldman Sachs Equal Weight U.S. Large Cap Equity ETF (GSEW) a Strong ETF Right Now?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-equal-weight-u-102002716.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-25T10:20:02+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "8th Pay Commission salary hike: From ₹750 basic pay in 1983 to ₹18,000 in 2016 - Timeline of CPCs decisions",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-salary-hike-from-rs-750-basic-pay-in-1983-to-rs-18-000-in-2016-timeline-of-cpcs-decisions-11798187005398.html",
+      "source": "livemint.com",
+      "published": "2026-12-25T08:45:59+00:00",
       "tickers": [
         "MS"
       ]
     },
     {
-      "title": "Masco (NYSE:MAS) Stock Rating Reaffirmed as \"Hold\" by Truist Financial",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-masco-nyse-mas-stock-rating-reaffirmed-as-hold-by-truist-financial-2026-12-24/",
-      "source": "marketbeat.com",
-      "published": "2026-12-24T16:06:41+00:00",
+      "title": "Goldman Sachs Adjusts AI Sector Allocation Approach, Removes Nvidia from Top Focus List",
+      "url": "https://nai500.com/blog/2026/12/goldman-sachs-adjusts-ai-sector-allocation-approach-removes-nvidia-from-top-focus-list/",
+      "source": "nai500.com",
+      "published": "2026-12-25T08:28:12+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "US New-Home Sales Fall to Slowest Pace in Four Years as Goldman Cuts Growth Forecast",
+      "url": "https://www.valuewalk.com/us-new-home-sales-four-year-low-goldman-growth-cut/",
+      "source": "valuewalk.com",
+      "published": "2026-12-25T08:20:05+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Incyte (NASDAQ:INCY) Price Target Raised to $122.00",
+      "url": "https://www.tickerreport.com/banking-finance/13702447/incyte-nasdaqincy-price-target-raised-to-122-00.html",
+      "source": "tickerreport.com",
+      "published": "2026-12-25T07:18:42+00:00",
       "tickers": [
         "C",
         "TFC"
       ]
     },
     {
-      "title": "Churchill Downs (NASDAQ:CHDN) Given a $140.00 Price Target by Truist Financial Analysts",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-churchill-downs-nasdaq-chdn-given-a-14000-price-target-by-truist-financial-analysts-2026-12-24/",
-      "source": "marketbeat.com",
-      "published": "2026-12-24T16:06:37+00:00",
+      "title": "Kinder Morgan (NYSE:KMI) Price Target Raised to $40.00",
+      "url": "https://www.tickerreport.com/banking-finance/13702410/kinder-morgan-nysekmi-price-target-raised-to-40-00-2.html",
+      "source": "tickerreport.com",
+      "published": "2026-12-25T06:24:42+00:00",
       "tickers": [
-        "C",
-        "TFC"
+        "MS"
       ]
     },
     {
-      "title": "Abivax (NASDAQ:ABVX) Given a $148.00 Price Target by Truist Financial Analysts",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-abivax-nasdaq-abvx-given-a-14800-price-target-by-truist-financial-analysts-2026-12-24/",
-      "source": "marketbeat.com",
-      "published": "2026-12-24T16:06:33+00:00",
+      "title": "Is New Asset Mandates Altering The Investment Case For State Street Stock (STT)?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asset-mandates-altering-investment-case-060804126.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-25T06:08:04+00:00",
       "tickers": [
-        "C",
-        "TFC"
+        "STT"
       ]
     },
     {
-      "title": "While Wall Street Chases AI, Dollar General Is Quietly Winning Back the Bulls",
-      "url": "https://www.marketbeat.com/articles/while-wall-street-chases-ai-dollar-general-is-quietly-winning-back-the-bulls/",
-      "source": "marketbeat.com",
-      "published": "2026-12-24T16:05:00+00:00",
+      "title": "Bank of America Stock And 2 Banks to Watch as Fed Rate Pressure Builds",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-stock-2-banks-051421628.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-25T05:14:21+00:00",
       "tickers": [
+        "BAC",
         "C"
       ]
     },
     {
-      "title": "Rep. Acquires Shares of JPMorgan Chase & Co. (NYSE:JPM)",
-      "url": "https://www.marketbeat.com/instant-alerts/congress-rep-acquires-shares-of-jpmorgan-chase-co-nyse-jpm-2026-12-24/",
-      "source": "marketbeat.com",
-      "published": "2026-12-24T16:01:42+00:00",
+      "title": "Is State Street (STT) Undervalued As New Mandates And ETF Launches Lift Growth Hopes?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/state-street-stt-undervalued-mandates-051208373.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-25T05:12:08+00:00",
       "tickers": [
-        "JPM"
+        "STT"
       ]
     },
     {
-      "title": "JPMorgan Chase & Co. (NYSE:JPM) Stock Purchase Disclosed by Rep.",
-      "url": "https://www.marketbeat.com/instant-alerts/congress-jpmorgan-chase-co-nyse-jpm-stock-purchase-disclosed-by-rep-2026-12-24/",
-      "source": "marketbeat.com",
-      "published": "2026-12-24T16:01:37+00:00",
+      "title": "State Street (STT) Stock May Be 29% Undervalued After ETF Launches",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/state-street-stt-stock-may-042129824.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-25T04:21:29+00:00",
       "tickers": [
-        "JPM"
+        "STT"
       ]
     }
   ]
