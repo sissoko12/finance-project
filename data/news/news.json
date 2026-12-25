@@ -1,6 +1,64 @@
 {
-  "last_updated": "2026-12-24T21:24:35.835217+00:00",
+  "last_updated": "2026-12-25T01:39:05.714144+00:00",
   "headlines": [
+    {
+      "title": "5 most-read tech stories of 2026",
+      "url": "https://www.americanbanker.com/news/5-most-read-tech-stories-of-2026",
+      "source": "americanbanker.com",
+      "published": "2026-12-25T01:00:00+00:00",
+      "tickers": [
+        "BAC",
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Citigroup (C) Jumps 0.7%, GF Score 83/100",
+      "url": "https://www.gurufocus.com/news/9271044/citigroup-c-jumps-07-gf-score-83100",
+      "source": "gurufocus.com",
+      "published": "2026-12-24T23:42:48+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Wells Fargo (WFC) Jumps 0.5%, GF Score 83/100",
+      "url": "https://www.gurufocus.com/news/9271022/wells-fargo-wfc-jumps-05-gf-score-83100",
+      "source": "gurufocus.com",
+      "published": "2026-12-24T23:22:15+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Morgan Stanley (MS) Jumps 0.6%, GF Score 82/100",
+      "url": "https://www.gurufocus.com/news/9271018/morgan-stanley-ms-jumps-06-gf-score-82100",
+      "source": "gurufocus.com",
+      "published": "2026-12-24T23:18:16+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Bank of America (NYSE:BAC) Shares Up 1.2% - Here's Why",
+      "url": "https://www.marketbeat.com/instant-alerts/price-bank-of-america-nyse-bac-shares-up-12-heres-why-2026-12-24/",
+      "source": "marketbeat.com",
+      "published": "2026-12-24T22:20:37+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
+      "url": "https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042",
+      "source": "investing.com",
+      "published": "2026-12-24T22:15:37+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
     {
       "title": "What AlphaSense CEO Jack Kokko Can Do With $500 Million Before an IPO",
       "url": "https://observer.com/2026/12/alphasense-jack-kokko-500-million-credit-ipo/",
@@ -56,6 +114,25 @@
         "JPM",
         "BAC",
         "C"
+      ]
+    },
+    {
+      "title": "Better Dividend Stock for Retirees: Bank of America vs. Cohen & Steers",
+      "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-bank-of-america-vs-cohen-steers?ref=yahoofinancedividend&tlnk=yf-261224-63gg5hw9&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-24T17:06:58+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Sector Update: Tech Stocks Mixed Thursday Afternoon",
+      "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-mixed-thursday-165842504.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-24T16:58:42+00:00",
+      "tickers": [
+        "STT"
       ]
     },
     {
@@ -202,79 +279,6 @@
       "url": "https://www.barchart.com/story/news/9428517/morgan-stanley-cheers-broadcoms-jalapeno-chip-avgo-stock-has-spicy-potential",
       "source": "barchart.com",
       "published": "2026-12-24T14:59:47+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Capital One’s Discover Deal Is Paying Off, So Why Is the Stock Struggling?",
-      "url": "https://www.marketbeat.com/articles/capital-ones-discover-deal-is-paying-off-so-why-is-the-stock-struggling/",
-      "source": "marketbeat.com",
-      "published": "2026-12-24T14:55:00+00:00",
-      "tickers": [
-        "C",
-        "COF"
-      ]
-    },
-    {
-      "title": "Appian (NASDAQ:APPN) Stock Gets Price Target Boost from Citigroup",
-      "url": "https://www.tickerreport.com/banking-finance/13701919/appian-nasdaqappn-stock-gets-price-target-boost-from-citigroup.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-24T14:36:41+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Citigroup Has Lowered Expectations for BlackLine (NASDAQ:BL) Stock Price",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-citigroup-has-lowered-expectations-for-blackline-nasdaq-bl-stock-price-2026-12-24/",
-      "source": "marketbeat.com",
-      "published": "2026-12-24T14:36:32+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Citigroup Issues Pessimistic Forecast for Asana (NYSE:ASAN) Stock Price",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-citigroup-issues-pessimistic-forecast-for-asana-nyse-asan-stock-price-2026-12-24/",
-      "source": "marketbeat.com",
-      "published": "2026-12-24T14:36:32+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Founders: A Few Lessons From Market History",
-      "url": "https://vblgoldfix.substack.com/p/founders-a-few-lessons-from-market",
-      "source": "substack.com",
-      "published": "2026-12-24T14:35:50+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "INTA Maintained Neutral by Citigroup, PT Raised to $47",
-      "url": "https://www.gurufocus.com/news/9270627/inta-maintained-neutral-by-citigroup-pt-raised-to-47",
-      "source": "gurufocus.com",
-      "published": "2026-12-24T14:33:33+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "INTU Maintained by Citigroup, PT Lowered to $320",
-      "url": "https://www.gurufocus.com/news/9270625/intu-maintained-by-citigroup-pt-lowered-to-320",
-      "source": "gurufocus.com",
-      "published": "2026-12-24T14:33:09+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "PAYX Maintained by Morgan Stanley, PT Raised to $109",
-      "url": "https://www.gurufocus.com/news/9270622/payx-maintained-by-morgan-stanley-pt-raised-to-109",
-      "source": "gurufocus.com",
-      "published": "2026-12-24T14:32:17+00:00",
       "tickers": [
         "MS"
       ]
