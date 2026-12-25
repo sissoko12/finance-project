@@ -1,6 +1,71 @@
 {
-  "last_updated": "2026-12-25T01:39:05.714144+00:00",
+  "last_updated": "2026-12-25T08:50:24.639978+00:00",
   "headlines": [
+    {
+      "title": "State Street (STT) Secures $429 Billion in New Asset Servicing Mandates",
+      "url": "https://www.insidermonkey.com/news/state-street-stt-secures-429-billion-in-new-asset-servicing-mandates-1881631/",
+      "source": "insidermonkey.com",
+      "published": "2026-12-25T02:21:27+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "Why BNY (BNY)’s Fee-Based Business Faces a Different Kind of Bear Market Risk",
+      "url": "https://www.insidermonkey.com/news/why-bny-bnys-fee-based-business-faces-a-different-kind-of-bear-market-risk-1881627/",
+      "source": "insidermonkey.com",
+      "published": "2026-12-25T02:20:55+00:00",
+      "tickers": [
+        "BK"
+      ]
+    },
+    {
+      "title": "PNC Financial (PNC) Grows Revenue as Commercial Loan Risks Rise",
+      "url": "https://www.insidermonkey.com/news/pnc-financial-pnc-grows-revenue-as-commercial-loan-risks-rise-1881629/",
+      "source": "insidermonkey.com",
+      "published": "2026-12-25T02:20:32+00:00",
+      "tickers": [
+        "C",
+        "PNC"
+      ]
+    },
+    {
+      "title": "Wells Fargo (WFC) Expands Its Loan Book. What Happens if Credit Losses Rise?",
+      "url": "https://www.insidermonkey.com/news/wells-fargo-wfc-expands-its-loan-book-what-happens-if-credit-losses-rise-1881625/",
+      "source": "insidermonkey.com",
+      "published": "2026-12-25T02:18:51+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Goldman Sachs (GS) Faces a Dealmaking Slowdown as Hedge Fund Ownership Rises",
+      "url": "https://www.insidermonkey.com/news/goldman-sachs-gs-faces-a-dealmaking-slowdown-as-hedge-fund-ownership-rises-1881622/",
+      "source": "insidermonkey.com",
+      "published": "2026-12-25T02:17:37+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "‘A Lot of Cards Are Canceled,’ Jamie Dimon Says of a 10% Credit Card Rate Cap. Here’s the Math for a 68-Year-Old Who Pays in Full and Her Son Who Carries a Balance",
+      "url": "https://247wallst.com/investing/2026/12/24/a-lot-of-cards-are-canceled-jamie-dimon-says-of-a-10-credit-card-rate-cap-heres-the-math-for-a-68-year-old-who-pays-in-full-and-her-son-who-carries-a-balance/",
+      "source": "247wallst.com",
+      "published": "2026-12-25T01:17:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Bank of New York Mellon (BNY) Jumps 0.5%, GF Score 84/100",
+      "url": "https://www.gurufocus.com/news/9271148/bank-of-new-york-mellon-bny-jumps-05-gf-score-84100",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T01:11:02+00:00",
+      "tickers": [
+        "BK"
+      ]
+    },
     {
       "title": "5 most-read tech stories of 2026",
       "url": "https://www.americanbanker.com/news/5-most-read-tech-stories-of-2026",
@@ -10,6 +75,25 @@
         "BAC",
         "WFC",
         "C"
+      ]
+    },
+    {
+      "title": "Capital One Financial (COF) Jumps 0.6%, GF Score 87/100",
+      "url": "https://www.gurufocus.com/news/9271128/capital-one-financial-cof-jumps-06-gf-score-87100",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T00:52:19+00:00",
+      "tickers": [
+        "C",
+        "COF"
+      ]
+    },
+    {
+      "title": "GS: Goldman Sachs to Acquire 81.5% Stake in Tmap Mobility",
+      "url": "https://www.gurufocus.com/news/9271105/gs-goldman-sachs-to-acquire-815-stake-in-tmap-mobility",
+      "source": "gurufocus.com",
+      "published": "2026-12-25T00:31:05+00:00",
+      "tickers": [
+        "GS"
       ]
     },
     {
@@ -199,88 +283,6 @@
       "published": "2026-12-24T16:01:37+00:00",
       "tickers": [
         "JPM"
-      ]
-    },
-    {
-      "title": "WYNN Keeps Overweight at JPMorgan; $112 Target Set",
-      "url": "https://www.gurufocus.com/news/9270703/wynn-keeps-overweight-at-jpmorgan-112-target-set",
-      "source": "gurufocus.com",
-      "published": "2026-12-24T15:55:31+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Citigroup: The Market Is Mistaking Timing For Cost | $C",
-      "url": "https://seekingalpha.com/article/4980216-citigroup-the-market-is-mistaking-timing-for-cost",
-      "source": "seekingalpha.com",
-      "published": "2026-12-24T15:52:38+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Investment Analysts’ Weekly Ratings Updates for Landstar System (LSTR)",
-      "url": "https://www.tickerreport.com/banking-finance/13701944/investment-analysts-weekly-ratings-updates-for-landstar-system-lstr.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-24T15:26:41+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "HUBG Maintained by Wells Fargo at Equal-Weight, PT Lowered to $18",
-      "url": "https://www.gurufocus.com/news/9270684/hubg-maintained-by-wells-fargo-at-equalweight-pt-lowered-to-18",
-      "source": "gurufocus.com",
-      "published": "2026-12-24T15:02:07+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "APPN Maintained Buy by Citigroup, PT Raised to $73",
-      "url": "https://www.gurufocus.com/news/9270682/appn-maintained-buy-by-citigroup-pt-raised-to-73",
-      "source": "gurufocus.com",
-      "published": "2026-12-24T15:01:45+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "ASAN Buy Rating Maintained by Citigroup, PT Lowered to $10",
-      "url": "https://www.gurufocus.com/news/9270680/asan-buy-rating-maintained-by-citigroup-pt-lowered-to-10",
-      "source": "gurufocus.com",
-      "published": "2026-12-24T15:01:19+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "BL Maintained at Buy by Citigroup, PT Lowered to $35",
-      "url": "https://www.gurufocus.com/news/9270678/bl-maintained-at-buy-by-citigroup-pt-lowered-to-35",
-      "source": "gurufocus.com",
-      "published": "2026-12-24T15:00:54+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
-      "source": "bloomberg.com",
-      "published": "2026-12-24T15:00:00+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Morgan Stanley Cheers Broadcom’s Jalapeño Chip. AVGO Stock Has Spicy Potential.",
-      "url": "https://www.barchart.com/story/news/9428517/morgan-stanley-cheers-broadcoms-jalapeno-chip-avgo-stock-has-spicy-potential",
-      "source": "barchart.com",
-      "published": "2026-12-24T14:59:47+00:00",
-      "tickers": [
-        "MS"
       ]
     }
   ]
