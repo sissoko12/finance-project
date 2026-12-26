@@ -1,6 +1,62 @@
 {
-  "last_updated": "2026-12-26T01:39:53.395815+00:00",
+  "last_updated": "2026-12-26T08:28:40.883798+00:00",
   "headlines": [
+    {
+      "title": "The Memo - 26/Dec/2026 - The sky is dazzling, Opus 5.6 (Model 6), GPT-Ada, and much more! ...",
+      "url": "https://lifearchitect.substack.com/p/the-memo-26dec2026",
+      "source": "substack.com",
+      "published": "2026-12-26T08:07:11+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets",
+      "url": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134",
+      "source": "investing.com",
+      "published": "2026-12-26T07:33:52+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Citi wins SAMA licence to open full-service branch in Saudi Arabia",
+      "url": "https://thefintechtimes.com/banking/citi-wins-sama-licence-open-full-service-branch-saudi-arabia",
+      "source": "thefintechtimes.com",
+      "published": "2026-12-26T05:02:02+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
+      "url": "https://www.livemint.com/market/commodities/gold-outlook-2027-wall-street-sees-20-rebound-why-goldman-sachs-ubs-bofa-expect-prices-to-hit-5000-11798254824669.html",
+      "source": "livemint.com",
+      "published": "2026-12-26T03:48:09+00:00",
+      "tickers": [
+        "BAC",
+        "C",
+        "GS"
+      ]
+    },
+    {
+      "title": "Meey Global files Form F-1/A and selects BNY as depositary bank",
+      "url": "https://en.prnasia.com/story/561842-0.shtml",
+      "source": "prnasia.com",
+      "published": "2026-12-26T02:15:00+00:00",
+      "tickers": [
+        "BK"
+      ]
+    },
+    {
+      "title": "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside",
+      "url": "https://www.livemint.com/market/stock-market-news/us-markets-michael-burry-dumps-nvidia-for-broadcom-in-2027-why-jpmorgan-bernstein-and-jefferies-see-upside-11798248141171.html",
+      "source": "livemint.com",
+      "published": "2026-12-26T01:59:53+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
     {
       "title": "Citigroup readies IBIT-linked notes paying 39.7% a year, triple its September coupon",
       "url": "https://www.coinspeaker.com/citigroup-ibit-notes-39-percent-coupon/",
@@ -225,63 +281,6 @@
       "published": "2026-12-25T11:04:10+00:00",
       "tickers": [
         "STT"
-      ]
-    },
-    {
-      "title": "XOP Sells $7.3M of Valero Energy (VLO) on Dec. 23",
-      "url": "https://www.gurufocus.com/news/9271228/xop-sells-73m-of-valero-energy-vlo-on-dec-23",
-      "source": "gurufocus.com",
-      "published": "2026-12-25T11:03:59+00:00",
-      "tickers": [
-        "STT"
-      ]
-    },
-    {
-      "title": "AVLV Buys $38.5M of Nvidia (NVDA) on Wednesday",
-      "url": "https://www.gurufocus.com/news/9271227/avlv-buys-385m-of-nvidia-nvda-on-wednesday",
-      "source": "gurufocus.com",
-      "published": "2026-12-25T11:03:57+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "SPYM Adds $54.1M of Apple (AAPL) and Microsoft on Wednesday",
-      "url": "https://www.gurufocus.com/news/9271222/spym-adds-541m-of-apple-aapl-and-microsoft-on-wednesday",
-      "source": "gurufocus.com",
-      "published": "2026-12-25T11:03:39+00:00",
-      "tickers": [
-        "STT"
-      ]
-    },
-    {
-      "title": "XLF Sells $110.6M of Berkshire Hathaway (BRK.B) on Dec. 23",
-      "url": "https://www.gurufocus.com/news/9271221/xlf-sells-1106m-of-berkshire-hathaway-brkb-on-dec-23",
-      "source": "gurufocus.com",
-      "published": "2026-12-25T11:03:36+00:00",
-      "tickers": [
-        "JPM",
-        "BAC",
-        "C",
-        "STT"
-      ]
-    },
-    {
-      "title": "SPY Adds $138.0M of Apple (AAPL) and Microsoft on Wednesday",
-      "url": "https://www.gurufocus.com/news/9271217/spy-adds-1380m-of-apple-aapl-and-microsoft-on-wednesday",
-      "source": "gurufocus.com",
-      "published": "2026-12-25T11:03:26+00:00",
-      "tickers": [
-        "STT"
-      ]
-    },
-    {
-      "title": "ETFs Are Net Sellers of JPMorgan Chase (JPM) on Wednesday",
-      "url": "https://www.gurufocus.com/news/9271199/etfs-are-net-sellers-of-jpmorgan-chase-jpm-on-wednesday",
-      "source": "gurufocus.com",
-      "published": "2026-12-25T11:02:03+00:00",
-      "tickers": [
-        "JPM"
       ]
     }
   ]
