@@ -1,6 +1,52 @@
 {
-  "last_updated": "2026-12-27T09:59:44.470182+00:00",
+  "last_updated": "2026-12-27T16:54:50.223208+00:00",
   "headlines": [
+    {
+      "title": "Anthropic Pays SpaceX Up to 3.6x Cloud Rates, per Citi. Can SpaceX Keep Selling Compute “at a Premium”?",
+      "url": "https://www.tikr.com/blog/anthropic-pays-spacex-up-to-3-6x-cloud-rates-per-citi-can-spacex-keep-selling-compute-at-a-premium?ref=yahoofinance&tlnk=yf-261227-8r9pp4g7&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-27T14:06:37+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Goldman’s 10 questions for 2026: What they predicted vs. what actually happened",
+      "url": "https://www.investing.com/news/economy-news/goldmans-10-questions-for-2026-what-they-predicted-vs-what-actually-happened-5104195",
+      "source": "investing.com",
+      "published": "2026-12-27T13:27:13+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Amazon Is “One of the Most Underappreciated Robotics Plays.” Goldman’s Cost Math Says Retail Margins Have Room to Run",
+      "url": "https://www.tikr.com/blog/amazon-is-one-of-the-most-underappreciated-robotics-plays-goldmans-cost-math-says-retail-margins-have-room-to-run?ref=yahoofinance&tlnk=yf-261227-q449r3fm&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-27T12:29:07+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "What to expect when Kennedy Center Honors makes history at Capital One Arena",
+      "url": "https://wtop.com/dc/2026/12/what-to-expect-when-kennedy-center-honors-makes-history-at-capital-one-arena/",
+      "source": "wtop.com",
+      "published": "2026-12-27T11:34:56+00:00",
+      "tickers": [
+        "C",
+        "COF"
+      ]
+    },
+    {
+      "title": "Meta’s Muse Hits 9.2 Million Daily Users, More Than Triple October’s, Citi Says. That’s Great News for Meta’s Ad Machine",
+      "url": "https://www.tikr.com/blog/metas-muse-hits-9-2-million-daily-users-more-than-triple-octobers-citi-says-thats-great-news-for-metas-ad-machine?ref=yahoofinance&tlnk=yf-261227-mq4g27cf&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-27T11:10:34+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
     {
       "title": "BlackLine (NASDAQ:BL) Stock Gets Price Target Reduction from Citigroup",
       "url": "https://www.tickerreport.com/banking-finance/13703497/blackline-nasdaqbl-stock-gets-price-target-reduction-from-citigroup.html",
@@ -71,6 +117,24 @@
       "published": "2026-12-27T04:31:00+00:00",
       "tickers": [
         "USB"
+      ]
+    },
+    {
+      "title": "Forget JPMorgan: SoFi Has More to Lose From a 10% Credit Card Rate Cap",
+      "url": "https://www.tikr.com/blog/forget-jpmorgan-sofi-has-more-to-lose-from-a-10-credit-card-rate-cap?ref=yahoofinance&tlnk=yf-261227-8c25qjcf&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-27T03:13:55+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Morgan Stanley Stock and Other Financials Facing the Next Fed Rate Test",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-stock-other-financials-031132314.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-27T03:11:32+00:00",
+      "tickers": [
+        "MS"
       ]
     },
     {
@@ -211,71 +275,6 @@
       "published": "2026-12-26T23:38:02+00:00",
       "tickers": [
         "USB"
-      ]
-    },
-    {
-      "title": "Live updates: Vikings host Commanders with playoff spot at stake",
-      "url": "https://www.fox9.com/live-blog/sports/live-updates-vikings-host-commanders-playoff-spot-stake",
-      "source": "fox9.com",
-      "published": "2026-12-26T23:22:46+00:00",
-      "tickers": [
-        "USB"
-      ]
-    },
-    {
-      "title": "Capital One (COF) Stock Looks Below Fair Value Even After News",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/capital-one-cof-stock-looks-220517262.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-26T22:05:17+00:00",
-      "tickers": [
-        "C",
-        "COF"
-      ]
-    },
-    {
-      "title": "Bank of America’s year-end data exposes big U.S. economy surprise",
-      "url": "https://www.thestreet.com/economy/bank-of-america-year-end-data-us-economy-surprise?.tsrc=rss",
-      "source": "thestreet.com",
-      "published": "2026-12-26T22:03:00+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "What Is JPMorgan Looking Toward at Rocket Companies (RKT)?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-looking-toward-rocket-companies-213027472.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-26T21:30:27+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Why Morgan Stanley Singled Out CDW (CDW) for 2027",
-      "url": "https://www.insidermonkey.com/news/why-morgan-stanley-singled-out-cdw-cdw-for-2027-1881890/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-26T21:30:24+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "American Healthcare REIT (AHR): What’s Behind Morgan Stanley’s Higher Target?",
-      "url": "https://finance.yahoo.com/real-estate/articles/american-healthcare-reit-ahr-behind-213022774.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-26T21:30:22+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Oppenheimer Upgraded Goldman Sachs (GS), but Flagged One Risk",
-      "url": "https://www.insidermonkey.com/news/oppenheimer-upgraded-goldman-sachs-gs-but-flagged-one-risk-1881916/",
-      "source": "insidermonkey.com",
-      "published": "2026-12-26T21:30:18+00:00",
-      "tickers": [
-        "GS"
       ]
     }
   ]
