@@ -1,6 +1,131 @@
 {
-  "last_updated": "2026-12-28T01:32:50.856156+00:00",
+  "last_updated": "2026-12-28T09:36:58.524348+00:00",
   "headlines": [
+    {
+      "title": "Jamie Dimon blames ‘our own stupid policies’ for unaffordable housing—two-bedroom prices have jumped 44.5% since 2019",
+      "url": "https://fortune.com/2026/12/28/jamie-dimon-housing-affordability-stupid-policies-mortgage-rules/",
+      "source": "fortune.com",
+      "published": "2026-12-28T08:02:27+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Gold Price Forecast 2027: What Goldman Sachs, UBS, BofA, Standard Chartered Predict",
+      "url": "https://invezz.com/news/2026/12/28/gold-price-forecast-2027-what-goldman-sachs-ubs-bofa-standard-chartered-predict/",
+      "source": "invezz.com",
+      "published": "2026-12-28T08:00:00+00:00",
+      "tickers": [
+        "BAC",
+        "C",
+        "GS"
+      ]
+    },
+    {
+      "title": "Wells Fargo Experts: S&P 500 Could Gain 12%-14% in 2027",
+      "url": "https://www.fool.com/investing/2026/12/28/wells-fargo-experts-s-and-p-500-could-gain-12-14-in-2027/?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2026-12-28T07:40:02+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Goldman Sachs Gold Outlook 2027: It’s 2022 All Over Again",
+      "url": "https://www.investing.com/analysis/goldman-sachs-gold-outlook-2027-its-2022-all-over-again-200694308",
+      "source": "investing.com",
+      "published": "2026-12-28T07:37:00+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Morgan Stanley Hedge Funds Favor Healthcare, Short Nuclear and Memory",
+      "url": "https://www.investing.com/analysis/morgan-stanley-hedge-funds-favor-healthcare-short-nuclear-and-memory-200694309",
+      "source": "investing.com",
+      "published": "2026-12-28T07:37:00+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Issue #190: Capital One Is Buying Cars.com, Amazon Lets An Agent In, And Stripe’s Bridge Gets Its Trust Bank",
+      "url": "https://fintechradar.substack.com/p/issue-190-capital-one-is-buying-carscom",
+      "source": "substack.com",
+      "published": "2026-12-28T07:01:42+00:00",
+      "tickers": [
+        "C",
+        "COF"
+      ]
+    },
+    {
+      "title": "GS: Goldman Says 6 of 10 2026 Forecasts Were Right",
+      "url": "https://www.gurufocus.com/news/9272834/gs-goldman-says-6-of-10-2026-forecasts-were-right",
+      "source": "gurufocus.com",
+      "published": "2026-12-28T06:50:52+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Syrma SGS, Avalon Technologies Ride Strong Demand Wave; JPMorgan Flags Supply Bottlenecks",
+      "url": "https://www.ndtvprofit.com/business/syrma-sgs-avalon-technologies-ride-strong-demand-wave-jpmorgan-flags-supply-bottlenecks-12520019",
+      "source": "ndtvprofit.com",
+      "published": "2026-12-28T05:08:52+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Costco credit card holders have days left to claim rewards before deadline",
+      "url": "https://www.foxbusiness.com/lifestyle/costco-credit-card-holders-days-left-claim-rewards-deadline",
+      "source": "foxbusiness.com",
+      "published": "2026-12-28T03:50:21+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Looking At 3 Big Banks, And A Comment On Regional Banks | $JPM $C $BAC $KRE",
+      "url": "https://seekingalpha.com/article/4980501-looking-at-3-big-banks-comment-on-regional-banks",
+      "source": "seekingalpha.com",
+      "published": "2026-12-28T03:50:00+00:00",
+      "tickers": [
+        "JPM",
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "MSFT Stock: Citi Lowers Target to $650, Keeps Buy Rating",
+      "url": "https://www.gurufocus.com/news/9272821/msft-stock-citi-lowers-target-to-650-keeps-buy-rating",
+      "source": "gurufocus.com",
+      "published": "2026-12-28T02:50:46+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "(BILI) Citi Praises Strong Launch of Bilibili's SanWang Game",
+      "url": "https://www.gurufocus.com/news/9272820/bili-citi-praises-strong-launch-of-bilibilis-sanwang-game",
+      "source": "gurufocus.com",
+      "published": "2026-12-28T01:10:43+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Bank of America, Wells Fargo accused of political, religious ‘debanking’",
+      "url": "https://www.charlotteobserver.com/news/business/article318683477.html#new_tab",
+      "source": "charlotteobserver.com",
+      "published": "2026-12-28T00:21:02+00:00",
+      "tickers": [
+        "BAC",
+        "WFC",
+        "C"
+      ]
+    },
     {
       "title": "Former Wachovia CEO Ken Thompson to retire from LendingTree board",
       "url": "https://www.bizjournals.com/charlotte/news/2026/12/23/ken-thompson-retire-lendingtree-board-wachovia-ceo.html#new_tab",
@@ -19,15 +144,6 @@
       "tickers": [
         "GS",
         "MS"
-      ]
-    },
-    {
-      "title": "Goldman Sachs ActiveBeta U.S. Small Cap Equity ETF (NYSEARCA:GSSC) Sees Large Decline in Short Interest",
-      "url": "https://www.tickerreport.com/banking-finance/13703684/goldman-sachs-activebeta-u-s-small-cap-equity-etf-nysearcagssc-sees-large-decline-in-short-interest.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-27T23:00:41+00:00",
-      "tickers": [
-        "GS"
       ]
     },
     {
@@ -94,15 +210,6 @@
       "published": "2026-12-27T19:48:31+00:00",
       "tickers": [
         "JPM"
-      ]
-    },
-    {
-      "title": "3 US Bank Stocks Built For Higher For Longer Fed Rates",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-built-190716515.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-27T19:07:16+00:00",
-      "tickers": [
-        "USB"
       ]
     },
     {
@@ -183,106 +290,6 @@
       "published": "2026-12-27T13:27:13+00:00",
       "tickers": [
         "GS"
-      ]
-    },
-    {
-      "title": "Amazon Is “One of the Most Underappreciated Robotics Plays.” Goldman’s Cost Math Says Retail Margins Have Room to Run",
-      "url": "https://www.tikr.com/blog/amazon-is-one-of-the-most-underappreciated-robotics-plays-goldmans-cost-math-says-retail-margins-have-room-to-run?ref=yahoofinance&tlnk=yf-261227-q449r3fm&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-27T12:29:07+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "What to expect when Kennedy Center Honors makes history at Capital One Arena",
-      "url": "https://wtop.com/dc/2026/12/what-to-expect-when-kennedy-center-honors-makes-history-at-capital-one-arena/",
-      "source": "wtop.com",
-      "published": "2026-12-27T11:34:56+00:00",
-      "tickers": [
-        "C",
-        "COF"
-      ]
-    },
-    {
-      "title": "Meta’s Muse Hits 9.2 Million Daily Users, More Than Triple October’s, Citi Says. That’s Great News for Meta’s Ad Machine",
-      "url": "https://www.tikr.com/blog/metas-muse-hits-9-2-million-daily-users-more-than-triple-octobers-citi-says-thats-great-news-for-metas-ad-machine?ref=yahoofinance&tlnk=yf-261227-mq4g27cf&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-27T11:10:34+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "BlackLine (NASDAQ:BL) Stock Gets Price Target Reduction from Citigroup",
-      "url": "https://www.tickerreport.com/banking-finance/13703497/blackline-nasdaqbl-stock-gets-price-target-reduction-from-citigroup.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-27T06:36:42+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Takeaways: Vikings offense struggles in loss to Commanders, fans boo team off field",
-      "url": "https://www.fox9.com/sports/takeaways-vikings-lose-commanders-17-10-fans-boo-team-off-field",
-      "source": "fox9.com",
-      "published": "2026-12-27T06:16:00+00:00",
-      "tickers": [
-        "USB"
-      ]
-    },
-    {
-      "title": "Vikings lose to Commanders 17-10, fall to 10-5 and still chasing NFC Playoff spot",
-      "url": "https://www.fox9.com/live-blog/sports/vikings-lose-commanders-17-10-fall-10-5-still-chasing-nfc-playoff-spot",
-      "source": "fox9.com",
-      "published": "2026-12-27T06:02:06+00:00",
-      "tickers": [
-        "USB"
-      ]
-    },
-    {
-      "title": "Vikings fans boo players off field after 17-10 loss to Commanders",
-      "url": "https://www.fox9.com/video/fmc-w58ugn7b84bjk2vw",
-      "source": "fox9.com",
-      "published": "2026-12-27T05:51:50+00:00",
-      "tickers": [
-        "USB"
-      ]
-    },
-    {
-      "title": "Kirk Cousins game-ending interception: 'T.J. was wide open'",
-      "url": "https://www.fox9.com/video/fmc-pg5e2aw4jhwbmqt7",
-      "source": "fox9.com",
-      "published": "2026-12-27T05:41:23+00:00",
-      "tickers": [
-        "USB"
-      ]
-    },
-    {
-      "title": "Kevin O'Connell after Vikings lose to Commanders: 'Crushed for our guys'",
-      "url": "https://www.fox9.com/video/fmc-h11pmtq5afxi78m8",
-      "source": "fox9.com",
-      "published": "2026-12-27T05:11:38+00:00",
-      "tickers": [
-        "USB"
-      ]
-    },
-    {
-      "title": "Minnesota Vikings quarterback Kirk Cousins is sacked by Washington Commanders linebacker Odafe Oweh in the fourth quarter at U.S. Bank Stadium on Saturday, Dec. 26, 2026, in Minneapolis.",
-      "url": "https://thebrunswicknews.com/news/national_news/minnesota-vikings-quarterback-kirk-cousins-is-sacked-by-washington-commanders-linebacker-odafe-oweh-in-the/image_50ecba55-a4da-59f7-b03d-0ea58b71478f.html",
-      "source": "thebrunswicknews.com",
-      "published": "2026-12-27T04:31:00+00:00",
-      "tickers": [
-        "USB"
-      ]
-    },
-    {
-      "title": "Prime-time loss to Commanders leaves Vikings searching for answers on offense",
-      "url": "https://thebrunswicknews.com/news/national_news/prime-time-loss-to-commanders-leaves-vikings-searching-for-answers-on-offense/article_51ab8c1c-8cbd-5f90-896c-079c608e2ba7.html",
-      "source": "thebrunswicknews.com",
-      "published": "2026-12-27T04:31:00+00:00",
-      "tickers": [
-        "USB"
       ]
     }
   ]
