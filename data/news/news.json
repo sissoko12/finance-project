@@ -1,6 +1,63 @@
 {
-  "last_updated": "2026-12-27T21:19:49.221404+00:00",
+  "last_updated": "2026-12-28T01:32:50.856156+00:00",
   "headlines": [
+    {
+      "title": "Former Wachovia CEO Ken Thompson to retire from LendingTree board",
+      "url": "https://www.bizjournals.com/charlotte/news/2026/12/23/ken-thompson-retire-lendingtree-board-wachovia-ceo.html#new_tab",
+      "source": "bizjournals.com",
+      "published": "2026-12-28T00:13:18+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
+      "source": "bloomberg.com",
+      "published": "2026-12-27T23:27:04+00:00",
+      "tickers": [
+        "GS",
+        "MS"
+      ]
+    },
+    {
+      "title": "Goldman Sachs ActiveBeta U.S. Small Cap Equity ETF (NYSEARCA:GSSC) Sees Large Decline in Short Interest",
+      "url": "https://www.tickerreport.com/banking-finance/13703684/goldman-sachs-activebeta-u-s-small-cap-equity-etf-nysearcagssc-sees-large-decline-in-short-interest.html",
+      "source": "tickerreport.com",
+      "published": "2026-12-27T23:00:41+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Why U.S. Growth May Miss the 2.3% Consensus in 2027 But Still Deliver a Good Outcome?",
+      "url": "https://thepeopleseconomist.substack.com/p/why-us-growth-may-miss-the-23-consensus",
+      "source": "substack.com",
+      "published": "2026-12-27T21:17:26+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "What Changed JPMorgan’s View on SmartStop (SMA)?",
+      "url": "https://finance.yahoo.com/real-estate/articles/changed-jpmorgan-view-smartstop-sma-203309557.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-27T20:33:09+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Why BofA and KeyBanc Upgraded Apple Hospitality (APLE)",
+      "url": "https://www.insidermonkey.com/news/why-bofa-and-keybanc-upgraded-apple-hospitality-aple-1882039/",
+      "source": "insidermonkey.com",
+      "published": "2026-12-27T20:33:06+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
     {
       "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% | $ANT $GS $GOOGL $AMZN $SPCX",
       "url": "https://seekingalpha.com/article/4980486-2027-market-outlook-fed-spacex-anthropic-could-take-s-and-p-500-down-18-percent",
@@ -24,6 +81,35 @@
       "url": "https://www.marketbeat.com/instant-alerts/list-value-stocks-to-watch-now-december-27th-2026-12-27/",
       "source": "marketbeat.com",
       "published": "2026-12-27T20:11:52+00:00",
+      "tickers": [
+        "JPM",
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "JPMorgan Maps a $595 Billion Hole in Big Tech’s Cash Flow. Bond Buyers Will Have to Help Fill It",
+      "url": "https://www.tikr.com/blog/jpmorgan-maps-a-595-billion-hole-in-big-techs-cash-flow-bond-buyers-will-have-to-help-fill-it?ref=yahoofinance&tlnk=yf-261227-hj95jprc&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-27T19:48:31+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "3 US Bank Stocks Built For Higher For Longer Fed Rates",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-built-190716515.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-27T19:07:16+00:00",
+      "tickers": [
+        "USB"
+      ]
+    },
+    {
+      "title": "Bank of America Is Down 15% in 2026. Its CEO Just Added $200 Million a Quarter to Cyber Costs",
+      "url": "https://www.tikr.com/blog/bank-of-america-is-down-15-in-2026-its-ceo-just-added-200-million-a-quarter-to-cyber-costs?ref=yahoofinance&tlnk=yf-261227-f3jfcfq2&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-27T18:06:24+00:00",
       "tickers": [
         "JPM",
         "BAC",
@@ -70,6 +156,15 @@
       "tickers": [
         "BAC",
         "C"
+      ]
+    },
+    {
+      "title": "JPMorgan Sees Palantir at $262. Michael Burry Is Short. New Contracts Will Settle It",
+      "url": "https://www.tikr.com/blog/jpmorgan-sees-palantir-at-262-michael-burry-is-short-new-contracts-will-settle-it?ref=yahoofinance&tlnk=yf-261227-r3q3r9vj&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-27T15:36:11+00:00",
+      "tickers": [
+        "JPM"
       ]
     },
     {
@@ -186,101 +281,6 @@
       "url": "https://thebrunswicknews.com/news/national_news/prime-time-loss-to-commanders-leaves-vikings-searching-for-answers-on-offense/article_51ab8c1c-8cbd-5f90-896c-079c608e2ba7.html",
       "source": "thebrunswicknews.com",
       "published": "2026-12-27T04:31:00+00:00",
-      "tickers": [
-        "USB"
-      ]
-    },
-    {
-      "title": "Forget JPMorgan: SoFi Has More to Lose From a 10% Credit Card Rate Cap",
-      "url": "https://www.tikr.com/blog/forget-jpmorgan-sofi-has-more-to-lose-from-a-10-credit-card-rate-cap?ref=yahoofinance&tlnk=yf-261227-8c25qjcf&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-27T03:13:55+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Morgan Stanley Stock and Other Financials Facing the Next Fed Rate Test",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-stock-other-financials-031132314.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-27T03:11:32+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Bill Belichick Put on the Spot With Question About His Coaching Future After Second Straight Losing Season",
-      "url": "https://www.essentiallysports.com/ncaa-college-football-news-bill-belichick-put-on-the-spot-with-question-about-his-coaching-future-after-second-straight-losing-season/",
-      "source": "essentiallysports.com",
-      "published": "2026-12-27T02:52:25+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Dec 26, 2026; Charlotte, NC, USA; North Carolina Tar Heels head coach Bill Belichick leaves the field after the second quarter of the Duke Mayo Bowl at Bank of America Stadium. Mandatory Credit: Bob Donnan-Imagn Images",
-      "url": "https://greensboro.com/news/state-regional/north-carolina/image_43770f7e-f706-53c3-b0a2-edd7085939e3.html",
-      "source": "greensboro.com",
-      "published": "2026-12-27T02:50:28+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Dynamic New York Municipal Income ETF (NYSEARCA:GMNY) Shares Shorted: Short Interest Up 691.2% in December",
-      "url": "https://www.tickerreport.com/banking-finance/13703464/goldman-sachs-dynamic-new-york-municipal-income-etf-nysearcagmny-shares-shorted-short-interest-up-691-2-in-december.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-27T02:00:41+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Access U.S. Preferred Stock and Hybrid Securities ETF (NASDAQ:GPRF) Stock Short Interest Report for December",
-      "url": "https://www.tickerreport.com/banking-finance/13703457/goldman-sachs-access-u-s-preferred-stock-and-hybrid-securities-etf-nasdaqgprf-stock-short-interest-report-for-december.html",
-      "source": "tickerreport.com",
-      "published": "2026-12-27T01:20:42+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Dec 26, 2026; Charlotte, NC, USA; North Carolina Tar Heels wide receiver Jordan Shipp (1) with a reception defended by Illinois Fighting Illini defensive back Juice Clarke (6) during the second quarter of the Dukes Mayo Bowl at Bank of America Stadium. Mandatory Credit: Jim Dedmon-Imagn Images",
-      "url": "https://morganton.com/news/state-regional/north-carolina/image_0684370b-5e9d-55fd-9f47-ecca27db8fe9.html",
-      "source": "morganton.com",
-      "published": "2026-12-27T00:45:43+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Illinois' James Finley IV celebrates after an interception during the first half against North Carolina in the Duke's Mayo Bowl at Bank of America Stadium on Saturday, Dec. 26, 2026, in Charlotte, North Carolina.",
-      "url": "https://thebrunswicknews.com/news/national_news/illinois-james-finley-iv-celebrates-after-an-interception-during-the-first-half-against-north-carolina/image_3fb6d1ce-ebc1-5153-ab9b-dd3661d9526a.html",
-      "source": "thebrunswicknews.com",
-      "published": "2026-12-27T00:24:00+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Dec 26, 2026; Charlotte, NC, USA; Illinois Fighting Illini tight end Davin Stoffel (88) celebrates with tight end BJ Thurman (87) after scoring a touchdown as North Carolina Tar Heels defensive back Jaziel Hart (30) defends in the third quarter of the Duke Mayo Bowl at Bank of America Stadium.",
-      "url": "https://morganton.com/news/state-regional/north-carolina/image_b88aef36-bd01-595c-8a9e-c7f35473a9f0.html",
-      "source": "morganton.com",
-      "published": "2026-12-26T23:42:20+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Commanders Vikings Football - Minnesota Vikings cornerback Isaiah Rodgers arrives to U.S. ...",
-      "url": "https://www.idahopress.com/sports/national/commanders-vikings-football/image_05c8d0fa-6372-5a03-8054-478b90aee40b.html",
-      "source": "idahopress.com",
-      "published": "2026-12-26T23:38:12+00:00",
       "tickers": [
         "USB"
       ]
