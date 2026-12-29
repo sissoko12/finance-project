@@ -1,6 +1,119 @@
 {
-  "last_updated": "2026-12-28T20:42:27.508015+00:00",
+  "last_updated": "2026-12-29T03:33:25.818226+00:00",
   "headlines": [
+    {
+      "title": "Is Wells Fargo (WFC) a Bargain After 0.3% Drop?",
+      "url": "https://www.gurufocus.com/news/9273708/is-wells-fargo-wfc-a-bargain-after-03-drop",
+      "source": "gurufocus.com",
+      "published": "2026-12-29T01:13:29+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Morgan Stanley (MS) Falls 0.4%, GF Score 82/100",
+      "url": "https://www.gurufocus.com/news/9273701/morgan-stanley-ms-falls-04-gf-score-82100",
+      "source": "gurufocus.com",
+      "published": "2026-12-29T01:08:31+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "How a 66-Year-Old’s $500,000 in Goldman’s GPIX Paid About $3,574 a Month in 2026, and Why Her 1099 Matters as Much as the Yield",
+      "url": "https://247wallst.com/investing/etf/2026/12/28/how-a-66-year-olds-500000-in-goldmans-gpix-paid-about-3574-a-month-in-2026-and-why-her-1099-matters-as-much-as-the-yield/",
+      "source": "247wallst.com",
+      "published": "2026-12-29T01:03:56+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Bank of America (BAC) Down 0.5%, Now Undervalued?",
+      "url": "https://www.gurufocus.com/news/9273682/bank-of-america-bac-down-05-now-undervalued",
+      "source": "gurufocus.com",
+      "published": "2026-12-29T00:52:32+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him",
+      "url": "https://247wallst.com/investing/2026/12/28/warren-buffett-called-bank-of-america-to-invest-5-billion-the-employee-who-answered-didnt-believe-it-was-him/",
+      "source": "247wallst.com",
+      "published": "2026-12-29T00:37:10+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Is JPMorgan Chase (JPM) a Bargain After 0.0% Drop?",
+      "url": "https://www.gurufocus.com/news/9273664/is-jpmorgan-chase-jpm-a-bargain-after-00-drop",
+      "source": "gurufocus.com",
+      "published": "2026-12-29T00:34:48+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Morgan Stanley Puts AI to Work When the Numbers Don’t Add Up",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/morgan-stanley-puts-ai-work-when-numbers-do-not-add-up/",
+      "source": "pymnts.com",
+      "published": "2026-12-28T23:01:42+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-behind-fresh-220459867.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-28T22:04:59+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "WFC Options Show Mildly Negative Tilt Before Earnings",
+      "url": "https://www.gurufocus.com/news/9273417/wfc-options-show-mildly-negative-tilt-before-earnings",
+      "source": "gurufocus.com",
+      "published": "2026-12-28T21:25:28+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Why I Think Financials Can Outperform In 2027 | $MSFT $AMZN $META $GOOGL $BAC",
+      "url": "https://seekingalpha.com/article/4980675-why-i-think-financials-can-outperform-in-2027",
+      "source": "seekingalpha.com",
+      "published": "2026-12-28T21:20:05+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Goldman's $63 Billion Stock-Buying Forecast Has a Catch",
+      "url": "https://www.barchart.com/story/news/9457386/goldman-s-63-billion-stock-buying-forecast-has-a-catch",
+      "source": "barchart.com",
+      "published": "2026-12-28T20:22:58+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Morgan Stanley Says Disney Is Safe From AI. Why DIS Stock Just Hit a 52-Week High.",
+      "url": "https://www.barchart.com/story/news/9457111/morgan-stanley-says-disney-is-safe-from-ai-why-dis-stock-just-hit-a-52-week-high",
+      "source": "barchart.com",
+      "published": "2026-12-28T19:56:48+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
     {
       "title": "Certara Biotech Forum at JPM: Funded. Now what? The road to first-in-human",
       "url": "https://www.certara.com/live-events/certara-biotech-forum-at-jpm-funded-now-what-the-road-to-first-in-human/",
@@ -8,6 +121,24 @@
       "published": "2026-12-28T19:44:37+00:00",
       "tickers": [
         "JPM"
+      ]
+    },
+    {
+      "title": "‘Be Picky’: Morgan Stanley Names 1 Solar Stock to Buy and 1 to Avoid for 2027",
+      "url": "https://finance.yahoo.com/energy/articles/picky-morgan-stanley-names-1-190000619.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-28T19:00:00+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Micron Is Down 37% From Its June High. Morgan Stanley Still Sees $1,000",
+      "url": "https://www.tikr.com/blog/micron-is-down-37-from-its-june-high-morgan-stanley-still-sees-1000?ref=yahoofinance&tlnk=yf-261228-3w8px68q&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-28T18:36:19+00:00",
+      "tickers": [
+        "MS"
       ]
     },
     {
@@ -21,12 +152,31 @@
       ]
     },
     {
+      "title": "AMD Stock Investors May Have a Much Cheaper Alternative in 2027",
+      "url": "https://beincrypto.com/amd-stock-alternative-2027-jpmorgan-sk-hynix/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "source": "beincrypto.com",
+      "published": "2026-12-28T17:59:32+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
       "title": "Why Goldman isn’t sweating one of the stock market’s biggest hurdles heading into 2027",
       "url": "https://www.businessinsider.com/fed-rate-hikes-stock-market-biggest-hurdles-2027-inflation-warsh-2026-12",
       "source": "businessinsider.com",
       "published": "2026-12-28T17:53:28+00:00",
       "tickers": [
         "GS"
+      ]
+    },
+    {
+      "title": "PNC Expects Over $1B in NII Growth in 2027: What's Driving Optimism?",
+      "url": "https://finance.yahoo.com/economy/policy/articles/pnc-expects-over-1b-nii-164400617.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-28T16:44:00+00:00",
+      "tickers": [
+        "C",
+        "PNC"
       ]
     },
     {
@@ -63,6 +213,25 @@
       ]
     },
     {
+      "title": "Goldman Sachs sees AI spending hitting $1.4 trillion in 2027, data center backlash or not",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-sees-ai-spending-hitting-14-trillion-in-2027-data-center-backlash-or-not-163803029.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-28T16:38:03+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Bank Of America's $496B Bond Problem, Explained",
+      "url": "https://www.trefis.com/stock/jpm/articles/638362/bank-of-america-holds-496b-of-low-paying-bonds-buy-jpmorgan-stock-instead/2026-12-28?.tsrc=rss",
+      "source": "trefis.com",
+      "published": "2026-12-28T16:25:05+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
       "title": "XIFR Maintained by Morgan Stanley, PT Raised to $11",
       "url": "https://www.gurufocus.com/news/9273288/xifr-maintained-by-morgan-stanley-pt-raised-to-11",
       "source": "gurufocus.com",
@@ -81,6 +250,24 @@
       ]
     },
     {
+      "title": "Update: Goldman Sachs Alternatives to Take Controlling Stake in Korean Navigation Service",
+      "url": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-alternatives-controlling-stake-153018077.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-28T15:30:18+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Goldman Sachs expects another $500B jump in AI investment in 2027",
+      "url": "https://finance.yahoo.com/video/goldman-sachs-expects-another-500b-jump-in-ai-investment-in-2027-151657827.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-28T15:16:57+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
       "title": "SSNC: BofA Initiates Buy on SS&C, $100 Target",
       "url": "https://www.gurufocus.com/news/9273278/ssnc-bofa-initiates-buy-on-ssc-100-target",
       "source": "gurufocus.com",
@@ -91,195 +278,10 @@
       ]
     },
     {
-      "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-      "url": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
-      "source": "marketwatch.com",
-      "published": "2026-12-28T15:01:00+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Wells Fargo’s Top 2027 SMID Biotech Picks",
-      "url": "https://www.investing.com/news/stock-market-news/wells-fargos-top-2027-smid-biotech-picks-5104755",
-      "source": "investing.com",
-      "published": "2026-12-28T14:47:28+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Founders: Breaking Down Goldman’s Year-End Chart Package",
-      "url": "https://vblgoldfix.substack.com/p/founders-breaking-down-goldmans-year",
-      "source": "substack.com",
-      "published": "2026-12-28T14:40:01+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Goldman Sachs U.S. Equity Insights Fund Q3 2026 Commentary | $GSSQX $GSELX $GSEPX $GSESX $GSEUX",
-      "url": "https://seekingalpha.com/article/4980596-goldman-sachs-us-equity-insights-fund-q3-2026-commentary",
-      "source": "seekingalpha.com",
-      "published": "2026-12-28T14:30:00+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Wells Fargo Cuts Sandisk Stock Target to $100 Despite $88.9 Billion Backlog",
-      "url": "https://www.gurufocus.com/news/9271273/wells-fargo-cuts-sandisk-stock-target-to-100-despite-889-billion-backlog",
-      "source": "gurufocus.com",
-      "published": "2026-12-28T13:21:22+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Wells Fargo Eyes Stablecoin Launch in 2027: Will Fee Income Benefit?",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/wells-fargo-eyes-stablecoin-launch-131800446.html?.tsrc=rss",
+      "title": "2027 expectations in markets, AI, and healthcare",
+      "url": "https://finance.yahoo.com/video/2027-expectations-in-markets-ai-and-healthcare-150636042.html?.tsrc=rss",
       "source": "yahoo.com",
-      "published": "2026-12-28T13:18:00+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Jensen Huang Is Back, BofA Slashed 36%, and I’m Still Buying Nvidia",
-      "url": "https://247wallst.com/investing/2026/12/28/jensen-huang-is-back-bofa-slashed-36-and-im-still-buying-nvidia/",
-      "source": "247wallst.com",
-      "published": "2026-12-28T13:15:40+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Moelis & Company vs. Goldman: Which Stock Has More Upside in 2027?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/moelis-company-vs-goldman-stock-130600745.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-28T13:06:00+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Oil Cools, but Energy Costs Stay Uneven as XLE Leads 2026",
-      "url": "https://www.etftrends.com/sector-investing-content-hub/oil-cools-energy-costs-uneven-xle-leads-2026/",
-      "source": "etftrends.com",
-      "published": "2026-12-28T13:00:30+00:00",
-      "tickers": [
-        "STT"
-      ]
-    },
-    {
-      "title": "Is Most-Watched Stock Morgan Stanley (MS) Worth Betting on Now?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/most-watched-stock-morgan-stanley-130002026.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-28T13:00:02+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Welltower: Citi's Top REIT Expects Big Growth | $PSA $VMRK $VTR $WELL",
-      "url": "https://seekingalpha.com/article/4980554-welltower-citi-top-reit-expects-big-growth",
-      "source": "seekingalpha.com",
-      "published": "2026-12-28T12:59:31+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Names Hyatt (H) Top Lodging Pick for 2027",
-      "url": "https://www.gurufocus.com/news/9273098/goldman-sachs-names-hyatt-h-top-lodging-pick-for-2027",
-      "source": "gurufocus.com",
-      "published": "2026-12-28T12:55:29+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "What’s next for the U.S. economy? Goldman answers key questions for 2027",
-      "url": "https://www.investing.com/news/stock-market-news/whats-next-for-the-us-economy-goldman-answers-key-questions-for-2027-5104530",
-      "source": "investing.com",
-      "published": "2026-12-28T12:54:12+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "COF Dropped From Bank of America's US 1 List",
-      "url": "https://www.gurufocus.com/news/9273092/cof-dropped-from-bank-of-americas-us-1-list",
-      "source": "gurufocus.com",
-      "published": "2026-12-28T12:52:35+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Goldman Sachs CEO tells private equity managers to stop complaining and start selling",
-      "url": "https://qz.com/goldman-solomon-private-equity-managers-sell-assets-122826",
-      "source": "qz.com",
-      "published": "2026-12-28T12:45:07+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Citi Says Anthropic Pays SpaceX Nearly 3 Times the Going Rate for Compute",
-      "url": "https://247wallst.com/investing/2026/12/28/citi-says-anthropic-pays-spacex-nearly-3-times-the-going-rate-for-compute/",
-      "source": "247wallst.com",
-      "published": "2026-12-28T12:43:10+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Earnings Preview: What To Expect From State Street’s Report",
-      "url": "https://www.barchart.com/story/news/9451802/earnings-preview-what-to-expect-from-state-streets-report",
-      "source": "barchart.com",
-      "published": "2026-12-28T12:41:42+00:00",
-      "tickers": [
-        "STT"
-      ]
-    },
-    {
-      "title": "Is JPM Undervalued? DCF Says Worth $453",
-      "url": "https://www.gurufocus.com/news/9273036/is-jpm-undervalued-dcf-says-worth-453",
-      "source": "gurufocus.com",
-      "published": "2026-12-28T12:05:58+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Could JPMorgan Chase (JPM) Feel The Squeeze From A 10% Card Rate Cap?",
-      "url": "https://finance.yahoo.com/economy/policy/articles/could-jpmorgan-chase-jpm-feel-120544567.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-28T12:05:44+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Lumexa Imaging Announces Participation in J.P. Morgan 2027 Healthcare Conference",
-      "url": "https://finance.yahoo.com/healthcare/articles/lumexa-imaging-announces-participation-j-120000055.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-28T12:00:00+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Hyatt Hotels is a top pick at Goldman Sachs for 2027",
-      "url": "https://seekingalpha.com/news/4686815-hyatt-hotels-is-a-top-pick-at-goldman-sachs-for-2027",
-      "source": "seekingalpha.com",
-      "published": "2026-12-28T11:53:45+00:00",
+      "published": "2026-12-28T15:06:36+00:00",
       "tickers": [
         "GS"
       ]
