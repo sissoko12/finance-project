@@ -1,6 +1,120 @@
 {
-  "last_updated": "2026-12-30T01:29:37.385821+00:00",
+  "last_updated": "2026-12-30T08:32:47.577910+00:00",
   "headlines": [
+    {
+      "title": "Goldman Sachs: The Market Thinks It's 2021 Again | $GS",
+      "url": "https://seekingalpha.com/article/4981010-goldman-sachs-the-market-thinks-its-2021-again",
+      "source": "seekingalpha.com",
+      "published": "2026-12-30T07:39:44+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Citi Bullish on Infrastructure Software, AI Platform Companies Usher in Development Opportunities",
+      "url": "https://nai500.com/blog/2026/12/citi-bullish-on-infrastructure-software-ai-platform-companies-usher-in-development-opportunities/",
+      "source": "nai500.com",
+      "published": "2026-12-30T07:13:37+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "The R&D Dept.: Local patent roundup for 12.30.26",
+      "url": "https://richmondbizsense.com/2026/12/30/the-rd-dept-local-patent-roundup-for-12-30-26/",
+      "source": "richmondbizsense.com",
+      "published": "2026-12-30T07:00:30+00:00",
+      "tickers": [
+        "C",
+        "COF"
+      ]
+    },
+    {
+      "title": "Semiconductor ETFs Offer Diversified Exposure as Stock Picking Gets Harder in 2027",
+      "url": "https://nai500.com/blog/2026/12/semiconductor-etfs-offer-diversified-exposure-as-stock-picking-gets-harder-in-2027/",
+      "source": "nai500.com",
+      "published": "2026-12-30T02:53:01+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "10% Downside To Second-Highest Target Price: Dixon's Analyst Divide Deepens After HKC Exit",
+      "url": "https://www.ndtvprofit.com/markets/10-downside-to-second-highest-target-price-dixons-analyst-divide-deepens-after-hkc-exit-check-potential-upside-12528517",
+      "source": "ndtvprofit.com",
+      "published": "2026-12-30T02:31:57+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Morgan Stanley Series A Now Offers Increased Yields And Higher Coupon Potential (Rating Upgrade) | $MS",
+      "url": "https://seekingalpha.com/article/4980965-morgan-stanley-series-a-now-offer-increased-yields-and-higher-coupon-potential-upgrade",
+      "source": "seekingalpha.com",
+      "published": "2026-12-30T01:59:45+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "PNC exec targets fastest-growing slice of U.S. wealth creation as bank builds out new markets",
+      "url": "https://www.bizjournals.com/pittsburgh/news/2026/12/29/novosel-pnc-wealth.html?ana=brss_1543",
+      "source": "bizjournals.com",
+      "published": "2026-12-30T01:59:26+00:00",
+      "tickers": [
+        "C",
+        "PNC"
+      ]
+    },
+    {
+      "title": "Paytm's Rs 165 Target Cut Comes With A Twist, BofA Sees Strong Q3 Momentum Despite UPI MDR",
+      "url": "https://www.ndtvprofit.com/markets/paytm-shares-paytms-rs-165-target-cut-comes-with-a-twist-bofa-sees-strong-q3-momentum-despite-upi-mdr-delay-payments-app-bse-nse-sensex-today-12528462",
+      "source": "ndtvprofit.com",
+      "published": "2026-12-30T01:38:28+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Wells Fargo (WFC) Down 0.3%: GF Value $87.98 vs $79.33",
+      "url": "https://www.gurufocus.com/news/9274880/wells-fargo-wfc-down-03-gf-value-8798-vs-7933",
+      "source": "gurufocus.com",
+      "published": "2026-12-30T01:11:31+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Morgan Stanley (MS) Down 0.7%, Now Undervalued?",
+      "url": "https://www.gurufocus.com/news/9274874/morgan-stanley-ms-down-07-now-undervalued",
+      "source": "gurufocus.com",
+      "published": "2026-12-30T01:06:35+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Bank of America (BAC) Falls 0.1%, GF Score 86/100",
+      "url": "https://www.gurufocus.com/news/9274856/bank-of-america-bac-falls-01-gf-score-86100",
+      "source": "gurufocus.com",
+      "published": "2026-12-30T00:51:24+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "JPMorgan Chase (JPM) Down 0.1%: GF Value $336.09 vs $311.19",
+      "url": "https://www.gurufocus.com/news/9274835/jpmorgan-chase-jpm-down-01-gf-value-33609-vs-31119",
+      "source": "gurufocus.com",
+      "published": "2026-12-30T00:33:50+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
     {
       "title": "Banks Top Hedge Funds in Bitcoin ETFs, But Will They Stay?",
       "url": "https://www.etftrends.com/coinshares-content-hub/banks-top-hedge-funds-bitcoin-etfs-for-now/",
@@ -169,118 +283,6 @@
       "tickers": [
         "BAC",
         "C"
-      ]
-    },
-    {
-      "title": "What Morgan Stanley Is Watching at ServiceNow (NOW) Into 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-watching-servicenow-now-164246114.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-29T16:42:46+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Cyber Risks Weigh on Bank Stocks for 2027",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-29/cyber-risks-weigh-on-bank-stocks-for-2027-video",
-      "source": "bloomberg.com",
-      "published": "2026-12-29T16:29:27+00:00",
-      "tickers": [
-        "GS",
-        "MS"
-      ]
-    },
-    {
-      "title": "Dublin City Council give go-ahead for redevelopment of Citigroup’s offices",
-      "url": "https://www.irishtimes.com/business/2026/12/29/dublin-city-council-give-go-ahead-for-redevelopment-of-citigroups-offices/",
-      "source": "irishtimes.com",
-      "published": "2026-12-29T16:23:33+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Post-Quantum Deadlines Are Moving Up. How Fast Can Systems Migrate?",
-      "url": "https://www.eetimes.com/post-quantum-deadlines-are-moving-up-how-fast-can-systems-migrate/",
-      "source": "eetimes.com",
-      "published": "2026-12-29T16:00:00+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Michael Burry Just Shorted Palantir at $208. JPMorgan Sees $262. I’m Still Buying",
-      "url": "https://247wallst.com/investing/2026/12/29/michael-burry-just-shorted-palantir-at-208-jpmorgan-sees-262-im-still-buying/?.tsrc=rss",
-      "source": "247wallst.com",
-      "published": "2026-12-29T15:57:33+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "How Hard Would A Crash Hit Morgan Stanley Stock?",
-      "url": "https://www.trefis.com/stock/ms/articles/639941/what-happens-to-morgan-stanley-stock-if-the-market-crashes/2026-12-29?.tsrc=rss",
-      "source": "trefis.com",
-      "published": "2026-12-29T15:40:13+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Stock's Worst Fall Left $106,000 Of $500,000",
-      "url": "https://www.trefis.com/stock/gs/articles/639937/goldman-sachs-stock-s-worst-fall-left-106-000-of-500-000/2026-12-29?.tsrc=rss",
-      "source": "trefis.com",
-      "published": "2026-12-29T15:15:32+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Visa: The Upside Is Already Priced In (Rating Downgrade) | $MA $COF $V",
-      "url": "https://seekingalpha.com/article/4980843-visa-the-upside-is-already-priced-in-downgrade",
-      "source": "seekingalpha.com",
-      "published": "2026-12-29T15:01:35+00:00",
-      "tickers": [
-        "C",
-        "COF"
-      ]
-    },
-    {
-      "title": "Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027",
-      "url": "https://finance.yahoo.com/technology/ai/articles/record-tsmc-spending-estimate-signals-144707419.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-29T14:47:07+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "The JPM 2027 Playbook: Make Integrated Presence Your New Year’s Resolution",
-      "url": "https://icrinc.com/news-resources/the-jpm-2027-playbook-make-integrated-presence-your-new-years-resolution/",
-      "source": "icrinc.com",
-      "published": "2026-12-29T14:37:08+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Wells Fargo Sees S&P 500 Reaching as High as 8,400 in 2027",
-      "url": "https://www.gurufocus.com/news/9274024/wells-fargo-sees-sp-500-reaching-as-high-as-8400-in-2027",
-      "source": "gurufocus.com",
-      "published": "2026-12-29T14:26:56+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Can Morgan Stanley (MS) Stay At A Discount As AI Expands?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-ms-stay-discount-140601146.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-29T14:06:01+00:00",
-      "tickers": [
-        "MS"
       ]
     }
   ]
