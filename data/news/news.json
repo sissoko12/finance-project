@@ -1,6 +1,72 @@
 {
-  "last_updated": "2026-12-29T20:21:10.173987+00:00",
+  "last_updated": "2026-12-30T01:29:37.385821+00:00",
   "headlines": [
+    {
+      "title": "Banks Top Hedge Funds in Bitcoin ETFs, But Will They Stay?",
+      "url": "https://www.etftrends.com/coinshares-content-hub/banks-top-hedge-funds-bitcoin-etfs-for-now/",
+      "source": "etftrends.com",
+      "published": "2026-12-29T21:52:32+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "BofA Sees 27% Upside for Nvidia Despite $100 Target Cut",
+      "url": "https://www.gurufocus.com/news/9273362/bofa-sees-27-upside-for-nvidia-despite-100-target-cut",
+      "source": "gurufocus.com",
+      "published": "2026-12-29T21:36:15+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Goldman Sachs throws a Fed interest-rate curveball for 2027",
+      "url": "https://www.thestreet.com/fed/goldman-sachs-fed-interest-rate-curveball-2027?.tsrc=rss",
+      "source": "thestreet.com",
+      "published": "2026-12-29T20:47:00+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Why Is Brink's (BCO) Stock Up Today? Goldman Sachs Lifts Target to $149",
+      "url": "https://www.gurufocus.com/news/9274545/why-is-brinks-bco-stock-up-today-goldman-sachs-lifts-target-to-149",
+      "source": "gurufocus.com",
+      "published": "2026-12-29T20:45:28+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "JPM Stock Dips as Put Buying Jumps Before Earnings",
+      "url": "https://www.gurufocus.com/news/9274543/jpm-stock-dips-as-put-buying-jumps-before-earnings",
+      "source": "gurufocus.com",
+      "published": "2026-12-29T20:25:53+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "'We still have work to do': Wells Fargo chief on Nashville growth, opportunities",
+      "url": "https://www.bizjournals.com/nashville/news/2026/12/29/mike-bash-wells-fargo-commercial-banking-growth.html?ana=brss_1543",
+      "source": "bizjournals.com",
+      "published": "2026-12-29T20:09:14+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Prince Alwaleed's Firm Sold $2 Billion in Stocks, Including Meta and Citi. Should You Follow?",
+      "url": "https://www.fool.com/investing/2026/12/29/prince-alwaleed-s-firm-sold-usd2-billion-in-stocks-including-meta-and-citi-should-you-follow/?source=iedfolrf0000001",
+      "source": "fool.com",
+      "published": "2026-12-29T19:36:51+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
     {
       "title": "Truist Financial: A Very Solid Bank With A $10 Billion Problem | $TFC",
       "url": "https://seekingalpha.com/article/4980922-truist-financial-a-very-solid-bank-with-a-10-billion-problem",
@@ -9,6 +75,16 @@
       "tickers": [
         "C",
         "TFC"
+      ]
+    },
+    {
+      "title": "Wells Fargo revamps S&P 500 price target for 2027",
+      "url": "https://www.thestreet.com/investing/stocks/wells-fargo-revamps-sp-500-price-target-2027?.tsrc=rss",
+      "source": "thestreet.com",
+      "published": "2026-12-29T19:17:00+00:00",
+      "tickers": [
+        "WFC",
+        "C"
       ]
     },
     {
@@ -35,6 +111,24 @@
       "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-nielsen-data-shows-mixed-carbonates-results-in-europe-93CH-5106375",
       "source": "investing.com",
       "published": "2026-12-29T18:37:27+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Could Alphabet's AI Chip Business Be Its Biggest Growth Surprise in 2027?",
+      "url": "https://www.marketbeat.com/articles/could-alphabets-ai-chip-business-be-its-biggest-growth-surprise-in-2027/",
+      "source": "marketbeat.com",
+      "published": "2026-12-29T18:25:00+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "BCO Maintained by Goldman Sachs, PT Raised to $149",
+      "url": "https://www.gurufocus.com/news/9274500/bco-maintained-by-goldman-sachs-pt-raised-to-149",
+      "source": "gurufocus.com",
+      "published": "2026-12-29T18:00:56+00:00",
       "tickers": [
         "GS"
       ]
@@ -79,8 +173,8 @@
     },
     {
       "title": "What Morgan Stanley Is Watching at ServiceNow (NOW) Into 2027",
-      "url": "https://www.insidermonkey.com/news/what-morgan-stanley-is-watching-at-servicenow-now-into-2027-1882528/",
-      "source": "insidermonkey.com",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-watching-servicenow-now-164246114.html?.tsrc=rss",
+      "source": "yahoo.com",
       "published": "2026-12-29T16:42:46+00:00",
       "tickers": [
         "MS"
@@ -117,7 +211,7 @@
     },
     {
       "title": "Michael Burry Just Shorted Palantir at $208. JPMorgan Sees $262. I’m Still Buying",
-      "url": "https://247wallst.com/investing/2026/12/29/michael-burry-just-shorted-palantir-at-208-jpmorgan-sees-262-im-still-buying/",
+      "url": "https://247wallst.com/investing/2026/12/29/michael-burry-just-shorted-palantir-at-208-jpmorgan-sees-262-im-still-buying/?.tsrc=rss",
       "source": "247wallst.com",
       "published": "2026-12-29T15:57:33+00:00",
       "tickers": [
@@ -125,10 +219,19 @@
       ]
     },
     {
-      "title": "Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027",
-      "url": "https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/",
-      "source": "fortune.com",
-      "published": "2026-12-29T15:09:47+00:00",
+      "title": "How Hard Would A Crash Hit Morgan Stanley Stock?",
+      "url": "https://www.trefis.com/stock/ms/articles/639941/what-happens-to-morgan-stanley-stock-if-the-market-crashes/2026-12-29?.tsrc=rss",
+      "source": "trefis.com",
+      "published": "2026-12-29T15:40:13+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Goldman Sachs Stock's Worst Fall Left $106,000 Of $500,000",
+      "url": "https://www.trefis.com/stock/gs/articles/639937/goldman-sachs-stock-s-worst-fall-left-106-000-of-500-000/2026-12-29?.tsrc=rss",
+      "source": "trefis.com",
+      "published": "2026-12-29T15:15:32+00:00",
       "tickers": [
         "GS"
       ]
@@ -141,6 +244,15 @@
       "tickers": [
         "C",
         "COF"
+      ]
+    },
+    {
+      "title": "Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027",
+      "url": "https://finance.yahoo.com/technology/ai/articles/record-tsmc-spending-estimate-signals-144707419.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-29T14:47:07+00:00",
+      "tickers": [
+        "GS"
       ]
     },
     {
@@ -169,116 +281,6 @@
       "published": "2026-12-29T14:06:01+00:00",
       "tickers": [
         "MS"
-      ]
-    },
-    {
-      "title": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
-      "url": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
-      "source": "cryptoslate.com",
-      "published": "2026-12-29T14:00:03+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Opinion: Beware “an Abrupt End to the AI Investment Cycle,” per Morgan Stanley. Oracle’s Bonds Would Sell Off First",
-      "url": "https://www.tikr.com/blog/opinion-beware-an-abrupt-end-to-the-ai-investment-cycle-per-morgan-stanley-oracles-bonds-would-sell-off-first?ref=yahoofinance&tlnk=yf-261229-63988gg4&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-29T13:37:02+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "American Rare Earths Appoints Wes Walraven as Deputy Chair and Paul Harris as Director",
-      "url": "https://www.newspressnow.com/news/national_news/business/american-rare-earths-appoints-wes-walraven-as-deputy-chair-and-paul-harris-as-director/article_bdcf6b34-3bed-5161-b43f-62bcdc77e900.html",
-      "source": "newspressnow.com",
-      "published": "2026-12-29T13:35:54+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "A billionaire is selling Uber, Citigroup, Alibaba, and Meta stocks. Time to buy?",
-      "url": "https://invezz.com/news/2026/12/29/a-billionaire-is-selling-uber-citigroup-alibaba-and-meta-stocks-time-to-buy/",
-      "source": "invezz.com",
-      "published": "2026-12-29T13:35:00+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Citi Lowers 2027 Memory Chip Price Forecasts as US Export Restrictions and Data Centre Demand Affect Outlook",
-      "url": "https://investorshub.advfn.com/market-news/article/42278/citi-lowers-2027-memory-chip-price-forecasts-as-us-export-restrictions-and-data-centre-demand-affect-outlook?.tsrc=rss",
-      "source": "advfn.com",
-      "published": "2026-12-29T13:08:00+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "AI Expansion Could Be A Game Changer For Goldman Sachs (GS)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-expansion-could-game-changer-130723797.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-29T13:07:23+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Goldman Sachs: I'm Willing To Pay A Premium For Its Earnings | $GS",
-      "url": "https://seekingalpha.com/article/4980803-goldman-sachs-why-im-willing-to-pay-a-premium-for-its-earnings",
-      "source": "seekingalpha.com",
-      "published": "2026-12-29T13:01:53+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Gateway First Bank Taps Wells Fargo Veteran Brice King to Help Lead Growth in Oklahoma and Texas",
-      "url": "http://www.businesswire.com/news/home/20261229301998/en/Gateway-First-Bank-Taps-Wells-Fargo-Veteran-Brice-King-to-Help-Lead-Growth-in-Oklahoma-and-Texas/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ",
-      "source": "businesswire.com",
-      "published": "2026-12-29T13:00:00+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "The Hidden Risk of Preparing for a Recession That Keeps Investors Waiting.",
-      "url": "https://www.fool.com/investing/2026/12/29/the-hidden-risk-of-preparing-for-a-recession-that-keeps-investors-waiting/?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-29T12:32:02+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "IONS Maintained by Citigroup, PT Lowered to $65",
-      "url": "https://www.gurufocus.com/news/9274216/ions-maintained-by-citigroup-pt-lowered-to-65",
-      "source": "gurufocus.com",
-      "published": "2026-12-29T12:30:54+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "A Saudi prince's firm trims stakes in Citigroup, Meta and Uber to raise $2 billion",
-      "url": "https://qz.com/kingdom-holding-alwaleed-sells-stakes-citigroup-meta-uber-122926",
-      "source": "qz.com",
-      "published": "2026-12-29T12:20:19+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here",
-      "url": "https://247wallst.com/investing/2026/12/29/microsoft-fell-by-10-in-3-months-wells-fargo-expects-60-growth-from-here/",
-      "source": "247wallst.com",
-      "published": "2026-12-29T12:15:37+00:00",
-      "tickers": [
-        "WFC",
-        "C"
       ]
     }
   ]
