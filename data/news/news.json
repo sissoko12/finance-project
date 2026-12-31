@@ -1,6 +1,165 @@
 {
-  "last_updated": "2026-12-31T03:32:47.590579+00:00",
+  "last_updated": "2026-12-31T12:04:34.003284+00:00",
   "headlines": [
+    {
+      "title": "Morgan Stanley sees Fed hiking 3 times in 2027",
+      "url": "https://www.investing.com/news/economy-news/morgan-stanley-sees-fed-hiking-3-times-in-2027-5108650",
+      "source": "investing.com",
+      "published": "2026-12-31T11:38:26+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Big Tech’s Capex Consensus Climbed $800 Billion This Year to “About $1.9 Trillion,” per Goldman. So Who Collects the Most?",
+      "url": "https://www.tikr.com/blog/big-tech-capex-nvidia-biggest-winner?ref=yahoofinance&tlnk=yf-261231-p2mxg7jh&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-31T11:11:59+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "DIA Sells $7.2M of Goldman Sachs (GS) on Tuesday",
+      "url": "https://www.gurufocus.com/news/9276661/dia-sells-72m-of-goldman-sachs-gs-on-tuesday",
+      "source": "gurufocus.com",
+      "published": "2026-12-31T11:03:16+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "SPYM Buys $22.1M More Apple (AAPL) on Dec. 29",
+      "url": "https://www.gurufocus.com/news/9276645/spym-buys-221m-more-apple-aapl-on-dec-29",
+      "source": "gurufocus.com",
+      "published": "2026-12-31T11:02:25+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "XLF Buys $44.3M More Berkshire Hathaway (BRK.B) on Tuesday",
+      "url": "https://www.gurufocus.com/news/9276644/xlf-buys-443m-more-berkshire-hathaway-brkb-on-tuesday",
+      "source": "gurufocus.com",
+      "published": "2026-12-31T11:02:22+00:00",
+      "tickers": [
+        "JPM",
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "CGDV Adds Constellation Energy (CEG) and Netflix on Tuesday",
+      "url": "https://www.gurufocus.com/news/9276640/cgdv-adds-constellation-energy-ceg-and-netflix-on-tuesday",
+      "source": "gurufocus.com",
+      "published": "2026-12-31T11:02:07+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "SPY Sells $152.8M of Apple (AAPL) on Tuesday",
+      "url": "https://www.gurufocus.com/news/9276639/spy-sells-1528m-of-apple-aapl-on-tuesday",
+      "source": "gurufocus.com",
+      "published": "2026-12-31T11:02:05+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "Citi’s 2027 U.S. equity strategy outlook: Where macro meets micro",
+      "url": "https://www.investing.com/news/stock-market-news/citis-2027-us-equity-strategy-outlook-where-macro-meets-micro-5108592",
+      "source": "investing.com",
+      "published": "2026-12-31T10:56:30+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Paytm shares: BofA trims target despite strong Q3 outlook; should you buy One97 Communications stock",
+      "url": "https://www.livemint.com/market/stock-market-news/paytm-shares-bofa-trims-target-despite-strong-q3-outlook-should-you-buy-one97-communications-stock-11798713152534.html",
+      "source": "livemint.com",
+      "published": "2026-12-31T10:45:44+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Pinnacle West stock price target raised to $115 by BofA on earnings outlook",
+      "url": "https://www.investing.com/news/analyst-ratings/pinnacle-west-stock-price-target-raised-to-115-by-bofa-on-earnings-outlook-93CH-5108573",
+      "source": "investing.com",
+      "published": "2026-12-31T10:30:52+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Citi and Visa Help Crypto Companies Compete for Consumer Paychecks",
+      "url": "https://www.pymnts.com/cryptocurrency/2026/citi-and-visa-help-crypto-companies-compete-for-consumer-paychecks/",
+      "source": "pymnts.com",
+      "published": "2026-12-31T09:02:26+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Who Was Gwendolyn Campbell? A-Rod's Ex-Financial Adviser Died by Suicide After Bitter JPMorgan Client-Poaching Legal Battle",
+      "url": "https://www.ibtimes.sg/who-was-gwendolyn-campbell-rods-ex-financial-adviser-died-by-suicide-after-bitter-jpmorgan-98292",
+      "source": "ibtimes.sg",
+      "published": "2026-12-31T07:35:35+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Iochpe-Maxion stock rated Overweight by JPMorgan after India acquisition",
+      "url": "https://www.investing.com/news/analyst-ratings/iochpemaxion-stock-rated-overweight-by-jpmorgan-after-india-acquisition-93CH-5108474",
+      "source": "investing.com",
+      "published": "2026-12-31T06:49:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "MGV: Vanguard's Mega-Cap Value Fund Had A Very Good Year | $JPM $CVX $MGV",
+      "url": "https://seekingalpha.com/article/4981221-mgv-vanguards-mega-cap-value-fund-had-a-very-good-year",
+      "source": "seekingalpha.com",
+      "published": "2026-12-31T05:45:00+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "JBS NV (JBS) Climbs as Investment Bank Turns Bullish",
+      "url": "https://www.insidermonkey.com/news/jbs-nv-jbs-climbs-as-investment-bank-turns-bullish-1883281/",
+      "source": "insidermonkey.com",
+      "published": "2026-12-31T04:08:52+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Elliott Wave Analysis: Bank of America (BAC) Pullback Likely to Find Support After Five Wave Rally",
+      "url": "https://elliottwave-forecast.com/news/elliott-wave-analysis-bank-of-america-bac-pullback-likely-to-find-support-after-five-wave-rally/",
+      "source": "elliottwave-forecast.com",
+      "published": "2026-12-31T03:49:28+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "TCS, Infy, Wipro: Citi Stays Bearish On IT Stocks, Sees Muted Earnings Growth Through FY29",
+      "url": "https://www.ndtvprofit.com/markets/tcs-infosys-wipro-hcltech-citi-stays-bearish-on-it-stocks-sees-muted-earnings-growth-through-fy29-it-sector-bse-nse-sensex-today-nifty-it-index-trendi-12532907",
+      "source": "ndtvprofit.com",
+      "published": "2026-12-31T02:56:29+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
     {
       "title": "Tracking Francois Rochon's Giverny Capital 13F Portfolio - Q3 2026 Update | $SCHW $NYT $MSA $VEEV $GOOGL",
       "url": "https://seekingalpha.com/article/4981198-tracking-francois-rochons-giverny-capital-13f-portfolio-q3-2026-update",
@@ -121,169 +280,6 @@
       "published": "2026-12-30T19:02:52+00:00",
       "tickers": [
         "JPM"
-      ]
-    },
-    {
-      "title": "A Bank Of America Recovery Once Took 13 Years",
-      "url": "https://www.trefis.com/stock/bac/articles/640401/a-bank-of-america-recovery-once-took-13-years/2026-12-30?.tsrc=rss",
-      "source": "trefis.com",
-      "published": "2026-12-30T18:45:05+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Very Undervalued Bread Financial Preferred Stocks Offer 12+% Yields | $COF $BFH",
-      "url": "https://seekingalpha.com/article/4981141-very-undervalued-bread-financial-preferred-stocks-offer-12-plus-percent-yields",
-      "source": "seekingalpha.com",
-      "published": "2026-12-30T18:34:53+00:00",
-      "tickers": [
-        "C",
-        "COF"
-      ]
-    },
-    {
-      "title": "FOMC faces two early 2027 rate hikes as Wells Fargo warns of economic slowdown risks",
-      "url": "https://www.proactiveinvestors.com/companies/news/1104152/fomc-faces-two-early-2027-rate-hikes-as-wells-fargo-warns-of-economic-slowdown-risks-1104152.html?.tsrc=rss",
-      "source": "proactiveinvestors.com",
-      "published": "2026-12-30T18:24:00+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
-      "url": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/?.tsrc=rss",
-      "source": "247wallst.com",
-      "published": "2026-12-30T18:17:39+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Foreclosure sale looms for Rochester Tech Park",
-      "url": "https://rbj.net/2026/12/30/wells-fargo-seeks-foreclosure-sale-of-rochester-tech-park/",
-      "source": "rbj.net",
-      "published": "2026-12-30T17:35:30+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027",
-      "url": "https://www.proactiveinvestors.com/companies/news/1104151/merck-lilly-teva-and-united-therapeutics-emerge-as-bofa-s-top-picks-for-2027-1104151.html?.tsrc=rss",
-      "source": "proactiveinvestors.com",
-      "published": "2026-12-30T17:10:00+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Ex-JPMorgan banker who claims boss tried to make him her ‘sex slave’ is jobless, broke in Mexico: court docs",
-      "url": "https://nypost.com/2026/12/30/business/ex-jpmorgan-banker-chirayu-rana-claiming-boss-tried-to-make-him-her-sex-slave-is-unemployed-broke-in-mexico-docs/",
-      "source": "nypost.com",
-      "published": "2026-12-30T17:06:32+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Moderna Rises 2% as BofA Calls Its $1.3 Billion Patent Win the “Cleanest Outcome”",
-      "url": "https://www.tikr.com/blog/moderna-rises-2-as-bofa-calls-its-1-3-billion-patent-win-the-cleanest-outcome?ref=yahoofinance&tlnk=yf-261230-9q8vp4rr&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-30T16:13:47+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "FRN Variable Rate Fix - LONDON, December 30, 2026-- Re:Bank of America Corporation - ...",
-      "url": "https://finance.yahoo.com/markets/options/articles/frn-variable-rate-fix-161200679.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-30T16:12:00+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "SPY ETF: Is this a good S&P 500 index fund to buy in 2027?",
-      "url": "https://invezz.com/news/2026/12/30/spy-etf-is-this-a-good-sp-500-index-fund-to-buy-in-2027/",
-      "source": "invezz.com",
-      "published": "2026-12-30T16:11:02+00:00",
-      "tickers": [
-        "STT"
-      ]
-    },
-    {
-      "title": "Chip stocks face further 10% to 15% downside as BofA warns of slowing AI spending",
-      "url": "https://www.proactiveinvestors.com/companies/news/1104149/chip-stocks-face-further-10-to-15-downside-as-bofa-warns-of-slowing-ai-spending-1104149.html?.tsrc=rss",
-      "source": "proactiveinvestors.com",
-      "published": "2026-12-30T16:10:00+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Wells Fargo Spots a Surprise Opportunity in 3 Cruise Stocks",
-      "url": "https://www.gurufocus.com/news/9275297/wells-fargo-spots-a-surprise-opportunity-in-3-cruise-stocks",
-      "source": "gurufocus.com",
-      "published": "2026-12-30T15:48:27+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "The Saudi Prince Who Got Rich on Citi Is Selling Citi Stock",
-      "url": "https://247wallst.com/investing/2026/12/30/the-saudi-prince-who-got-rich-on-citi-is-selling-citi-stock/",
-      "source": "247wallst.com",
-      "published": "2026-12-30T15:42:41+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "Morgan Stanley Says Oracle Would Crack First if AI Spending Stops. Our Model Still Sees 44% Upside",
-      "url": "https://247wallst.com/investing/2026/12/30/morgan-stanley-says-oracle-would-crack-first-if-ai-spending-stops-our-model-still-sees-44-upside/",
-      "source": "247wallst.com",
-      "published": "2026-12-30T15:34:39+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Opinion: “Don’t Hesitate. It’s Go Time,” per Morgan Stanley’s Mike Wilson. Is the Dip in Nvidia and Microsoft a Gift?",
-      "url": "https://www.tikr.com/blog/opinion-dont-hesitate-its-go-time-per-morgan-stanleys-mike-wilson-is-the-dip-in-nvidia-and-microsoft-a-gift?ref=yahoofinance&tlnk=yf-261230-8rv8h86w&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-30T14:51:25+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Jamie Dimon Blames America’s ‘Own Stupid Policies’ for Making Starter Homes Unaffordable",
-      "url": "https://247wallst.com/investing/2026/12/30/jamie-dimon-blames-americas-own-stupid-policies-for-making-starter-homes-unaffordable/?.tsrc=rss",
-      "source": "247wallst.com",
-      "published": "2026-12-30T14:47:36+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Goldman Sachs Is Down 30% From Its July High. What Will It Take to Get Back to $1,150?",
-      "url": "https://www.tikr.com/blog/goldman-sachs-is-down-29-from-its-july-high-what-will-it-take-to-get-back-to-1150?ref=yahoofinance&tlnk=yf-261230-9798cghg&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-30T14:42:26+00:00",
-      "tickers": [
-        "GS",
-        "MS"
       ]
     }
   ]
