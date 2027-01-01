@@ -1,6 +1,42 @@
 {
-  "last_updated": "2027-01-01T18:02:30.526150+00:00",
+  "last_updated": "2027-01-01T23:59:50.762877+00:00",
   "headlines": [
+    {
+      "title": "Citi’s top U.S. multi-industry and engineering and construction stock picks",
+      "url": "https://www.investing.com/news/analyst-ratings/citis-top-us-multiindustry-and-engineering-and-construction-stock-picks-5109719",
+      "source": "investing.com",
+      "published": "2027-01-01T21:54:27+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+      "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+      "source": "investing.com",
+      "published": "2027-01-01T19:11:44+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "A 'glut' of compute and Nvidia problems: The AI trends a top JPMorgan investor will be watching in 2027",
+      "url": "https://www.businessinsider.com/jpmorgan-investors-top-ai-trends-to-watch-compute-nvidia-2027-1",
+      "source": "businessinsider.com",
+      "published": "2027-01-01T18:21:51+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "A $1 Million IRA in Realty Income, a Fidelity Dividend Fund and Goldman’s GPIQ, Plus Social Security, Pays About $7,570 a Month. After Federal Tax and Medicare, $6,660 Is Left",
+      "url": "https://247wallst.com/personal-finance/2027/01/01/a-1-million-ira-in-realty-income-a-fidelity-dividend-fund-and-goldmans-gpiq-plus-social-security-pays-about-7570-a-month-after-federal-tax-and-medicare-6660-is-left/?.tsrc=rss",
+      "source": "247wallst.com",
+      "published": "2027-01-01T18:11:56+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
     {
       "title": "US Economic Outlook for 2027: Goldman Sachs Cuts Growth Forecast to 2% as Financial Conditions Tighten",
       "url": "https://www.ibtimes.co.uk/goldman-sachs-cuts-us-2027-growth-forecast-1842344",
@@ -27,6 +63,16 @@
       "published": "2027-01-01T14:50:09+00:00",
       "tickers": [
         "JPM"
+      ]
+    },
+    {
+      "title": "Eastman Chemical vs. Wells Fargo: Which Dividend Stock Pays You More in 10 Years?",
+      "url": "https://www.tikr.com/blog/eastman-chemical-vs-wells-fargo-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-270101-55v9pxwx&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2027-01-01T13:52:08+00:00",
+      "tickers": [
+        "WFC",
+        "C"
       ]
     },
     {
@@ -69,7 +115,7 @@
     },
     {
       "title": "Securities Litigation Cases And Trends To Watch In 2027",
-      "url": "https://www.law360.com/assetmanagement/articles/2568889?utm_source=rss&utm_medium=rss&utm_campaign=section",
+      "url": "https://www.law360.com/compliance/articles/2568889?utm_source=rss&utm_medium=rss&utm_campaign=section",
       "source": "law360.com",
       "published": "2027-01-01T12:00:43+00:00",
       "tickers": [
@@ -233,53 +279,6 @@
       "tickers": [
         "WFC",
         "C"
-      ]
-    },
-    {
-      "title": "Freeport-McMoRan stock backed by Goldman Sachs on copper tariff gains",
-      "url": "https://www.investing.com/news/analyst-ratings/freeportmcmoran-stock-backed-by-goldman-sachs-on-copper-tariff-gains-93CH-5109069",
-      "source": "investing.com",
-      "published": "2026-12-31T20:28:52+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Gateway names Wells Fargo veteran as chief banking officer",
-      "url": "https://www.americanbanker.com/news/gateway-names-wells-fargo-veteran-as-chief-banking-officer",
-      "source": "americanbanker.com",
-      "published": "2026-12-31T20:00:00+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "If Starship Launches Every 5 Days Like Morgan Stanley Predicts, Here's What a $10,000 Investment in SpaceX Could Be Worth by 2030",
-      "url": "https://www.fool.com/investing/2026/12/31/if-starship-launches-every-5-days-like-morgan-stanley-predicts-heres-what-a-10000-investment-in-spacex-could-be-worth-by-2030/?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-31T19:00:02+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
-      "url": "https://spectrum.ieee.org/computer-science-board-game",
-      "source": "ieee.org",
-      "published": "2026-12-31T19:00:02+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Robinhood stock falls as Goldman Sachs cuts Q4 earnings estimates",
-      "url": "https://invezz.com/news/2026/12/31/robinhood-stock-falls-as-goldman-sachs-cuts-q4-earnings-estimates/",
-      "source": "invezz.com",
-      "published": "2026-12-31T18:39:04+00:00",
-      "tickers": [
-        "GS"
       ]
     }
   ]
