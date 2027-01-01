@@ -1,6 +1,72 @@
 {
-  "last_updated": "2026-12-31T20:07:02.890678+00:00",
+  "last_updated": "2027-01-01T01:33:50.168147+00:00",
   "headlines": [
+    {
+      "title": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year",
+      "url": "https://247wallst.com/investing/2026/12/31/goldman-sachs-stock-plunged-about-62-in-2-months-warren-buffetts-5-billion-deal-kept-paying-berkshire-500-million-a-year/",
+      "source": "247wallst.com",
+      "published": "2027-01-01T00:37:11+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Citigroup (C) Falls 0.9%, GF Score 83/100",
+      "url": "https://www.gurufocus.com/news/9277295/citigroup-c-falls-09-gf-score-83100",
+      "source": "gurufocus.com",
+      "published": "2027-01-01T00:07:26+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
+    {
+      "title": "The PNC Financial Services Group Has Finally Grown Into Its Valuation (Upgrade) | $PNC",
+      "url": "https://seekingalpha.com/article/4981389-the-pnc-financial-services-group-has-finally-grown-into-its-valuation-upgrade",
+      "source": "seekingalpha.com",
+      "published": "2026-12-31T22:47:31+00:00",
+      "tickers": [
+        "C",
+        "PNC"
+      ]
+    },
+    {
+      "title": "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow",
+      "url": "https://invezz.com/news/2026/12/31/morgan-stanley-sees-three-fed-rate-hikes-by-april-as-inflation-fears-grow/",
+      "source": "invezz.com",
+      "published": "2026-12-31T21:10:03+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "Wells Fargo (WFC) Stock Looks Below Fair Value On Current Estimates",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-wfc-stock-looks-210842419.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-31T21:08:42+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Freeport-McMoRan stock backed by Goldman Sachs on copper tariff gains",
+      "url": "https://www.investing.com/news/analyst-ratings/freeportmcmoran-stock-backed-by-goldman-sachs-on-copper-tariff-gains-93CH-5109069",
+      "source": "investing.com",
+      "published": "2026-12-31T20:28:52+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Gateway names Wells Fargo veteran as chief banking officer",
+      "url": "https://www.americanbanker.com/news/gateway-names-wells-fargo-veteran-as-chief-banking-officer",
+      "source": "americanbanker.com",
+      "published": "2026-12-31T20:00:00+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
     {
       "title": "If Starship Launches Every 5 Days Like Morgan Stanley Predicts, Here's What a $10,000 Investment in SpaceX Could Be Worth by 2030",
       "url": "https://www.fool.com/investing/2026/12/31/if-starship-launches-every-5-days-like-morgan-stanley-predicts-heres-what-a-10000-investment-in-spacex-could-be-worth-by-2030/?source=iedfolrf0000001",
@@ -48,6 +114,26 @@
       ]
     },
     {
+      "title": "94% Upside for SK hynix? Bank of America Thinks So, and Here’s How",
+      "url": "https://www.tikr.com/blog/94-upside-for-sk-hynix-bank-of-america-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261231-qw6jr84g&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-31T17:51:16+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Wells Fargo Downgraded Freeport and Its Chairman Filed to Sell",
+      "url": "https://247wallst.com/investing/2026/12/31/wells-fargo-downgraded-freeport-and-its-chairman-filed-to-sell/?.tsrc=rss",
+      "source": "247wallst.com",
+      "published": "2026-12-31T16:12:34+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
       "title": "Apple Card is moving to Chase soon, here’s what we know",
       "url": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know/",
       "source": "9to5mac.com",
@@ -66,12 +152,40 @@
       ]
     },
     {
+      "title": "Google’s TPU Ramp Is Good News for Lumentum, Where Google Is an Estimated 15% to 20% of Revenue",
+      "url": "https://www.tikr.com/blog/googles-tpu-ramp-is-good-news-for-lumentum-where-google-is-an-estimated-15-to-20-of-revenue?ref=yahoofinance&tlnk=yf-261231-786w4f23&.tsrc=rss",
+      "source": "tikr.com",
+      "published": "2026-12-31T15:20:53+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
       "title": "2027: The Year AI Debt Passes $1 Trillion?",
       "url": "https://www.fool.com/investing/2026/12/31/2027-the-year-ai-debt-passes-1-trillion/?source=iedfolrf0000001",
       "source": "fool.com",
       "published": "2026-12-31T15:00:02+00:00",
       "tickers": [
         "MS"
+      ]
+    },
+    {
+      "title": "Bank of America sees $1.6 trillion in S&P 500 passive fund outflows by 2030 — and names sectors to buy instead",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sees-1-6-143000155.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-31T14:30:00+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volumes",
+      "url": "https://stocktwits.com/news-articles/markets/equity/hood-stock-headed-for-its-first-annual-decline-in-4-years/cN3bJdGRaga?.tsrc=rss",
+      "source": "stocktwits.com",
+      "published": "2026-12-31T14:06:28+00:00",
+      "tickers": [
+        "GS"
       ]
     },
     {
@@ -122,6 +236,15 @@
       ]
     },
     {
+      "title": "Can USB's Expansion in Capital Markets Drive Fee Income Growth in 2027?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/usbs-expansion-capital-markets-drive-135600684.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2026-12-31T13:56:00+00:00",
+      "tickers": [
+        "USB"
+      ]
+    },
+    {
       "title": "Citi's 6 Top Internet Stocks for 2027 Have One Big Catalyst in Common",
       "url": "https://www.marketbeat.com/articles/citis-6-top-internet-stocks-for-2027-have-one-big-catalyst-in-common/",
       "source": "marketbeat.com",
@@ -156,129 +279,6 @@
       "published": "2026-12-31T12:50:29+00:00",
       "tickers": [
         "GS"
-      ]
-    },
-    {
-      "title": "Morgan Stanley Sees 3 Rate Hikes In 4 Months – Citi Expects Fed’s ‘Push-Pull’ With Tight Financial Conditions To Persist In 2027",
-      "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-sees-3-rate-hikes-in-4-months-citi-expects-fed-s-push-pull-with-tight-financial-conditions-to-persist-in-2027/cN3b4RwRagd?.tsrc=rss",
-      "source": "stocktwits.com",
-      "published": "2026-12-31T12:49:34+00:00",
-      "tickers": [
-        "C",
-        "MS"
-      ]
-    },
-    {
-      "title": "JPM vs. BAC: Which Banking Giant is Likely to Outperform in 2027?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jpm-vs-bac-banking-giant-124700139.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-31T12:47:00+00:00",
-      "tickers": [
-        "JPM",
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Blame Goldman and Caterpillar for the Dow Losing 50,000",
-      "url": "https://247wallst.com/investing/2026/12/31/blame-goldman-and-caterpillar-for-the-dow-losing-50000/",
-      "source": "247wallst.com",
-      "published": "2026-12-31T12:13:04+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Could Extended Credit Alter The Investment Case For Riot Platforms (RIOT)?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/could-extended-credit-alter-investment-121028018.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-31T12:10:28+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Former MLB star Alex Rodriguez's ex-financial advisor died following dispute with JPMorgan: report",
-      "url": "https://www.foxnews.com/outkick-sports/former-mlb-star-alex-rodriguez-ex-financial-dies-following-dispute-jpmorgon-report",
-      "source": "foxnews.com",
-      "published": "2026-12-31T11:58:32+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Morgan Stanley sees Fed hiking 3 times in 2027",
-      "url": "https://www.investing.com/news/economy-news/morgan-stanley-sees-fed-hiking-3-times-in-2027-5108650",
-      "source": "investing.com",
-      "published": "2026-12-31T11:38:26+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Big Tech’s Capex Consensus Climbed $800 Billion This Year to “About $1.9 Trillion,” per Goldman. So Who Collects the Most?",
-      "url": "https://www.tikr.com/blog/big-tech-capex-nvidia-biggest-winner?ref=yahoofinance&tlnk=yf-261231-p2mxg7jh&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-31T11:11:59+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "DIA Sells $7.2M of Goldman Sachs (GS) on Tuesday",
-      "url": "https://www.gurufocus.com/news/9276661/dia-sells-72m-of-goldman-sachs-gs-on-tuesday",
-      "source": "gurufocus.com",
-      "published": "2026-12-31T11:03:16+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "SPYM Buys $22.1M More Apple (AAPL) on Dec. 29",
-      "url": "https://www.gurufocus.com/news/9276645/spym-buys-221m-more-apple-aapl-on-dec-29",
-      "source": "gurufocus.com",
-      "published": "2026-12-31T11:02:25+00:00",
-      "tickers": [
-        "STT"
-      ]
-    },
-    {
-      "title": "XLF Buys $44.3M More Berkshire Hathaway (BRK.B) on Tuesday",
-      "url": "https://www.gurufocus.com/news/9276644/xlf-buys-443m-more-berkshire-hathaway-brkb-on-tuesday",
-      "source": "gurufocus.com",
-      "published": "2026-12-31T11:02:22+00:00",
-      "tickers": [
-        "JPM",
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "CGDV Adds Constellation Energy (CEG) and Netflix on Tuesday",
-      "url": "https://www.gurufocus.com/news/9276640/cgdv-adds-constellation-energy-ceg-and-netflix-on-tuesday",
-      "source": "gurufocus.com",
-      "published": "2026-12-31T11:02:07+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "SPY Sells $152.8M of Apple (AAPL) on Tuesday",
-      "url": "https://www.gurufocus.com/news/9276639/spy-sells-1528m-of-apple-aapl-on-tuesday",
-      "source": "gurufocus.com",
-      "published": "2026-12-31T11:02:05+00:00",
-      "tickers": [
-        "STT"
-      ]
-    },
-    {
-      "title": "Citi’s 2027 U.S. equity strategy outlook: Where macro meets micro",
-      "url": "https://www.investing.com/news/stock-market-news/citis-2027-us-equity-strategy-outlook-where-macro-meets-micro-5108592",
-      "source": "investing.com",
-      "published": "2026-12-31T10:56:30+00:00",
-      "tickers": [
-        "C"
       ]
     }
   ]
