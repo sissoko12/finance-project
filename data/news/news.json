@@ -1,6 +1,155 @@
 {
-  "last_updated": "2027-01-01T09:34:50.930204+00:00",
+  "last_updated": "2027-01-01T18:02:30.526150+00:00",
   "headlines": [
+    {
+      "title": "US Economic Outlook for 2027: Goldman Sachs Cuts Growth Forecast to 2% as Financial Conditions Tighten",
+      "url": "https://www.ibtimes.co.uk/goldman-sachs-cuts-us-2027-growth-forecast-1842344",
+      "source": "ibtimes.co.uk",
+      "published": "2027-01-01T15:01:12+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "PNC, iCapital File for Two Private Markets Funds With $10,000 Minimum",
+      "url": "https://altswire.com/pnc-icapital-wood-street-private-markets-funds/",
+      "source": "altswire.com",
+      "published": "2027-01-01T15:00:13+00:00",
+      "tickers": [
+        "C",
+        "PNC"
+      ]
+    },
+    {
+      "title": "American Express: Cheap Next To Mastercard But Not So Much Next To JPM | $AXP",
+      "url": "https://seekingalpha.com/article/4981442-american-express-cheap-next-to-mastercard-but-not-so-much-next-to-jpm",
+      "source": "seekingalpha.com",
+      "published": "2027-01-01T14:50:09+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Truist Dividend: What $1 Million Pays Each Month",
+      "url": "https://www.trefis.com/stock/tfc/articles/640912/truist-dividend-what-1-million-pays-each-month/2026-12-31?.tsrc=rss",
+      "source": "trefis.com",
+      "published": "2027-01-01T13:25:19+00:00",
+      "tickers": [
+        "C",
+        "TFC"
+      ]
+    },
+    {
+      "title": "Will JPMorgan's JEPQ Hold Up When Stocks Fall?",
+      "url": "https://www.trefis.com/stock/jepq/articles/640841/will-jpmorgan-s-jepq-hold-up-when-stocks-fall/2026-12-31?.tsrc=rss",
+      "source": "trefis.com",
+      "published": "2027-01-01T12:35:49+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Wells Fargo's 2 Favorite Sectors For 2027 Aren't Tech — But Both Are AI Plays",
+      "url": "https://finance.yahoo.com/technology/ai/articles/wells-fargos-2-favorite-sectors-123006059.html?.tsrc=rss",
+      "source": "yahoo.com",
+      "published": "2027-01-01T12:30:06+00:00",
+      "tickers": [
+        "WFC",
+        "C"
+      ]
+    },
+    {
+      "title": "Freeport-McMoran Plummeted 20% in 3 Months: This J.P. Morgan Analyst Expects a 60% Rebound Soon",
+      "url": "https://247wallst.com/investing/2027/01/01/freeport-mcmoran-plummeted-20-in-3-months-this-j-p-morgan-analyst-expects-a-60-rebound-soon/?.tsrc=rss",
+      "source": "247wallst.com",
+      "published": "2027-01-01T12:15:30+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Securities Litigation Cases And Trends To Watch In 2027",
+      "url": "https://www.law360.com/assetmanagement/articles/2568889?utm_source=rss&utm_medium=rss&utm_campaign=section",
+      "source": "law360.com",
+      "published": "2027-01-01T12:00:43+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "The Robots are Coming - Source: Morgan Stanley Source: Morgan Stanley",
+      "url": "https://alphaideas.in/2027/01/01/the-robots-are-coming-2/",
+      "source": "alphaideas.in",
+      "published": "2027-01-01T11:18:41+00:00",
+      "tickers": [
+        "MS"
+      ]
+    },
+    {
+      "title": "IWD Buys $5.7M More Amazon (AMZN) on Dec. 30",
+      "url": "https://www.gurufocus.com/news/9278029/iwd-buys-57m-more-amazon-amzn-on-dec-30",
+      "source": "gurufocus.com",
+      "published": "2027-01-01T11:04:14+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "DIA Sells $26.2M of Goldman Sachs (GS) on Dec. 30",
+      "url": "https://www.gurufocus.com/news/9278016/dia-sells-262m-of-goldman-sachs-gs-on-dec-30",
+      "source": "gurufocus.com",
+      "published": "2027-01-01T11:03:40+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "SPYM Buys $38.3M More Apple (AAPL) on Dec. 30",
+      "url": "https://www.gurufocus.com/news/9278012/spym-buys-383m-more-apple-aapl-on-dec-30",
+      "source": "gurufocus.com",
+      "published": "2027-01-01T11:03:26+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "SPYI Sells $22.0M of Tesla (TSLA) on Wednesday",
+      "url": "https://www.gurufocus.com/news/9278008/spyi-sells-220m-of-tesla-tsla-on-wednesday",
+      "source": "gurufocus.com",
+      "published": "2027-01-01T11:03:14+00:00",
+      "tickers": [
+        "JPM",
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "SPY Sells $405.4M of Apple (AAPL) on Wednesday",
+      "url": "https://www.gurufocus.com/news/9278006/spy-sells-4054m-of-apple-aapl-on-wednesday",
+      "source": "gurufocus.com",
+      "published": "2027-01-01T11:03:07+00:00",
+      "tickers": [
+        "STT"
+      ]
+    },
+    {
+      "title": "ETFs Are Net Sellers of JPMorgan Chase (JPM) on Dec. 30",
+      "url": "https://www.gurufocus.com/news/9278005/etfs-are-net-sellers-of-jpmorgan-chase-jpm-on-dec-30",
+      "source": "gurufocus.com",
+      "published": "2027-01-01T11:02:49+00:00",
+      "tickers": [
+        "JPM"
+      ]
+    },
+    {
+      "title": "Prince Alwaleed’s Kingdom Holding Sells $2 Billion-Plus of Global Stocks",
+      "url": "https://www.valuewalk.com/kingdom-holding-sells-2-billion-global-stocks/",
+      "source": "valuewalk.com",
+      "published": "2027-01-01T08:10:08+00:00",
+      "tickers": [
+        "C"
+      ]
+    },
     {
       "title": "AI, Defence, Energy: Morgan Stanley's Ahya Sees Four CapEx Growth Engines",
       "url": "https://www.ndtvprofit.com/markets/ai-defence-energy-morgan-stanleys-chetan-ahya-sees-four-engines-driving-indias-capex-supercycle-12537542",
@@ -131,155 +280,6 @@
       "published": "2026-12-31T18:39:04+00:00",
       "tickers": [
         "GS"
-      ]
-    },
-    {
-      "title": "Marry the House and Date the Rate: What Determines Whether This Strategy Will Work?",
-      "url": "https://thepeopleseconomist.substack.com/p/marry-the-house-and-date-the-rate",
-      "source": "substack.com",
-      "published": "2026-12-31T18:14:50+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Goldman Sachs names 3 stocks poised to rally in 2027",
-      "url": "https://invezz.com/news/2026/12/31/goldman-sachs-names-3-stocks-poised-to-rally-in-2027/",
-      "source": "invezz.com",
-      "published": "2026-12-31T17:54:11+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "94% Upside for SK hynix? Bank of America Thinks So, and Here’s How",
-      "url": "https://www.tikr.com/blog/94-upside-for-sk-hynix-bank-of-america-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261231-qw6jr84g&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-31T17:51:16+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Wells Fargo Downgraded Freeport and Its Chairman Filed to Sell",
-      "url": "https://247wallst.com/investing/2026/12/31/wells-fargo-downgraded-freeport-and-its-chairman-filed-to-sell/?.tsrc=rss",
-      "source": "247wallst.com",
-      "published": "2026-12-31T16:12:34+00:00",
-      "tickers": [
-        "WFC",
-        "C"
-      ]
-    },
-    {
-      "title": "Apple Card is moving to Chase soon, here’s what we know",
-      "url": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know/",
-      "source": "9to5mac.com",
-      "published": "2026-12-31T16:08:00+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "How Much Does a Couple Need Invested to Live on $7,000 a Month? After Social Security, About $800,000 Split Between a Vanguard Dividend Fund and Goldman’s GPIX",
-      "url": "https://247wallst.com/personal-finance/2026/12/31/how-much-does-a-couple-need-invested-to-live-on-7000-a-month-after-social-security-about-800000-split-between-a-vanguard-dividend-fund-and-goldmans-gpix/",
-      "source": "247wallst.com",
-      "published": "2026-12-31T15:54:56+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Google’s TPU Ramp Is Good News for Lumentum, Where Google Is an Estimated 15% to 20% of Revenue",
-      "url": "https://www.tikr.com/blog/googles-tpu-ramp-is-good-news-for-lumentum-where-google-is-an-estimated-15-to-20-of-revenue?ref=yahoofinance&tlnk=yf-261231-786w4f23&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-31T15:20:53+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "2027: The Year AI Debt Passes $1 Trillion?",
-      "url": "https://www.fool.com/investing/2026/12/31/2027-the-year-ai-debt-passes-1-trillion/?source=iedfolrf0000001",
-      "source": "fool.com",
-      "published": "2026-12-31T15:00:02+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Bank of America sees $1.6 trillion in S&P 500 passive fund outflows by 2030 — and names sectors to buy instead",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sees-1-6-143000155.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-31T14:30:00+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volumes",
-      "url": "https://stocktwits.com/news-articles/markets/equity/hood-stock-headed-for-its-first-annual-decline-in-4-years/cN3bJdGRaga?.tsrc=rss",
-      "source": "stocktwits.com",
-      "published": "2026-12-31T14:06:28+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Thursday’s Biggest Dividend Stock Calls From Wall Street: NRG, Truist, PNC and More",
-      "url": "https://247wallst.com/investing/2026/12/31/thursdays-biggest-dividend-stock-calls-from-wall-street-nrg-truist-pnc-and-more/",
-      "source": "247wallst.com",
-      "published": "2026-12-31T14:05:28+00:00",
-      "tickers": [
-        "C",
-        "PNC"
-      ]
-    },
-    {
-      "title": "Goldman Sachs CEO Tells Private Equity to Stop Complaining on Prices, Just Sell",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/goldman-sachs-ceo-tells-private-equity-to-stop-complaining-on-prices-just-sell",
-      "source": "bloomberg.com",
-      "published": "2026-12-31T14:05:15+00:00",
-      "tickers": [
-        "GS"
-      ]
-    },
-    {
-      "title": "Citi Cut Its Bank of America Target to $57. It Still Sees 22% Upside",
-      "url": "https://www.tikr.com/blog/citi-cut-its-bank-of-america-target-to-57-it-still-sees-22-upside?ref=yahoofinance&tlnk=yf-261231-9fj392hp&.tsrc=rss",
-      "source": "tikr.com",
-      "published": "2026-12-31T14:03:49+00:00",
-      "tickers": [
-        "BAC",
-        "C"
-      ]
-    },
-    {
-      "title": "Visa Or JPMorgan Stock: Which Should You Buy?",
-      "url": "https://www.trefis.com/stock/v/articles/631684/visa-or-jpmorgan-stock-visa-turns-51-cents-of-each-1-in-sales-into-profit-jpmorgan-31/2026-12-31?.tsrc=rss",
-      "source": "trefis.com",
-      "published": "2026-12-31T14:00:30+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Dear JPMorgan Stock Fans, Mark Your Calendars for January 14",
-      "url": "https://www.barchart.com/story/news/9493642/dear-jpmorgan-stock-fans-mark-your-calendars-for-january-14",
-      "source": "barchart.com",
-      "published": "2026-12-31T14:00:04+00:00",
-      "tickers": [
-        "JPM"
-      ]
-    },
-    {
-      "title": "Can USB's Expansion in Capital Markets Drive Fee Income Growth in 2027?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/usbs-expansion-capital-markets-drive-135600684.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-31T13:56:00+00:00",
-      "tickers": [
-        "USB"
       ]
     }
   ]
