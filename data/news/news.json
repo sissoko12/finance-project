@@ -1,6 +1,25 @@
 {
-  "last_updated": "2027-01-01T23:59:50.762877+00:00",
+  "last_updated": "2027-01-02T05:54:04.566825+00:00",
   "headlines": [
+    {
+      "title": "Apple Card is moving to Chase: what changes and when",
+      "url": "https://applescoop.org/story/apple-card-moving-to-chase-what-changes-when-savings-account",
+      "source": "applescoop.org",
+      "published": "2027-01-01T23:45:02+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
+    {
+      "title": "Interval Funds Monthly: December 2026",
+      "url": "https://intervalfundtracker.com/2027/01/01/interval-funds-monthly-december-2026/",
+      "source": "intervalfundtracker.com",
+      "published": "2027-01-01T22:36:47+00:00",
+      "tickers": [
+        "C",
+        "PNC"
+      ]
+    },
     {
       "title": "Citi’s top U.S. multi-industry and engineering and construction stock picks",
       "url": "https://www.investing.com/news/analyst-ratings/citis-top-us-multiindustry-and-engineering-and-construction-stock-picks-5109719",
@@ -260,25 +279,6 @@
       "tickers": [
         "C",
         "PNC"
-      ]
-    },
-    {
-      "title": "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow",
-      "url": "https://invezz.com/news/2026/12/31/morgan-stanley-sees-three-fed-rate-hikes-by-april-as-inflation-fears-grow/",
-      "source": "invezz.com",
-      "published": "2026-12-31T21:10:03+00:00",
-      "tickers": [
-        "MS"
-      ]
-    },
-    {
-      "title": "Wells Fargo (WFC) Stock Looks Below Fair Value On Current Estimates",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-wfc-stock-looks-210842419.html?.tsrc=rss",
-      "source": "yahoo.com",
-      "published": "2026-12-31T21:08:42+00:00",
-      "tickers": [
-        "WFC",
-        "C"
       ]
     }
   ]
