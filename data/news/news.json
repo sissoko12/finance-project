@@ -1,6 +1,25 @@
 {
-  "last_updated": "2027-01-02T05:54:04.566825+00:00",
+  "last_updated": "2027-01-02T13:25:24.608317+00:00",
   "headlines": [
+    {
+      "title": "Ryan Lee And Tae Kim Unveil Seoul Fixed Income Venture BlackBridge",
+      "url": "https://pulse2.com/ryan-lee-and-tae-kim-unveil-seoul-fixed-income-venture-blackbridge/",
+      "source": "pulse2.com",
+      "published": "2027-01-02T12:04:11+00:00",
+      "tickers": [
+        "BAC",
+        "C"
+      ]
+    },
+    {
+      "title": "Goldman Sachs answers 10 burning economic questions heading into 2027",
+      "url": "https://www.businessinsider.com/2027-economic-outlook-goldman-sachs-ten-questions-recession-bonds-fed-2027-1",
+      "source": "businessinsider.com",
+      "published": "2027-01-02T10:30:01+00:00",
+      "tickers": [
+        "GS"
+      ]
+    },
     {
       "title": "Apple Card is moving to Chase: what changes and when",
       "url": "https://applescoop.org/story/apple-card-moving-to-chase-what-changes-when-savings-account",
@@ -260,25 +279,6 @@
       "published": "2027-01-01T00:37:11+00:00",
       "tickers": [
         "GS"
-      ]
-    },
-    {
-      "title": "Citigroup (C) Falls 0.9%, GF Score 83/100",
-      "url": "https://www.gurufocus.com/news/9277295/citigroup-c-falls-09-gf-score-83100",
-      "source": "gurufocus.com",
-      "published": "2027-01-01T00:07:26+00:00",
-      "tickers": [
-        "C"
-      ]
-    },
-    {
-      "title": "The PNC Financial Services Group Has Finally Grown Into Its Valuation (Upgrade) | $PNC",
-      "url": "https://seekingalpha.com/article/4981389-the-pnc-financial-services-group-has-finally-grown-into-its-valuation-upgrade",
-      "source": "seekingalpha.com",
-      "published": "2026-12-31T22:47:31+00:00",
-      "tickers": [
-        "C",
-        "PNC"
       ]
     }
   ]
